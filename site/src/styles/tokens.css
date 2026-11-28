@@ -1,0 +1,27 @@
+/* Jetonlar: renk, yazı tipi, ölçü. Yeni renk eklenirse açık ve koyu temada birlikte tanımlanır. */
+:root{
+  --bg:#F2F5F5; --surface:#FFFFFF; --surface2:#E6ECEC; --fg:#10242C; --muted:#586F77; --line:#C8D5D7;
+  --accent:#0A7C86; --up:#1B8A4B; --flat:#586F77; --down:#C0432D; --new:#966700;
+  --s1:#0A7C86; --s2:#C0432D; --s3:#6A5ACD; --s4:#8A6500;
+  --glow:rgba(10,124,134,.16);
+  --f-display:"Bricolage Grotesque","Segoe UI",system-ui,sans-serif;
+  --f-body:"IBM Plex Sans","Segoe UI",system-ui,sans-serif;
+  --f-mono:"IBM Plex Mono",ui-monospace,Consolas,monospace;
+  --hdr:56px;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --bg:#0A1A21; --surface:#112630; --surface2:#17313D; --fg:#E6EFF1; --muted:#8DA6AE; --line:#24424E;
+    --accent:#5CD3DA; --up:#6FDB8C; --flat:#8DA6AE; --down:#FF8F7B; --new:#FFD166;
+    --s1:#5CD3DA; --s2:#FF8F7B; --s3:#A99BFF; --s4:#FFD166;
+    --glow:rgba(92,211,218,.17); color-scheme:dark;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#0A1A21; --surface:#112630; --surface2:#17313D; --fg:#E6EFF1; --muted:#8DA6AE; --line:#24424E;
+  --accent:#5CD3DA; --up:#6FDB8C; --flat:#8DA6AE; --down:#FF8F7B; --new:#FFD166;
+  --s1:#5CD3DA; --s2:#FF8F7B; --s3:#A99BFF; --s4:#FFD166;
+  --glow:rgba(92,211,218,.17); color-scheme:dark;
+}
+@property --gx{syntax:"<percentage>";inherits:true;initial-value:20%}
+@property --gy{syntax:"<percentage>";inherits:true;initial-value:10%}

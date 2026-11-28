@@ -1,0 +1,26 @@
+---
+// Sahne 3 · Teknoloji radarı. data.json "radar" (scripts/scenes/radar.js).
+---
+<section class="scene" id="s3" data-idx="3" data-title="Teknoloji radarı"><div class="wrap">
+  <p class="eyebrow rise" style="--i:0">Teknoloji radarı</p>
+  <h2 class="rise" style="--i:1">Hangi teknoloji nerede?</h2>
+  <p class="lede rise" style="--i:2">Yazılarda geçme payına göre dört durum. Etiket ancak en az üç bağımsız kaynakta görünen teknolojiye verilir.</p>
+  <div class="radar" id="radar"></div>
+</div></section>
+
+<style is:global>
+.radar{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(10px,2vw,20px);margin-top:34px}
+.grp{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:16px;min-width:0}
+.grp h3{margin:0 0 4px;font-family:var(--f-display);font-size:1.15rem;display:flex;align-items:center;gap:8px}
+.grp .def{font-size:.76rem;color:var(--muted);margin:0 0 12px;min-height:2.3em}
+.grp[data-k="up"] h3{color:var(--up)} .grp[data-k="flat"] h3{color:var(--flat)}
+.grp[data-k="down"] h3{color:var(--down)} .grp[data-k="new"] h3{color:var(--new)}
+.tech{display:grid;grid-template-columns:minmax(0,1fr) 56px;gap:8px;align-items:center;padding:9px 0;border-top:1px solid var(--line)}
+.tech b{display:block;font-weight:600;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.tech small{font-family:var(--f-mono);font-size:.74rem;color:var(--muted)}
+.tech .d{color:var(--c)}
+.grp[data-k="up"]{--c:var(--up)} .grp[data-k="flat"]{--c:var(--flat)} .grp[data-k="down"]{--c:var(--down)} .grp[data-k="new"]{--c:var(--new)}
+.tech .spark path{stroke:var(--c)}
+@media (max-width:900px){.radar{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:560px){.radar{grid-template-columns:minmax(0,1fr)}}
+</style>

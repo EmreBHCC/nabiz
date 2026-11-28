@@ -1,0 +1,21 @@
+---
+// Sahne 2 · Ayrışma. data.json "ayrisma" (scripts/scenes/ayrisma.js).
+---
+<section class="scene" id="s2" data-idx="2" data-title="Ayrışma"><div class="wrap">
+  <p class="eyebrow rise" style="--i:0">Türkiye ve ABD</p>
+  <h2 class="rise" style="--i:1">Aynı gün, farklı gündem</h2>
+  <p class="lede rise" style="--i:2">İki ülkenin yükselen kelimeleri yan yana. Ortadakiler ikisinde de öne çıkanlar.</p>
+  <div class="split" id="split"></div>
+</div></section>
+
+<style is:global>
+.split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.8fr) minmax(0,1fr);gap:clamp(14px,3vw,36px);margin-top:34px}
+.col h3{font-family:var(--f-mono);font-size:.74rem;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin:0 0 12px;font-weight:500}
+.words{display:flex;flex-wrap:wrap;gap:8px}
+.w-pill{padding:8px 14px;border-radius:999px;background:var(--surface);border:1px solid var(--line);font-weight:500}
+.col.mid .w-pill{border-color:var(--accent);color:var(--accent)}
+.col.l .w-pill{border-left:3px solid var(--s2)}
+.col.r .w-pill{border-left:3px solid var(--s3)}
+.words .none{color:var(--muted);font-size:.88rem}
+@media (max-width:900px){.split{grid-template-columns:minmax(0,1fr)}}
+</style>

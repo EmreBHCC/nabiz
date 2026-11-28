@@ -1,0 +1,35 @@
+---
+// Sahne 1 · Gündem. data.json "gundem" + "regions" (scripts/scenes/gundem.js).
+---
+<section class="scene" id="s1" data-idx="1" data-title="Gündem"><div class="wrap">
+  <p class="eyebrow rise" style="--i:0">Bugünün gündemi</p>
+  <h2 class="rise" style="--i:1">Normalden fazla geçenler</h2>
+  <div class="seg rise" style="--i:2" role="tablist" aria-label="Bölge" id="regions"></div>
+  <div class="g-grid">
+    <div class="top1 rise" style="--i:3" id="top1"></div>
+    <ol class="list" id="glist"></ol>
+  </div>
+  <p class="note rise" style="--i:6">Çarpan, kelimenin son 30 günlük ortalamasına göre bugünkü yoğunluğudur. En sık geçen değil, normalden sapan öne çıkar.</p>
+</div></section>
+
+<style is:global>
+/* Sekmeler */
+.seg{display:inline-flex;padding:4px;background:var(--surface2);border-radius:999px;gap:2px;margin:22px 0 0}
+.seg button{border:0;background:none;padding:8px 18px;border-radius:999px;font-weight:500;color:var(--muted);transition:.2s;min-height:40px}
+.seg button[aria-selected="true"]{background:var(--surface);color:var(--fg);box-shadow:0 1px 3px rgba(0,0,0,.18)}
+
+.g-grid{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(24px,5vw,64px);align-items:end;margin-top:30px}
+.top1 .word{font-family:var(--f-display);font-weight:800;font-size:clamp(3rem,13vw,8.5rem);line-height:.92;letter-spacing:-.035em;overflow-wrap:anywhere;color:var(--accent)}
+.top1 .x{font-family:var(--f-mono);font-size:clamp(1rem,2.6vw,1.4rem);margin-top:14px;color:var(--fg)}
+.top1 .x small{color:var(--muted);font-size:.8em}
+.list{list-style:none;margin:0;padding:0;display:grid;gap:10px;min-width:0}
+.row{display:grid;grid-template-columns:26px minmax(0,1fr) 78px 54px;align-items:center;gap:10px}
+.row .n{font-family:var(--f-mono);font-size:.78rem;color:var(--muted)}
+.row .w{min-width:0}
+.row .w b{display:block;font-weight:600;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.bar{height:6px;border-radius:3px;background:var(--surface2);margin-top:5px;overflow:hidden}
+.bar i{display:block;height:100%;background:var(--accent);transform-origin:left;border-radius:3px;transform:scaleX(var(--v,1))}
+.row .v{font-family:var(--f-mono);font-size:.84rem;text-align:right;font-variant-numeric:tabular-nums}
+@media (max-width:900px){.g-grid{grid-template-columns:minmax(0,1fr)}}
+@media (max-width:560px){.row{grid-template-columns:22px minmax(0,1fr) 64px 46px;gap:8px}}
+</style>

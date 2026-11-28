@@ -1,0 +1,25 @@
+---
+// Sahne 4 · Geçmiş. data.json "tarih" + "early" (scripts/scenes/gecmis.js).
+---
+<section class="scene" id="s4" data-idx="4" data-title="Geçmiş"><div class="wrap">
+  <p class="eyebrow rise" style="--i:0" id="tdays">Son 90 gün</p>
+  <h2 class="rise" style="--i:1">Biriken geçmiş</h2>
+  <p class="lede rise" style="--i:2">Her gün toplanan sayımlar zaman serisine eklenir. Geçmiş sonradan üretilemediği için sitenin kalıcı değeri bu.</p>
+  <div class="tchips rise" style="--i:3" id="tchips"></div>
+  <div class="chart-box rise" style="--i:4"><div id="chart"></div></div>
+  <p class="note rise" style="--i:5">Pay, o gün taranan toplam yazı içinde teknolojinin geçme yüzdesidir. İlk 90 günde yükselen ve düşen etiketleri “erken veri” sayılır.</p>
+  <p class="note early rise" style="--i:6" id="early" hidden><span class="badge">ERKEN VERİ</span> Geçmiş henüz 90 günü doldurmadı; yükselen ve düşen etiketleri kesinleşmiş değil.</p>
+</div></section>
+
+<style is:global>
+.chart-box{margin-top:26px;background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:14px 10px 8px;min-width:0}
+.tchips{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}
+.tchip{display:flex;align-items:center;gap:8px;padding:8px 14px;border-radius:999px;border:1.5px solid var(--line);background:none;font-weight:500;min-height:40px}
+.tchip i{width:10px;height:10px;border-radius:50%;background:var(--c)}
+.tchip[aria-pressed="false"]{opacity:.45}
+.tchip[aria-pressed="true"]{border-color:var(--c)}
+.chart-box svg text{font-family:var(--f-mono);font-size:11px;fill:var(--muted)}
+.chart-box svg .lab{font-weight:500}
+.note.early{margin-top:10px}
+.note.early .badge{font-size:.7rem;margin-right:6px}
+</style>

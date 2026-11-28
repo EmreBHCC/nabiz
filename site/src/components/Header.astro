@@ -1,0 +1,31 @@
+---
+// Üst çubuk, ilerleme çizgisi ve sahne noktaları. Rozet ve saat data.json'dan dolar (scripts/header.js).
+---
+<header class="hdr">
+  <div class="brand"><span class="pulse"></span>Nabız</div>
+  <div class="stat">
+    <span class="badge" id="sampleBadge" hidden>ÖRNEK VERİ</span>
+    <span class="long" id="agoLabel">Son güncelleme</span><span id="ago">yükleniyor</span>
+  </div>
+</header>
+<div class="prog" aria-hidden="true"><i id="progbar"></i></div>
+<nav class="dots" aria-label="Sahneler" id="dots"></nav>
+
+<style is:global>
+.hdr{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;height:var(--hdr);display:flex;align-items:center;justify-content:space-between;gap:12px;
+  margin-inline:calc(-1*max(16px,env(safe-area-inset-left,0px))) ;padding-inline:max(16px,env(safe-area-inset-left,0px)) max(16px,env(safe-area-inset-right,0px));
+  background:color-mix(in srgb,var(--bg) 82%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.brand{display:flex;align-items:center;gap:10px;font-family:var(--f-display);font-weight:800;font-size:1.2rem;letter-spacing:-.01em}
+.pulse{width:10px;height:10px;border-radius:50%;background:var(--accent);box-shadow:0 0 0 0 var(--accent);animation:pulse 2.4s infinite}
+@keyframes pulse{0%{box-shadow:0 0 0 0 color-mix(in srgb,var(--accent) 60%,transparent)}70%,100%{box-shadow:0 0 0 12px transparent}}
+.stat{display:flex;align-items:center;gap:10px;font-family:var(--f-mono);font-size:.74rem;color:var(--muted);white-space:nowrap}
+.prog{position:sticky;top:calc(env(safe-area-inset-top,0px) + var(--hdr));z-index:20;height:2px;margin-inline:calc(-1*max(16px,env(safe-area-inset-left,0px)));background:transparent}
+.prog i{display:block;height:100%;width:0;background:var(--accent);transition:width .15s linear}
+
+/* Nokta menü (geniş ekran) */
+.dots{position:fixed;right:max(14px,env(safe-area-inset-right,0px));top:50%;transform:translateY(-50%);z-index:20;display:flex;flex-direction:column;gap:14px}
+.dots a{display:block;width:10px;height:10px;border-radius:50%;border:1.5px solid var(--muted);transition:.25s}
+.dots a[aria-current="true"]{background:var(--accent);border-color:var(--accent);transform:scale(1.35)}
+@media (max-width:900px){.dots{display:none}}
+@media (max-width:560px){.stat .long{display:none}}
+</style>

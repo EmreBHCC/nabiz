@@ -1,0 +1,28 @@
+---
+import Base from "../layouts/Base.astro";
+import Header from "../components/Header.astro";
+import Giris from "../components/scenes/Giris.astro";
+import Gundem from "../components/scenes/Gundem.astro";
+import Ayrisma from "../components/scenes/Ayrisma.astro";
+import Radar from "../components/scenes/Radar.astro";
+import Gecmis from "../components/scenes/Gecmis.astro";
+import Kaynaklar from "../components/scenes/Kaynaklar.astro";
+// Yeni sahne: components/scenes/ altına bileşen + scripts/scenes/ altına çizici, sonra
+// buraya ve scripts/app.js içindeki SCENES listesine ekle (bkz. site/README.md).
+---
+<Base>
+  <div class="glow" aria-hidden="true"></div>
+  <Header />
+  <main>
+    <Giris />
+    <Gundem />
+    <Ayrisma />
+    <Radar />
+    <Gecmis />
+    <Kaynaklar />
+  </main>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script>
+    import "../scripts/app.js";
+  </script>
+</Base>

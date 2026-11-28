@@ -1,0 +1,22 @@
+---
+// Sahne 5 · Kaynaklar ve güncelleme. data.json "kaynaklar" + "sample" (scripts/scenes/kaynaklar.js).
+---
+<section class="scene" id="s5" data-idx="5" data-title="Kaynaklar"><div class="wrap">
+  <p class="eyebrow rise" style="--i:0">Nasıl çalışır</p>
+  <h2 class="rise" style="--i:1">Kaynaklar ve güncelleme</h2>
+  <div class="src" id="src"></div>
+  <button class="btn rise" style="--i:6" id="demo" hidden>Taslak: yeni veri gelmiş gibi göster</button>
+  <footer class="rise" style="--i:7" id="foot">Sayfa <code>data.json</code> dosyasını okuyup kendini yeniler.</footer>
+</div></section>
+
+<style is:global>
+.src{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:30px}
+.srow{display:flex;gap:12px;align-items:flex-start;padding:14px 16px;background:var(--surface);border:1px solid var(--line);border-radius:12px}
+.srow b{display:block}
+.srow small{color:var(--muted)}
+.state{margin-left:auto;font-family:var(--f-mono);font-size:.7rem;color:var(--new);white-space:nowrap;border:1px solid var(--line);border-radius:999px;padding:2px 8px}
+.btn{margin-top:22px;padding:11px 20px;border-radius:999px;border:1.5px solid var(--accent);background:none;color:var(--accent);font-weight:600;min-height:44px;transition:.2s}
+.btn:hover{background:var(--accent);color:var(--bg)}
+footer{padding:18px 0 28px;color:var(--muted);font-size:.8rem}
+@media (max-width:900px){.src{grid-template-columns:minmax(0,1fr)}}
+</style>
