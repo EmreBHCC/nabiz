@@ -60,9 +60,11 @@ def validate(d: dict, real: bool = True) -> list[str]:
             for r, lst in g.items():
                 if r not in REGIONS:
                     errs.append(f"gundem.{r}: bilinmeyen bölge")
-                if not isinstance(lst, list) or len(lst) > 8:
-                    errs.append(f"gundem.{r}: en çok 8 elemanlı liste olmalı")
+                if not isinstance(lst, list):
+                    errs.append(f"gundem.{r}: liste olmalı")
                     continue
+                if len(lst) > 8:
+                    errs.append(f"gundem.{r}: en çok 8 elemanlı liste olmalı")
                 xs = []
                 for i, it in enumerate(lst):
                     p = f"gundem.{r}[{i}]"

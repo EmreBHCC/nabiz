@@ -7,7 +7,7 @@
     "gdelt": {"name": "GDELT", "scope": "Dünya haber akışı, ülke filtresiyle", "cadence": "her çalışmada"},
     "wikipedia": {"name": "Wikipedia", "scope": "En çok okunan maddeler (ABD ülke bazlı; Türkçe ve İngilizce Vikipedi)", "cadence": "günde 1 kez, 1 gün gecikmeli"},
     "hn": {"name": "Hacker News", "scope": "Teknoloji tartışmaları ve bağlantılar", "cadence": "her çalışmada"},
-    "tech": {"name": "arXiv · Stack Overflow · BBC Teknoloji", "scope": "Makale, soru ve teknoloji haberi", "cadence": "her çalışmada"}
+    "tech": {"name": "Stack Overflow · BBC · NPR Teknoloji", "scope": "Geliştirici soruları ve teknoloji haberi", "cadence": "her çalışmada"}
   },
   "sources": [
     {"id": "rss-tr-bbc", "name": "BBC News Türkçe", "group": "rss-tr", "type": "rss", "kind": "news", "region": "tr", "lang": "tr",
@@ -89,7 +89,7 @@
      "enabled": true, "backfill": true},
     {"id": "arxiv-cs", "name": "arXiv · bilgisayar bilimi", "group": "tech", "type": "arxiv", "kind": "tech", "region": "world", "lang": "en",
      "categories": ["cs.AI", "cs.LG", "cs.CL", "cs.CV", "cs.SE", "cs.CR", "cs.DC", "cs.PL", "cs.DB", "cs.NI", "cs.HC", "cs.RO", "cs.IR", "cs.MA"],
-     "enabled": true, "backfill": true},
+     "enabled": false, "backfill": true},
     {"id": "stackoverflow", "name": "Stack Overflow (Stack Exchange API)", "group": "tech", "type": "stackexchange", "kind": "tech", "region": "world", "lang": "en",
      "site": "stackoverflow", "enabled": true, "backfill": true},
     {"id": "rss-world-bbc-tech", "name": "BBC News · Technology", "group": "tech", "type": "rss", "kind": "tech", "region": "world", "lang": "en",

@@ -1,0 +1,8 @@
+{"items": [{"country": "US", "access": "all-access", "year": "2026", "month": "11", "day": "27", "articles": [
+  {"article": "Main_Page", "project": "en.wikipedia", "views_ceil": 1464000, "rank": 1},
+  {"article": "Special:Search", "project": "en.wikipedia", "views_ceil": 232600, "rank": 2},
+  {"article": "Joe_Milton", "project": "en.wikipedia", "views_ceil": 340800, "rank": 3},
+  {"article": "Thanksgiving_(United_States)", "project": "en.wikipedia", "views_ceil": 200000, "rank": 4},
+  {"article": "Acci%C3%B3n_de_Gracias", "project": "es.wikipedia", "views_ceil": 90000, "rank": 5},
+  {"article": "Wikipedia:Featured_pictures", "project": "en.wikipedia", "views_ceil": 50000, "rank": 6}
+]}]}

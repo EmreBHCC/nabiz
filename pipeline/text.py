@@ -195,7 +195,7 @@ def doc_terms(text: str, lang: str, lem: Lemmatizer) -> set[str]:
     return terms
 
 
-def count_terms(texts: list[str], lang: str, lem: Lemmatizer | None = None, min_df: int = 2,
+def count_terms(texts: list[str], lang: str, lem: Lemmatizer | None = None, min_df: int = 1,
                 max_uni: int = 1500, max_bi: int = 300) -> dict[str, int]:
     """Belge frekansı (kaç yazıda geçtiği). Küçük kuyruk kırpılır; sıralı sözlük döner."""
     lem = lem or build_lemmatizer(texts, lang)

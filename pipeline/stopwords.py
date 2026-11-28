@@ -16,6 +16,7 @@ haber haberi haberleri haberler son dakika canlı izle video foto galeri fotoğr
 ocak şubat mart nisan mayıs haziran temmuz ağustos eylül ekim kasım aralık pazartesi salı çarşamba perşembe cuma
 cumartesi pazar ise iken ilgisi bulunan bulundu yer yeri aldı alan alınan verdi veren göster gösterdi nedir neler
 ne zaman kaç tl lira dolar euro yüzde
+film filmi filmleri dizi dizisi liste listesi sezon sezonu bölüm bölümleri filmografi diskografi vikipedi madde
 """.split())
 
 EN = set("""
@@ -30,6 +31,7 @@ report reports today yesterday tomorrow week weeks year years day days time firs
 seven eight nine ten hundred thousand million billion percent per via get gets got make makes made take takes
 january february march april may june july august september october november december monday tuesday wednesday
 thursday friday saturday sunday mr mrs ms dr us uk vs how what why who show ask hn pdf youtube wikipedia
+film films series season episode episodes list lists filmography discography tv
 """.split())
 
 # Haber/başlık kalıpları: bigram olarak sayılmaz.

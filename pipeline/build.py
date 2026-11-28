@@ -29,6 +29,8 @@ REGIONS = {"world": "Dünya", "tr": "Türkiye", "us": "ABD"}
 BASE_DAYS = 30
 MIN_BASE_DAYS = 7
 MIN_OBS = 5
+Z_MIN = 3.0  # Poisson z: (gözlenen - beklenen) / kök(beklenen); tek tük isim gürültüsünü eler
+MIN_DAYS_SEEN = 3  # radar: pencerede en az bu kadar farklı günde anılmalı (tek günlük sıçrama değil)
 GUNDEM_N = 8
 SERIES_G = 14
 SERIES_R = 30
@@ -110,6 +112,7 @@ class Baseline:
             exp += s["articles"] * max(p_base, floor)
             obs += c
             nsrc += c > 0
+        self.last_exp = exp
         return (obs / exp if exp > 0 else 0.0), int(obs), nsrc
 
 
@@ -133,7 +136,9 @@ def gundem_candidates(bl: Baseline, d: date, limit: int) -> list[tuple[str, floa
     scored = []
     for t in terms:
         x, obs, nsrc = bl.score(d, t, elig)
-        if obs >= MIN_OBS and nsrc >= need and x > 1.0:
+        exp = bl.last_exp
+        z = (obs - exp) / (exp ** 0.5) if exp > 0 else 0.0
+        if obs >= MIN_OBS and nsrc >= need and x > 1.0 and z >= Z_MIN:
             scored.append((t, x))
     scored.sort(key=lambda kv: (-kv[1], kv[0]))
     picked: list[tuple[str, float]] = []
@@ -182,10 +187,11 @@ def share_by_day(idx: dict[date, dict[str, dict]], dates: list[date], src_set: s
     return out
 
 
-def _window_share(sh: dict, dates: list[date], tech: str) -> tuple[float, int]:
+def _window_share(sh: dict, dates: list[date], tech: str) -> tuple[float, int, int]:
     n = sum(sh[d][0] for d in dates if d in sh)
     c = sum(sh[d][1].get(tech, 0) for d in dates if d in sh)
-    return (c / n if n else 0.0), c
+    days = sum(1 for d in dates if d in sh and sh[d][1].get(tech, 0) > 0)
+    return (c / n if n else 0.0), c, days
 
 
 def fmt_delta(p: float) -> str:
@@ -261,12 +267,12 @@ def radar(idx: dict[date, dict[str, dict]], today: date) -> tuple[dict, dict, bo
 
     rows = []
     for t in techs:
-        r_share, r_c = _window_share(sh, recent_present, t)
-        f_share, f_c = _window_share(sh, ref, t)
-        rows.append((t, r_share, r_c, f_share, f_c, n_sources(t)))
+        r_share, r_c, r_days = _window_share(sh, recent_present, t)
+        f_share, f_c, f_days = _window_share(sh, ref, t)
+        rows.append((t, r_share, r_c, f_share, f_c, n_sources(t), r_days, f_days))
 
     up, flat, down, new = [], [], [], []
-    for t, r_share, r_c, f_share, f_c, ns in rows:
+    for t, r_share, r_c, f_share, f_c, ns, r_days, f_days in rows:
         if f_c == 0:
             fs = first_seen(t)
             if fs and fs > max(ref) and r_c >= 3 and ns >= MIN_SOURCES:
@@ -274,9 +280,9 @@ def radar(idx: dict[date, dict[str, dict]], today: date) -> tuple[dict, dict, bo
             continue
         delta = (r_share - f_share) / f_share
         item = {"name": t, "delta": fmt_delta(100 * delta), "sources": ns, "series": series(t, SERIES_R)}
-        if delta >= CHANGE and r_c >= 5 and ns >= MIN_SOURCES:
+        if delta >= CHANGE and r_c >= 5 and r_days >= MIN_DAYS_SEEN and ns >= MIN_SOURCES:
             up.append((delta, item))
-        elif delta <= -CHANGE and f_c >= 5:
+        elif delta <= -CHANGE and f_c >= 10 and f_days >= MIN_DAYS_SEEN:
             down.append((delta, item))
         elif abs(delta) < CHANGE and r_c >= 10:
             flat.append((r_c, item))

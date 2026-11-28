@@ -1,0 +1,7 @@
+{"hits": [
+  {"title": "Show HN: A tiny web server written in Go", "created_at_i": 1795856400},
+  {"title": "Rewriting our backend in Rust", "created_at_i": 1795856500},
+  {"title": "AI agents are eating SaaS", "created_at_i": 1795856600},
+  {"title": "Let's Go ahead and ship it", "created_at_i": 1795856700},
+  {"story_title": "comment without title", "created_at_i": 1795856800}
+], "nbHits": 5, "hitsPerPage": 1000}

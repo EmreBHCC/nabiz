@@ -61,7 +61,9 @@ def parse_gdelt(r_text: str, content_type: str | None) -> list[dict]:
 
 
 def fetch_gdelt(src: dict, http: Http, start: datetime, end: datetime, day: date) -> list[dict]:
-    http.set_interval("api.gdeltproject.org", 6.0)  # GDELT: "one request every 5 seconds"
+    http.set_interval("api.gdeltproject.org", 10.0)  # GDELT: "one request every 5 seconds"; pay bırak
+    if hasattr(http, "retry_waits"):
+        http.retry_waits["api.gdeltproject.org"] = 30.0  # 429 sonrası uzun bekle, ikinci 429'da koşu boyu bırak
     params = {
         "query": src["query"], "mode": "ArtList", "format": "json", "maxrecords": 250, "sort": "DateDesc",
         "startdatetime": start.strftime("%Y%m%d%H%M%S"), "enddatetime": (end - timedelta(seconds=1)).strftime("%Y%m%d%H%M%S"),

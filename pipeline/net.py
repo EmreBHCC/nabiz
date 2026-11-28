@@ -32,6 +32,7 @@ class Http:
         self.retry_wait = retry_wait
         self.respect_robots = respect_robots
         self.intervals: dict[str, float] = {}
+        self.retry_waits: dict[str, float] = {}
         self._last: dict[str, float] = {}
         self._robots: dict[str, urllib.robotparser.RobotFileParser | None] = {}
         self._throttled: dict[str, int] = {}
@@ -95,6 +96,6 @@ class Http:
                 if r.status_code not in (429, 500, 502, 503, 504):
                     break
             if attempt == 0:
-                time.sleep(self.retry_wait)
+                time.sleep(self.retry_waits.get(host, self.retry_wait))
         assert last_err is not None
         raise last_err
