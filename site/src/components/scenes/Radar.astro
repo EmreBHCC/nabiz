@@ -1,10 +1,12 @@
 ---
 // Sahne 3 · Teknoloji radarı. data.json "radar" (scripts/scenes/radar.js).
+// Dar ekranda (<=560 px) dört durum sekmeye döner: her an bir grup açık, sekmeyle ya da yana kaydırarak geçilir.
 ---
 <section class="scene" id="s3" data-idx="3" data-title="Teknoloji radarı"><div class="wrap">
   <p class="eyebrow rise" style="--i:0">Teknoloji radarı</p>
   <h2 class="rise" style="--i:1">Hangi teknoloji nerede?</h2>
   <p class="lede rise" style="--i:2">Yazılarda geçme payına göre dört durum. Etiket ancak en az üç bağımsız kaynakta görünen teknolojiye verilir.</p>
+  <div class="rtabs rise" style="--i:3" role="tablist" aria-label="Durum" id="rtabs"></div>
   <div class="radar" id="radar"></div>
 </div></section>
 
@@ -19,8 +21,22 @@
 .tech b{display:block;font-weight:600;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 .tech small{font-family:var(--f-mono);font-size:.74rem;color:var(--muted)}
 .tech .d{color:var(--c)}
-.grp[data-k="up"]{--c:var(--up)} .grp[data-k="flat"]{--c:var(--flat)} .grp[data-k="down"]{--c:var(--down)} .grp[data-k="new"]{--c:var(--new)}
+.grp[data-k="up"],.rtabs [data-k="up"]{--c:var(--up)} .grp[data-k="flat"],.rtabs [data-k="flat"]{--c:var(--flat)}
+.grp[data-k="down"],.rtabs [data-k="down"]{--c:var(--down)} .grp[data-k="new"],.rtabs [data-k="new"]{--c:var(--new)}
 .tech .spark path{stroke:var(--c)}
+
+/* Sekmeler yalnız dar ekranda; masaüstünde dört kutu yan yana */
+.rtabs{display:none}
 @media (max-width:900px){.radar{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media (max-width:560px){.radar{grid-template-columns:minmax(0,1fr)}}
+@media (max-width:560px){
+  .rtabs{display:grid;grid-template-columns:repeat(var(--n,4),minmax(0,1fr));gap:2px;padding:4px;margin-top:22px;background:var(--surface2);border-radius:999px}
+  .rtabs button{border:0;background:none;min-height:40px;padding:6px 4px;border-radius:999px;font-weight:500;font-size:.86rem;color:var(--muted);
+    display:flex;align-items:center;justify-content:center;gap:5px;white-space:nowrap;min-width:0;transition:.2s}
+  .rtabs button .ic{color:var(--c);font-size:.8em}
+  .rtabs button[aria-selected="true"]{background:var(--surface);color:var(--c);box-shadow:0 1px 3px rgba(0,0,0,.18)}
+  .radar{grid-template-columns:minmax(0,1fr);margin-top:14px;touch-action:pan-y}
+  .radar .grp:not(.on){display:none}
+  .radar .grp .def{min-height:0}
+  .scene.play .radar .grp{animation-delay:280ms} /* sekme değişince açılan grup beklemeden gelir */
+}
 </style>

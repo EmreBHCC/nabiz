@@ -120,6 +120,7 @@ document.addEventListener("click", (e) => {
 });
 
 gundem.bind();
+radar.bind();
 gecmis.bind();
 
 function startTracking() {
