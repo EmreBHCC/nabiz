@@ -21,6 +21,7 @@ export function render(d, opt = {}) {
   last = d;
   const order = regionOrder(d);
   if (!order.length) return false;
+  $("#gundem-early").hidden = d.early !== true;
   if (!order.includes(region)) region = order.includes("tr") ? "tr" : order[0];
   const labels = isObj(d.regions) ? d.regions : {};
 

@@ -21,6 +21,10 @@ function techRow(k, t) {
   return '<div class="tech"><span><b>' + esc(t.name) + "</b><small>" + meta + "</small></span>" + spark(t.series, 56, 26) + "</div>";
 }
 
+function rows(list, k) {
+  return list.filter((t) => isObj(t) && t.name != null).map((t) => techRow(k, t)).join("");
+}
+
 function select(k, opt = {}) {
   if (!keys.includes(k)) return;
   active = k;
@@ -48,7 +52,8 @@ export function render(d) {
   const groups = GROUPS.filter(([k]) => Array.isArray(r[k]));
   if (!groups.length) return false;
   keys = groups.map(([k]) => k);
-  if (!keys.includes(active)) active = keys[0];
+  if (!keys.includes(active)) active = (groups.find(([k]) => rows(r[k], k)) || groups[0])[0]; // ilk dolu grup açılır
+  $("#radar-early").hidden = d.early !== true;
 
   const tabs = $("#rtabs");
   tabs.style.setProperty("--n", groups.length);
@@ -58,7 +63,7 @@ export function render(d) {
   $("#radar").innerHTML = groups.map(([k, title, icon, def], gi) =>
     '<div class="grp rise" role="tabpanel" id="rg-' + k + '" aria-labelledby="rt-' + k + '" style="--i:' + (3 + gi) + '" data-k="' + k + '"><h3><span aria-hidden="true">' + icon + "</span>" + title +
     '</h3><p class="def">' + def + "</p>" +
-    r[k].filter((t) => isObj(t) && t.name != null).map((t) => techRow(k, t)).join("") +
+    (rows(r[k], k) || '<p class="empty">Bu durumda henüz yeterli veri yok.</p>') +
     "</div>").join("");
   select(active);
   return true;

@@ -8,6 +8,7 @@
   <p class="lede rise" style="--i:2">Yazılarda geçme payına göre dört durum. Etiket ancak en az üç bağımsız kaynakta görünen teknolojiye verilir.</p>
   <div class="rtabs rise" style="--i:3" role="tablist" aria-label="Durum" id="rtabs"></div>
   <div class="radar" id="radar"></div>
+  <p class="note early rise" style="--i:7" id="radar-early" hidden><span class="badge">ERKEN VERİ</span> Geçmiş henüz kısa; etiketler son haftaların karşılaştırmasına dayanıyor ve kesinleşmiş değil.</p>
 </div></section>
 
 <style is:global>
@@ -24,6 +25,7 @@
 .grp[data-k="up"],.rtabs [data-k="up"]{--c:var(--up)} .grp[data-k="flat"],.rtabs [data-k="flat"]{--c:var(--flat)}
 .grp[data-k="down"],.rtabs [data-k="down"]{--c:var(--down)} .grp[data-k="new"],.rtabs [data-k="new"]{--c:var(--new)}
 .tech .spark path{stroke:var(--c)}
+.grp .empty{margin:10px 0 0;padding-top:12px;border-top:1px solid var(--line);font-size:.85rem;color:var(--muted)}
 
 /* Sekmeler yalnız dar ekranda; masaüstünde dört kutu yan yana */
 .rtabs{display:none}
