@@ -2,11 +2,11 @@
  "schema": 1,
  "sample": false,
  "early": true,
- "updatedAt": "2026-11-29T10:23:38Z",
+ "updatedAt": "2026-11-29T21:48:31Z",
  "totals": {
-  "sources": 15,
-  "articles": 4413,
-  "words": 15810
+  "sources": 11,
+  "articles": 3949,
+  "words": 11861
  },
  "regions": {
   "world": "Dünya",
@@ -58,8 +58,8 @@
   ],
   "tr": [
    {
-    "word": "seçim",
-    "x": 8.1,
+    "word": "takım",
+    "x": 7.9,
     "series": [
      0.0,
      0.0,
@@ -73,28 +73,8 @@
      0.0,
      0.0,
      0.0,
-     7.98,
-     8.05
-    ]
-   },
-   {
-    "word": "şampiyon",
-    "x": 7.0,
-    "series": [
      0.0,
-     0.0,
-     0.0,
-     0.0,
-     0.0,
-     0.0,
-     0.0,
-     0.0,
-     0.0,
-     0.0,
-     14.99,
-     0.0,
-     0.0,
-     6.95
+     7.95
     ]
    },
    {
@@ -120,26 +100,6 @@
   ],
   "us": [
    {
-    "word": "christma",
-    "x": 5.1,
-    "series": [
-     0.0,
-     0.0,
-     0.0,
-     0.0,
-     0.0,
-     0.0,
-     0.0,
-     0.0,
-     0.0,
-     0.0,
-     0.0,
-     0.0,
-     0.0,
-     5.09
-    ]
-   },
-   {
     "word": "football rivalry",
     "x": 5.1,
     "series": [
@@ -157,6 +117,26 @@
      0.0,
      1.96,
      5.09
+    ]
+   },
+   {
+    "word": "christmas",
+    "x": 4.9,
+    "series": [
+     1.82,
+     0.88,
+     0.85,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.99,
+     0.0,
+     1.0,
+     0.0,
+     1.98,
+     3.92,
+     4.92
     ]
    },
    {
@@ -183,14 +163,13 @@
  },
  "ayrisma": {
   "tr": [
-   "seçim",
-   "şampiyon",
+   "takım",
    "savaşı"
   ],
   "both": [],
   "us": [
-   "christma",
    "football rivalry",
+   "christmas",
    "manning"
   ]
  },
@@ -199,8 +178,8 @@
   "flat": [
    {
     "name": "Yapay zekâ (AI)",
-    "delta": "−14%",
-    "sources": 9,
+    "delta": "−13%",
+    "sources": 8,
     "series": [
      25.941,
      24.096,
@@ -231,12 +210,12 @@
      28.354,
      29.901,
      26.068,
-     19.056
+     22.119
     ]
    },
    {
     "name": "AI ajanları",
-    "delta": "−6%",
+    "delta": "−5%",
     "sources": 1,
     "series": [
      6.416,
@@ -268,12 +247,12 @@
      7.351,
      8.06,
      7.794,
-     5.8
+     6.554
     ]
    },
    {
     "name": "LLM",
-    "delta": "+22%",
+    "delta": "+19%",
     "sources": 2,
     "series": [
      4.742,
@@ -305,12 +284,12 @@
      4.726,
      3.38,
      6.45,
-     6.352
+     5.188
     ]
    },
    {
     "name": "Claude",
-    "delta": "−8%",
+    "delta": "−13%",
     "sources": 2,
     "series": [
      3.905,
@@ -342,12 +321,12 @@
      4.726,
      5.46,
      5.644,
-     3.59
+     1.912
     ]
    },
    {
     "name": "Rust",
-    "delta": "+14%",
+    "delta": "+21%",
     "sources": 2,
     "series": [
      1.395,
@@ -379,7 +358,7 @@
      2.625,
      3.38,
      2.15,
-     1.381
+     2.731
     ]
    }
   ],
@@ -423,7 +402,7 @@
    },
    {
     "name": "DeepSeek",
-    "delta": "−68%",
+    "delta": "−63%",
     "sources": 1,
     "series": [
      0.558,
@@ -455,7 +434,7 @@
      0.0,
      0.26,
      0.269,
-     0.0
+     0.273
     ]
    },
    {
@@ -566,7 +545,7 @@
      0.263,
      0.0,
      0.269,
-     0.276
+     0.273
     ]
    }
   ],
@@ -668,7 +647,7 @@
      28.354,
      29.901,
      26.068,
-     19.056
+     22.119
     ]
    },
    {
@@ -860,7 +839,7 @@
      7.351,
      8.06,
      7.794,
-     5.8
+     6.554
     ]
    },
    {
@@ -956,7 +935,7 @@
      4.726,
      3.38,
      6.45,
-     6.352
+     5.188
     ]
    }
   ]
@@ -979,7 +958,7 @@
   },
   {
    "name": "GDELT",
-   "scope": "Dünya haber akışı, ülke filtresiyle: GDELT · Türkiye kaynaklı, GDELT · ABD kaynaklı, GDELT · İngilizce dünya",
+   "scope": "Dünya haber akışı, ülke filtresiyle: GDELT · Türkiye kaynaklı",
    "cadence": "her çalışmada"
   },
   {
@@ -994,7 +973,7 @@
   },
   {
    "name": "Stack Overflow · BBC · NPR Teknoloji",
-   "scope": "Geliştirici soruları ve teknoloji haberi: Stack Overflow (Stack Exchange API), BBC News · Technology, NPR · Technology",
+   "scope": "Geliştirici soruları ve teknoloji haberi: Stack Overflow (Stack Exchange API)",
    "cadence": "her çalışmada"
   }
  ]
