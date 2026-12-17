@@ -2,11 +2,11 @@
  "schema": 1,
  "sample": false,
  "early": true,
- "updatedAt": "2026-12-17T01:26:54Z",
+ "updatedAt": "2026-12-17T08:27:35Z",
  "totals": {
-  "sources": 13,
-  "articles": 1673,
-  "words": 9218
+  "sources": 15,
+  "articles": 4341,
+  "words": 13686
  },
  "regions": {
   "world": "Dünya",
@@ -16,8 +16,8 @@
  "gundem": {
   "tr": [
    {
-    "word": "sonuç",
-    "x": 4.0,
+    "word": "karakter",
+    "x": 3.7,
     "series": [
      0.0,
      0.0,
@@ -28,11 +28,31 @@
      0.0,
      0.0,
      0.0,
-     0.58,
+     0.0,
+     0.0,
+     0.0,
+     2.45,
+     3.7
+    ]
+   },
+   {
+    "word": "trump",
+    "x": 3.6,
+    "series": [
+     0.71,
+     0.44,
+     0.43,
+     0.46,
+     0.47,
+     0.46,
+     0.0,
+     0.96,
      0.5,
-     0.0,
-     0.0,
-     4.02
+     0.53,
+     1.49,
+     1.99,
+     3.8,
+     3.58
     ]
    }
   ]
@@ -41,7 +61,7 @@
   "up": [
    {
     "name": "Rust",
-    "delta": "+104%",
+    "delta": "+83%",
     "sources": 3,
     "series": [
      2.621,
@@ -73,12 +93,12 @@
      4.545,
      5.061,
      4.067,
-     12.811
+     4.011
     ]
    },
    {
     "name": "HTML",
-    "delta": "+68%",
+    "delta": "+54%",
     "sources": 4,
     "series": [
      1.43,
@@ -110,14 +130,14 @@
      1.337,
      1.205,
      1.914,
-     3.768
+     1.416
     ]
    }
   ],
   "flat": [
    {
     "name": "Yapay zekâ (AI)",
-    "delta": "+22%",
+    "delta": "+10%",
     "sources": 16,
     "series": [
      38.837,
@@ -149,12 +169,12 @@
      29.679,
      40.974,
      44.976,
-     133.384
+     44.597
     ]
    },
    {
     "name": "AI ajanları",
-    "delta": "+8%",
+    "delta": "−3%",
     "sources": 4,
     "series": [
      12.152,
@@ -186,12 +206,12 @@
      9.091,
      9.882,
      11.005,
-     30.143
+     9.674
     ]
    },
    {
     "name": "LLM",
-    "delta": "+10%",
+    "delta": "+0%",
     "sources": 1,
     "series": [
      6.195,
@@ -223,12 +243,12 @@
      3.476,
      5.785,
      3.828,
-     14.318
+     4.719
     ]
    },
    {
     "name": "Claude",
-    "delta": "−12%",
+    "delta": "−23%",
     "sources": 2,
     "series": [
      4.289,
@@ -260,12 +280,12 @@
      2.674,
      4.82,
      5.981,
-     15.825
+     4.483
     ]
    },
    {
     "name": "Linux",
-    "delta": "+22%",
+    "delta": "+13%",
     "sources": 4,
     "series": [
      3.097,
@@ -297,7 +317,7 @@
      2.941,
      2.892,
      4.067,
-     14.318
+     5.191
     ]
    }
   ],
@@ -341,7 +361,7 @@
    },
    {
     "name": "ESP32",
-    "delta": "−45%",
+    "delta": "−43%",
     "sources": 1,
     "series": [
      0.0,
@@ -373,12 +393,12 @@
      0.267,
      0.0,
      0.239,
-     0.0
+     0.236
     ]
    },
    {
     "name": "Qwen",
-    "delta": "−33%",
+    "delta": "−40%",
     "sources": 1,
     "series": [
      0.0,
@@ -415,7 +435,7 @@
    },
    {
     "name": "TypeScript",
-    "delta": "−31%",
+    "delta": "−39%",
     "sources": 2,
     "series": [
      0.0,
@@ -447,12 +467,12 @@
      0.535,
      0.241,
      0.478,
-     1.507
+     0.472
     ]
    },
    {
     "name": "VS Code",
-    "delta": "−30%",
+    "delta": "−38%",
     "sources": 2,
     "series": [
      0.477,
@@ -586,7 +606,7 @@
      4.545,
      5.061,
      4.067,
-     12.811
+     4.011
     ]
    },
    {
@@ -682,7 +702,7 @@
      1.337,
      1.205,
      1.914,
-     3.768
+     1.416
     ]
    },
    {
@@ -778,7 +798,7 @@
      29.679,
      40.974,
      44.976,
-     133.384
+     44.597
     ]
    },
    {
@@ -896,9 +916,9 @@
    "cadence": "her çalışmada"
   },
   {
-   "name": "GDELT",
-   "scope": "Dünya haber akışı, ülke filtresiyle: GDELT · Türkiye kaynaklı",
-   "cadence": "her çalışmada"
+   "name": "Wikipedia",
+   "scope": "En çok okunan maddeler (ABD ülke bazlı; Türkçe ve İngilizce Vikipedi): Vikipedi (tr) en çok okunanlar, Wikipedia · ABD'den en çok okunanlar, English Wikipedia en çok okunanlar",
+   "cadence": "günde 1 kez, 1 gün gecikmeli"
   },
   {
    "name": "Hacker News",
