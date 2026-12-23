@@ -1,0 +1,70 @@
+---
+// Alt konular paneli: radarda bir alana dokununca "o alanda ne konuşuluyor" açılır. data.json "konular" (scripts/konular.js).
+// Sahnelerin dışında, <dialog> olarak durur; böylece radar sahnesinin yüksekliği değişmez.
+// Dar ekranda alttan gelen sayfa, geniş ekranda sağdan gelen çekmece.
+---
+<dialog class="kp" id="konu" aria-labelledby="konu-title">
+  <div class="kp-in">
+    <header class="kp-hd">
+      <div>
+        <p class="eyebrow" id="konu-src"></p>
+        <h2 id="konu-title"></h2>
+      </div>
+      <button type="button" class="kp-x" id="konu-close" aria-label="Kapat"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 4 L16 16 M16 4 L4 16"/></svg></button>
+    </header>
+    <div class="kp-body" id="konu-body"></div>
+  </div>
+</dialog>
+
+<style is:global>
+/* Panel açıkken arkadaki sayfa kaymaz; kalkan kaydırma çubuğunun eni (--sbw, konular.js) boşlukla doldurulur ki düzen oynamasın */
+html:has(.kp[open]) body{overflow:hidden;padding-right:calc(max(16px,env(safe-area-inset-right,0px)) + var(--sbw,0px))}
+
+.kp{position:fixed;inset:0 0 0 auto;margin:0;padding:0;border:0;border-left:1px solid var(--line);width:min(580px,100vw);max-width:none;height:100dvh;max-height:none;
+  background:var(--surface);color:var(--fg);overflow:hidden}
+.kp::backdrop{background:rgba(5,16,21,.55)}
+.kp[open]{animation:kp-side .4s cubic-bezier(.2,.7,.2,1) both}
+@keyframes kp-side{from{opacity:0;transform:translateX(40px)}to{opacity:1;transform:none}}
+@keyframes kp-up{from{opacity:0;transform:translateY(60px)}to{opacity:1;transform:none}}
+.kp-in{height:100%;display:flex;flex-direction:column}
+.kp-hd{display:flex;align-items:flex-start;justify-content:space-between;gap:12px;padding:24px 28px 16px;border-bottom:1px solid var(--line)}
+.kp-hd .eyebrow{margin:0 0 8px;letter-spacing:.06em}
+.kp-hd h2{font-size:clamp(1.5rem,4vw,2rem);line-height:1.08}
+.kp-x{flex:none;width:44px;height:44px;margin:-8px -10px 0 0;border:0;border-radius:50%;background:var(--surface2);display:grid;place-items:center}
+.kp-x svg{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round}
+.kp-body{flex:1;min-height:0;overflow-y:auto;overscroll-behavior:contain;padding:0 28px calc(28px + env(safe-area-inset-bottom,0px))}
+
+.kt-cols,.kt-h{display:grid;grid-template-columns:minmax(0,1fr) 46px 66px 12px;gap:4px 10px;align-items:baseline}
+.kt-cols{padding:12px 0 8px;font-size:.76rem;color:var(--muted)}
+.kt-cols span:nth-child(n+2){text-align:right}
+.kt{list-style:none;margin:0;padding:0}
+.kt>li{border-top:1px solid var(--line);padding:4px 0 12px}
+.kt-h{width:100%;min-height:44px;padding:8px 0 4px;border:0;background:none;text-align:left}
+.kt-h b{font-weight:600;line-height:1.3;overflow-wrap:anywhere}
+.kt-h .p,.kt-h .dl{font-family:var(--f-mono);text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.kt-h .p{font-weight:500}
+.kt-h .dl{font-size:.8rem;color:var(--muted)}
+.kt-h .dl.up{color:var(--up)} .kt-h .dl.down{color:var(--down)}
+.kt-h .ch{width:8px;height:8px;justify-self:end;align-self:center;border:solid var(--muted);border-width:0 2px 2px 0;transform:translateY(-2px) rotate(45deg);transition:transform .2s}
+.kt-h[aria-expanded="true"] .ch{transform:translateY(2px) rotate(225deg)}
+.kt-h .bar{grid-column:1/-1;margin-top:2px}
+button.kt-h:hover b{color:var(--accent)}
+.kt-w{margin:4px 0 0;font-family:var(--f-mono);font-size:.78rem;line-height:1.5;color:var(--muted);overflow-wrap:anywhere}
+.kt-ex{list-style:none;margin:10px 0 0;padding:2px 0 2px 14px;border-left:2px solid var(--line)}
+.kt-ex a,.kt-ex .t{display:block;padding:8px 0;min-height:40px;font-size:.92rem;line-height:1.4;color:var(--fg);text-decoration:none;overflow-wrap:anywhere}
+.kt-ex a>span:first-child{text-decoration:underline;text-decoration-color:var(--line);text-decoration-thickness:1px;text-underline-offset:3px}
+.kt-ex a:hover>span:first-child{color:var(--accent);text-decoration-color:currentColor}
+.kt-ex small{display:block;font-family:var(--f-mono);font-size:.74rem;color:var(--muted)}
+.kp .note{margin:0;padding-top:16px;border-top:1px solid var(--line)}
+.kp :focus-visible{outline-offset:2px}
+.kp-body :focus-visible{outline-offset:-2px}
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+
+@media (max-width:560px){
+  .kp{inset:auto 0 0;width:100%;height:calc(100dvh - 48px);border-left:0;border-top:1px solid var(--line);border-radius:18px 18px 0 0}
+  .kp[open]{animation-name:kp-up}
+  .kp-hd{padding:20px 16px 12px}
+  .kp-x{margin:-6px 0 0}
+  .kp-body{padding-inline:16px}
+}
+</style>

@@ -5,6 +5,7 @@ Kullanım: py -3 -m pipeline.schema_check site/public/data.json
 from __future__ import annotations
 
 import json
+import re
 import sys
 from numbers import Real
 
@@ -33,8 +34,65 @@ def _series(errs, path, s, n):
         errs.append(f"{path}: yalnız sayı içermeli")
 
 
+def _strings(value, limit):
+    return (isinstance(value, list) and len(value) <= limit
+            and all(isinstance(s, str) and s.strip() for s in value))
+
+
+def _ratio(value):
+    return _num(value) and 0 <= value <= 1
+
+
+def _check_topics(areas, errs):
+    if not isinstance(areas, list) or len(areas) != 1 or not isinstance(areas[0], dict):
+        errs.append("konular: tek alanlı liste olmalı")
+        return
+    area = areas[0]
+    total = area.get("total")
+    if (area.get("key") != "yapay-zeka" or area.get("name") != "Yapay zekâ"
+            or area.get("source") != "Hacker News" or area.get("radarNames") != ["Yapay zekâ (AI)"]
+            or type(area.get("days")) is not int or not 1 <= area["days"] <= 7
+            or type(total) is not int or total <= 0 or not _ratio(area.get("unmatchedShare"))):
+        errs.append("konular[0]: alan bilgileri veya unmatchedShare geçersiz")
+        return
+    rows = area.get("topics")
+    if not isinstance(rows, list) or len(rows) > 10:
+        errs.append("konular[0].topics: en çok 10 konu olmalı")
+        return
+    last, seen, keys = total, set(), set()
+    for i, row in enumerate(rows):
+        path = f"konular[0].topics[{i}]"
+        if not isinstance(row, dict) or not _strings([row.get("key"), row.get("name")], 2):
+            errs.append(f"{path}: key/name metin olmalı")
+            continue
+        count = row.get("count")
+        if type(count) is not int or not 0 <= count <= last or row["key"] in keys:
+            errs.append(f"{path}: count, sıra veya konu anahtarı geçersiz")
+        else:
+            last = count
+            keys.add(row["key"])
+        if not _ratio(row.get("share")) or not _strings(row.get("words"), 5):
+            errs.append(f"{path}: share veya words geçersiz")
+        if "delta" in row and not (isinstance(row["delta"], str)
+                                   and re.fullmatch(r"[+−-]\d+%", row["delta"])):
+            errs.append(f"{path}.delta: işaretli yüzde olmalı")
+        examples = row.get("examples")
+        if not isinstance(examples, list) or len(examples) > 3:
+            errs.append(f"{path}.examples: en çok 3 örnek olmalı")
+            continue
+        for e in examples:
+            if (not isinstance(e, dict) or not _strings([e.get("title"), e.get("url")], 2)
+                    or not re.fullmatch(r"https://news\.ycombinator\.com/item\?id=[0-9]+", e["url"])
+                    or e["url"] in seen or type(e.get("points")) is not int or e["points"] < 10):
+                errs.append(f"{path}.examples: başlık, url veya puan geçersiz")
+            else:
+                seen.add(e["url"])
+
+
 def validate(d: dict, real: bool = True) -> list[str]:
     errs: list[str] = []
+    if "konular" in d:
+        _check_topics(d["konular"], errs)
     errs += [f"{p}: null yazılmaz" for p in _nulls(d)]
     if d.get("schema") != 1:
         errs.append("schema: 1 olmalı")

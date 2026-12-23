@@ -7,6 +7,7 @@ import Ayrisma from "../components/scenes/Ayrisma.astro";
 import Radar from "../components/scenes/Radar.astro";
 import Gecmis from "../components/scenes/Gecmis.astro";
 import Kaynaklar from "../components/scenes/Kaynaklar.astro";
+import Konular from "../components/Konular.astro";
 // Yeni sahne: components/scenes/ altına bileşen + scripts/scenes/ altına çizici, sonra
 // buraya ve scripts/app.js içindeki SCENES listesine ekle (bkz. site/README.md).
 ---
@@ -21,6 +22,7 @@ import Kaynaklar from "../components/scenes/Kaynaklar.astro";
     <Gecmis />
     <Kaynaklar />
   </main>
+  <Konular />
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
   <script>
     import "../scripts/app.js";

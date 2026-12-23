@@ -24,6 +24,15 @@
 .tech .d{color:var(--c)}
 .grp[data-k="up"],.rtabs [data-k="up"]{--c:var(--up)} .grp[data-k="flat"],.rtabs [data-k="flat"]{--c:var(--flat)}
 .grp[data-k="down"],.rtabs [data-k="down"]{--c:var(--down)} .grp[data-k="new"],.rtabs [data-k="new"]{--c:var(--new)}
+/* Alt konusu olan satır: aynı ölçüde bir düğme. Adın yanındaki ok her genişlikte, yazılı ipucu yer varsa görünür */
+.grp{container-type:inline-size}
+button.tech{width:100%;border:0;border-top:1px solid var(--line);background:none;text-align:left}
+button.tech b{color:var(--accent);padding-right:14px;position:relative;width:fit-content;max-width:100%}
+button.tech b::after{content:"";position:absolute;right:3px;top:50%;width:6px;height:6px;border:solid currentColor;border-width:2px 2px 0 0;transform:translateY(-50%) rotate(45deg);transition:right .2s}
+button.tech:hover b::after{right:0}
+.tech .more{display:none;color:var(--accent)}
+.tech .more::before{content:" · ";color:var(--muted)}
+@container (min-width:300px){.tech .more{display:inline}}
 .tech .spark path{stroke:var(--c)}
 .grp .empty{margin:10px 0 0;padding-top:12px;border-top:1px solid var(--line);font-size:.85rem;color:var(--muted)}
 

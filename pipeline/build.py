@@ -25,6 +25,7 @@ from pathlib import Path
 
 from .collect import CONFIG, DAILY, load_config
 from .stopwords import for_lang
+from .topics import summarize_topics
 
 REGIONS = {"world": "Dünya", "tr": "Türkiye", "us": "ABD"}
 BASE_DAYS = 30
@@ -412,6 +413,9 @@ def build(daily_dir: Path = DAILY, cfg: dict | None = None, today: date | None =
     kk = kaynaklar(cfg, set(tday))
     if kk:
         data["kaynaklar"] = kk
+    areas = summarize_topics(Path(daily_dir).parent / "topics", today)
+    if areas:
+        data["konular"] = areas
     return data
 
 

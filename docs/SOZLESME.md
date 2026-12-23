@@ -61,6 +61,36 @@ Kurallar:
 - `series` elemanları sayı, en eski solda. Eksik gün için hat önceki değeri taşır, `null` yazmaz.
 - Alan eksikse site çökmez: o bölümü gizler. Bilinmeyen alanı yok sayar. `schema` artarsa site eskiyi okumaya devam eder.
 
+## Alt konular: "ne konuşuluyor" (`data/topics/`, `data.json` içinde `konular`)
+
+Amaç: "yapay zekâ konuşuluyor" yerine "yapay zekâda en çok ne konuşuluyor". İlk sürüm yalnız yapay zekâ, yalnız Hacker News.
+
+Günlük ham dosya `data/topics/YYYY-MM-DD.json` (hat yazar; gün ve pencere anlamı `data/daily` ile aynı):
+
+```json
+{ "date": "2026-12-22", "collectedAt": "…Z", "source": "hn", "area": "yapay-zeka", "scanned": 1230, "total": 262,
+  "unmatched": 70, "topics": { "kodlama": { "count": 41, "terms": { "claude code": 9 } } },
+  "unmatchedTerms": { "kelime": 4 },
+  "examples": [ { "id": "46012345", "title": "…", "points": 120, "topics": ["kodlama"] } ] }
+```
+
+Site verisi, `data.json` içinde isteğe bağlı alan:
+
+```json
+"konular": [ { "key": "yapay-zeka", "name": "Yapay zekâ", "radarNames": ["Yapay zekâ (AI)"], "source": "Hacker News",
+  "days": 7, "total": 1784, "unmatchedShare": 0.31,
+  "topics": [ { "key": "kodlama", "name": "Kodlama", "count": 235, "share": 0.132, "delta": "+18%",
+    "words": ["claude code", "copilot"],
+    "examples": [ { "title": "…", "url": "https://news.ycombinator.com/item?id=46012345", "points": 585 } ] } ] } ]
+```
+
+- `share` ve `unmatchedShare` 0-1 arası orandır (binde ya da yüzde değil). Payda `total`: alana giren başlık sayısı.
+- Bir başlık birden çok konuya girebilir; payların toplamı 1 etmek zorunda değildir, site bunu söyler.
+- `delta`: son 7 günün payı ile önceki 7 günün payı arasındaki değişim (metin, işaretli). İki haftanın verisi eksikse ya da sayı küçükse alan yazılmaz, site "—" gösterir.
+- `topics` `count` azalan sırada. `words` en çok 5, `examples` en çok 3. Örnek yoksa boş liste.
+- `examples[].url` her zaman Hacker News tartışma sayfasıdır; gönderinin dış adresi yazılmaz. `title` dış metindir: site kaçışlar, İngilizce olduğunu `lang="en"` ile işaretler.
+- `radarNames`: radarda bu alana açılan teknoloji adları.
+
 ## Yayın
 
 `main`'e her itme ve zamanlanmış çalışma sonrası Actions siteyi derler, GitHub Pages yayınlar (`.github/workflows/pages.yml`). Adres: `https://emrebhcc.github.io/nabiz/`. Site `data.json`'u göreli adresten çeker (`BASE_URL + "data.json"`).

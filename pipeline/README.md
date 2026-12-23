@@ -1,8 +1,8 @@
 # Nabız veri hattı (`pipeline/`)
 
-İki adım, iki çıktı (sözleşme: `docs/SOZLESME.md`):
+İki adım (sözleşme: `docs/SOZLESME.md`):
 
-1. **Toplama** `python -m pipeline.collect` → `data/daily/YYYY-MM-DD.json` (kaynak başına ham sayım).
+1. **Toplama** `python -m pipeline.collect` → `data/daily/YYYY-MM-DD.json` (kaynak başına ham sayım) ve HN için `data/topics/YYYY-MM-DD.json`.
 2. **Çıkarım** `python -m pipeline.build --out <yol>` → site verisi (`site/public/data.json` şeması).
 
 Kaynaklar ve kullanım koşulları: `docs/KAYNAKLAR.md`. Yapılandırma: `pipeline/sources.json`.
@@ -34,6 +34,30 @@ py -3 -m pytest pipeline                         # ağsız testler (pipeline/tes
   için yalnız eksik kayıtlar eklenir. Mevcut kayıtlar ve toplama zamanı korunur. Wikipedia D günü için
   canlı koşudaki gibi D−1'i sorgular. HN ve Stack Overflow için canlı toplama zamanından önceki 24 saat,
   arşivden oluşturulan günlerde tam UTC günü kullanılır. RSS ve sık 429 dönen GDELT geçmişte sorgulanmaz.
+
+## Yapay zekâ alt konuları (`topics.py`, `topics.json`)
+
+- HN çekimi iki sayım için ortaktır. `topics` dizini `--out-dir` ile seçilen günlük dizinin yanındadır.
+  HN başarılıysa bugünün konu dosyası yenilenir. Geçmişte aynı pencereyle yalnız eksik konu dosyaları
+  tamamlanır (en çok 14 gün, `--backfill-days 0` ile kapalı). Günlük sayım zaten varsa yalnız HN çekilir.
+- Sözlükte `area` doğrudan, `ambiguous` ise `context` ile birlikte alanı belirler. Her konu için
+  `pattern` aranır, `exclude` eşleşirse konu elenir. Kalıplar sözcük sınırlarında, büyük/küçük harf
+  ayrımı olmadan uygulanır. Bir başlık birden çok konuya sayılabilir. Genel sözcükler elendikten sonra
+  tekil ve çoğul biçimler basit İngilizce son ek kurallarıyla birleştirilir. Sözcükler ve bitişik
+  iki sözcüklü ifadeler başlık başına bir kez sayılır. Sürümler korunur (`gpt-6.3 astra`, `deepseek v4.1`).
+- Haftalık `words` seçiminde genel terimler ve konunun `stop` listesindekiler elenir. Tek sözcükler
+  en az üç başlıkta, sürümlü veya belirli isimlerle biten ifadeler en az iki, diğer ifadeler en az üç
+  başlıkta geçmelidir. Konu içi sıklık, diğer konu-başlık eşleşmelerindeki sıklığın en az 1,3 katı
+  olmalıdır (diğerlerindeki sayıya 1 eklenir). Tek konu varsa bu karşılaştırma atlanır.
+  Sıralama başlık sayısı × log₂(1 + en fazla 12 ile sınırlanan sıklık oranı) ile yapılır.
+  İfadeler 2,5, sürümlü ifadeler 3,5 katsayısı alır. Ortak sözcük içermeyen en çok beş sonuç gösterilir.
+  Eski günlükler okunur, içermedikleri ifadeler geriye dönük üretilemez.
+- Son yedi takvim gününde alana giren başlık yoksa `konular` yazılmaz. Payda eşleşmeyenler dahil
+  tüm alan başlıklarıdır. `days` mevcut gün sayısıdır. İki hafta da tam ve her birinde konu en az
+  10 kez geçmişse `delta` payın göreli değişimidir (yeni pay / eski pay − 1).
+- Son haftada en az 10 puanlı HN gönderilerinden `example` kalıbına uyanlar puan sırasıyla seçilir.
+  Aynı kimlik veya sözcük kümelerinde en az %65 Jaccard benzerliği tekrar sayılır. Eşleşen konular
+  arasında önce en az örneği olan, eşitlikte daha az başlığı olan seçilir. Bağlantı HN tartışmasına gider.
 
 ## Kelime işleme (`text.py`)
 

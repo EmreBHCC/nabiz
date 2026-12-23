@@ -1,0 +1,116 @@
+{
+  "area": "ai|artificial intelligence|genai|llms?|language models?|machine learning|deep learning|neural networks?|chatgpt|openai|anthropic|deepmind|gpt[ -]?\\d\\w*|gpt|deepseek|ollama|qwen\\w*|llama\\.cpp|claude (?:code|opus|sonnet|haiku)|github copilot|agentic|coding agents?|prompt injection|vibe[- ]cod\\w+|chatbots?|hugging face|aiops|stable diffusion|midjourney|codex cli",
+  "ambiguous": "claude|gemini|mistral|llama|codex|grok",
+  "context": "models?|tokens?|inference|prompts?|agents?|coding|api|cli|context window|opus|sonnet|flash|[2-9]\\.\\d+",
+  "topics": {
+    "kodlama": {
+      "name": "Kodlama",
+      "pattern": "code|coding|coders?|programming|programmers?|developers?|debugging|software engineering|software engineers?|github copilot|codex|codebases?|pull requests?|vibe[- ]cod\\w+|refactoring|vscode|ide|software development|debug|programmer|github|git commits?|devs|opencode",
+      "exclude": "qr code|code of conduct|erasure coding|phone (?:pin|password)|passcode",
+      "example": "coding|programming|claude code|code review|software development|codebases?|copilot",
+      "stop": [
+        "programming",
+        "developer",
+        "coder",
+        "software"
+      ]
+    },
+    "ajanlar": {
+      "name": "Ajanlar ve araçlar",
+      "pattern": "agents?|agentic|mcp|tool calling|function calling|multiagent|workflows?|plugins?|agent skills|orchestrat\\w+|cli|assistants?|copilot|chatbots?|claude code",
+      "exclude": "ssh[- ]agent|user[- ]agent|fbi agent|secret agent",
+      "example": "agents?|agentic|mcp|chatbots?|assistants?",
+      "stop": [
+        "assistant",
+        "claude code"
+      ]
+    },
+    "modeller": {
+      "name": "Modeller ve değerlendirme",
+      "pattern": "models?|benchmarks?|evals?|evaluating|fine[- ]?tun\\w+|pretraining|reasoning|open weights?|gpt[- ]?\\d\\w*|(?:gemini|claude|opus|sonnet|llama|qwen|deepseek)[ -]?v?\\d\\w*|distillation|transformers?|neural networks?|hallucinat\\w+|training|datasets?|embeddings?|context windows?|rag|retrieval|reinforcement learning|open-weight|tokens?|tokenization|multimodal|pretrain\\w*|opus|sonnet|fine-tuned|context length",
+      "exclude": "business model|pricing model|3d model|threat model|model context protocol|mental model|modelling agencies|fashion brands",
+      "example": "models?|benchmarks?|evals?|reasoning|fine[- ]?tuning|open[- ]weights?|neural networks?",
+      "stop": [
+        "evaluation"
+      ]
+    },
+    "guvenlik": {
+      "name": "Güvenlik ve gizlilik",
+      "pattern": "security|safety|privacy|attacks?|malware|vulnerabilit\\w+|prompt injection|jailbreak\\w*|ransomware|phishing|exploits?|cyber\\w+|hacking|leaks?|sandbox\\w*|permissions?|guardrails?|surveillance|scams?|data breaches?|api keys?|kill switch|scammers?|cyber|hacks?",
+      "example": "security|safety|privacy|cyber\\w+|vulnerabilit\\w+|attacks?|prompt injection|malware|jailbreak\\w*",
+      "stop": [
+        "security",
+        "safety",
+        "privacy"
+      ]
+    },
+    "ekonomi": {
+      "name": "İş ve ekonomi",
+      "pattern": "jobs?|hiring|layoffs?|unemployment|workforce|labor market|salaries|funding|valuation|investors?|investment\\w*|revenue|profits?|billion|million dollars|bubble|stocks?|ipo|econom\\w+|pricing|costs?|spending|startups?|raises \\$?\\d+\\w*|productivity|enterprise|businesses|subscriptions?",
+      "exclude": "cost of refutation|economic and reputational",
+      "example": "jobs?|layoffs?|hiring|funding|valuation|revenue|investors?|bubble|labor market|productivity|pricing",
+      "stop": [
+        "job",
+        "economy",
+        "economic"
+      ]
+    },
+    "hukuk": {
+      "name": "Hukuk ve politika",
+      "pattern": "copyright|lawsuits?|sues?|sued|suing|courts?|legislation|regulat\\w+|antitrust|government|pentagon|congress|white house|ai act|ai law|ai policy|legal|liability|patents?|ban(?:s|ned|ning)?|lawmakers?|(?:[a-z]+ act (?:would|will|requires?|introduced|against|brings)|trace act|ai bill|bill (?:would|requires?))",
+      "exclude": "patent agencies",
+      "example": "lawsuits?|copyright|legislation|regulat\\w+|antitrust|sues?|sued|ai act|lawmakers?|(?:[a-z]+ act (?:would|will|requires?|introduced|against|brings)|trace act|ai bill|bill (?:would|requires?))",
+      "stop": [
+        "law",
+        "policy",
+        "legal"
+      ]
+    },
+    "yerel": {
+      "name": "Yerel çalıştırma ve donanım",
+      "pattern": "local(?:ly)?|offline (?:ai|llms?|models?|inference|assistant)|(?:run|running|works?|runs|llms?|models?|ai) offline|on[- ]device|self[- ]host\\w*|gpus?|vram|nvidia|tpu\\w*|hardware(?! (?:engineering|design|development|engineers?))|chips?|data ?centers?|inference|quantiz\\w+|ollama|llama\\.cpp|apple silicon|cuda",
+      "exclude": "nvidia ceo|local files",
+      "example": "gpus?|vram|hardware|chips?|data ?centers?|ollama|local (?:ai|llms?|models?)|on-device|quantiz\\w*",
+      "stop": [
+        "local",
+        "locally",
+        "offline",
+        "hardware"
+      ]
+    },
+    "bilim": {
+      "name": "Bilim ve sağlık",
+      "pattern": "medical|medicine|healthcare|health|doctors?|patients?|clinical|diagnos\\w+|cancer|protein\\w*|biology|(?<!kv )(?<!cache )physics|scientific|scientists?|drug discovery|math(?:ematics)?|theorems?|hospitals?",
+      "exclude": "anthropic/theorem|computer scientists",
+      "example": "medicine|medical|healthcare|patients?|clinical|math(?:ematics)?|protein\\w+|cancer|scientific (?:discoveries|discovery|experiments?)",
+      "stop": [
+        "science",
+        "scientific",
+        "health",
+        "medical"
+      ]
+    },
+    "toplum": {
+      "name": "Toplum, eğitim ve sanat",
+      "pattern": "schools?|students?|teachers?|education|teaching|universit\\w+|classrooms?|homework|kids|children|teens?|society|art(?! into (?:a )?science)|artists?|music|songs?|films?|movies?|images?|video (?:generation|creation|editing|games?|models?|generator)|(?:generate|generating|generated|synthetic|fake|ai) videos?|authors?|writers?|creative|creativity|slop|deepfakes?|books?|journalism|poetry|gaming|games?|media|photos?|photography",
+      "exclude": "state of the art|teaching open|video calls?|targets? .*school",
+      "example": "education|students?|teachers?|schools?|artists?|music|poetry|slop|deepfakes?|image generation|ai art|society",
+      "stop": [
+        "society",
+        "education",
+        "art"
+      ]
+    },
+    "arayuz": {
+      "name": "Sohbet, ses ve istemler",
+      "pattern": "chats?|chatting|conversations?|voice|speech|audio|text[- ]to[- ]speech|transcri\\w+|prompts?|prompting|interfaces?|webui|dictation|conversational",
+      "example": "voice|audio|speech|chat|prompts?(?![- ]injection)|prompting|interfaces?",
+      "stop": [
+        "chat",
+        "voice",
+        "prompt",
+        "audio"
+      ]
+    }
+  }
+}

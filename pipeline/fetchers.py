@@ -113,7 +113,8 @@ def fetch_wikipedia(src: dict, http: Http, start: datetime, end: datetime, day: 
 # --- Hacker News (Algolia) -----------------------------------------------------------------------
 
 def parse_hn(j: dict) -> list[dict]:
-    return [{"text": h.get("title") or h.get("story_title") or "", "tags": []} for h in j.get("hits", []) if h.get("title")]
+    return [{"text": h["title"], "tags": [], "id": h.get("objectID"), "points": h.get("points")}
+            for h in j.get("hits", []) if h.get("title")]
 
 
 def fetch_hn(src: dict, http: Http, start: datetime, end: datetime, day: date) -> list[dict]:

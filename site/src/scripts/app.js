@@ -2,6 +2,7 @@
 // Veri tek kaynaktan gelir: BASE_URL + "data.json" (şema: docs/SOZLESME.md).
 import { $, isArr, isObj, reduce, toast } from "./util.js";
 import * as header from "./header.js";
+import * as konular from "./konular.js";
 import * as giris from "./scenes/giris.js";
 import * as gundem from "./scenes/gundem.js";
 import * as ayrisma from "./scenes/ayrisma.js";
@@ -41,6 +42,7 @@ function renderScene(id, mod, d) {
 function renderAll() {
   header.render(DATA);
   SCENES.forEach(([id, mod]) => renderScene(id, mod, DATA));
+  konular.render(DATA); // radardan sonra: açık panel yeni veriye geçer
   buildDots();
 }
 
@@ -121,6 +123,7 @@ document.addEventListener("click", (e) => {
 
 gundem.bind();
 radar.bind();
+konular.bind();
 gecmis.bind();
 
 function startTracking() {

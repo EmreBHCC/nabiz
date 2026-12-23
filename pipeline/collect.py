@@ -18,6 +18,7 @@ from pathlib import Path
 from .fetchers import FETCHERS
 from .net import FetchError, Http
 from .tech import TechMatcher
+from .topics import write_topics
 from .text import build_lemmatizer, count_terms
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -125,7 +126,10 @@ def run_day(day: date, start: datetime, end: datetime, sources: list[dict], http
     if not recs:
         log(f"  {day}: hiçbir kaynak veri vermedi, dosya yazılmadı")
         return None, failed, recs
-    path = write_day(out_dir, day, recs, datetime.now(UTC))
+    stamp = datetime.now(UTC)
+    path = write_day(out_dir, day, recs, stamp)
+    if "hn" in got:
+        write_topics(out_dir.parent / "topics", day, stamp, got["hn"])
     return path, failed, recs
 
 
@@ -169,13 +173,18 @@ def main(argv: list[str] | None = None) -> int:
             existing = body.get("sources", [])
             present = {r["id"] for r in existing}
             missing = [s for s in bsrc if s["id"] not in present]
-            if not missing:
+            topics_dir = out_dir.parent / "topics"
+            need_topics = k <= 14 and not (topics_dir / target.name).exists()
+            extra = [s for s in bsrc if need_topics and s["id"] == "hn" and "hn" in present]
+            if not missing and not extra:
                 continue
             stamp = datetime.fromisoformat(body["collectedAt"].replace("Z", "+00:00")) if body else now
             # Canlı koşunun penceresini koru. Arşivden üretilen günler tam UTC günüdür.
             stop = stamp if stamp.date() == d else datetime(d.year, d.month, d.day, tzinfo=UTC) + timedelta(days=1)
             log(f"== geri doldurma {d}")
-            got, _ = fetch_all(missing, http, stop - timedelta(days=1), stop, d)
+            got, _ = fetch_all(missing + extra, http, stop - timedelta(days=1), stop, d)
+            if need_topics and "hn" in got:
+                write_topics(topics_dir, d, stamp, got["hn"])
             added = build_records(missing, got, matcher)
             if added:
                 write_day(out_dir, d, existing + added, stamp)
