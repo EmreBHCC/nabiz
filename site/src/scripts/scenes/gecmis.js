@@ -13,7 +13,7 @@ function prepare(d) {
   if (!isObj(t) || !Array.isArray(t.series)) return [];
   return t.series
     .filter((s) => isObj(s) && s.name != null && nums(s.values).length >= 2)
-    .map((s, i) => ({ key: String(s.key != null ? s.key : s.name), name: String(s.name), v: nums(s.values), c: PALETTE[i % PALETTE.length] }));
+    .map((s, i) => ({ key: String(s.key != null ? s.key : s.name), name: String(s.name), v: nums(s.values).map((x) => x / 10) /* binde → yüzde */, c: PALETTE[i % PALETTE.length] }));
 }
 
 function renderTChips() {

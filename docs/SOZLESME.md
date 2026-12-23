@@ -57,6 +57,7 @@ Kurallar:
 - `x`: kelimenin bugünkü yoğunluğunun son 30 günlük ortalamasına oranı (çarpan). Bölge başına en çok 8 kelime, `x` azalan sırada.
 - `radar.*[].delta`: 90 gün önceki paya göre yüzde değişim (metin, işaretli). `new` öğesinde yerine `firstSeenDays`.
 - Bir teknoloji `up` ya da `new` sayılmak için en az 3 bağımsız kaynakta görünmeli (`sources >= 3`).
+- `radar` ve `tarih` serilerinin birimi 1000 yazı başına yazıdır (binde); site yüzde gösterecekse 10'a böler.
 - `series` elemanları sayı, en eski solda. Eksik gün için hat önceki değeri taşır, `null` yazmaz.
 - Alan eksikse site çökmez: o bölümü gizler. Bilinmeyen alanı yok sayar. `schema` artarsa site eskiyi okumaya devam eder.
 
