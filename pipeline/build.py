@@ -6,7 +6,7 @@ Kullanım:
 
 Yöntem (ayrıntısı pipeline/README.md):
 - Gündem x = gözlenen / beklenen. Kaynak s için beklenen = bugünkü yazı sayısı * kelimenin s'deki son 30
-  günlük payı (en az "günde 1 yazı" tabanı). Yalnız en az MIN_BASE_DAYS günlük geçmişi olan kaynaklar katılır;
+  günlük payı (toplam beklenti en az 1). Yalnız en az MIN_BASE_DAYS günlük geçmişi olan kaynaklar katılır;
   böylece geçmişi olmayan yeni bir kaynak tabanı bozmaz.
 - Teknoloji payı = teknolojiyi anan yazı / o günkü toplam yazı (aynı kaynak kümesi üzerinden).
   Durum: son 7 gün ile karşılaştırma penceresi (90 gün önce; geçmiş yetmezse en eski 7 gün).
@@ -19,16 +19,19 @@ import json
 import re
 import sys
 import unicodedata
-from collections import defaultdict
+from collections import Counter, defaultdict
 from datetime import date, timedelta
 from pathlib import Path
 
 from .collect import CONFIG, DAILY, load_config
+from .stopwords import for_lang
 
 REGIONS = {"world": "Dünya", "tr": "Türkiye", "us": "ABD"}
 BASE_DAYS = 30
 MIN_BASE_DAYS = 7
-MIN_OBS = 5
+MIN_OBS = 4
+MIN_SINGLE_OBS = 5
+BIGRAM_SHARE = 0.75
 Z_MIN = 3.0  # Poisson z: (gözlenen - beklenen) / kök(beklenen); tek tük isim gürültüsünü eler
 MIN_DAYS_SEEN = 3  # radar: pencerede en az bu kadar farklı günde anılmalı (tek günlük sıçrama değil)
 GUNDEM_N = 8
@@ -104,16 +107,16 @@ class Baseline:
         nsrc = 0
         for s in elig:
             c = s["terms"].get(term, 0)
-            n_days, n_art, tot = self.history(s["id"], d)
+            _, n_art, tot = self.history(s["id"], d)
             if n_art <= 0:
                 continue
             p_base = tot.get(term, 0) / n_art
-            floor = 1.0 / (n_art / n_days)  # günde en az 1 yazı varsayımı
-            exp += s["articles"] * max(p_base, floor)
+            exp += s["articles"] * p_base
             obs += c
             nsrc += c > 0
+        exp = max(1.0, exp)
         self.last_exp = exp
-        return (obs / exp if exp > 0 else 0.0), int(obs), nsrc
+        return obs / exp, int(obs), nsrc
 
 
 def _overlaps(a: str, b: str) -> bool:
@@ -129,23 +132,43 @@ def gundem_candidates(bl: Baseline, d: date, limit: int) -> list[tuple[str, floa
     elig = bl.eligible(d)
     if not elig:
         return []
-    need = min(2, len(elig))
-    terms: set[str] = set()
+    stops = for_lang("tr" if bl.region == "tr" else "en")
+    counts = Counter()
     for s in elig:
-        terms.update(t for t, c in s["terms"].items() if c >= 2)
+        counts.update(s["terms"])
+    links: dict[str, set[str]] = defaultdict(set)
     scored = []
-    for t in terms:
+    for t, count in counts.items():
+        parts = t.split()
+        if stops.intersection(parts):
+            continue
+        if len(parts) == 2 and count >= BIGRAM_SHARE * MIN_OBS:
+            a, b = parts
+            if counts[a] and counts[b] and count >= BIGRAM_SHARE * max(counts[a], counts[b]):
+                links[a].add(b)
+                links[b].add(a)
+        if count < MIN_OBS:
+            continue
         x, obs, nsrc = bl.score(d, t, elig)
         exp = bl.last_exp
         z = (obs - exp) / (exp ** 0.5) if exp > 0 else 0.0
-        if obs >= MIN_OBS and nsrc >= need and x > 1.0 and z >= Z_MIN:
+        minimum = MIN_SINGLE_OBS if nsrc == 1 else MIN_OBS
+        if obs >= minimum and round(x, 1) > 1.0 and z >= Z_MIN:
             scored.append((t, x))
     scored.sort(key=lambda kv: (-kv[1], kv[0]))
     picked: list[tuple[str, float]] = []
+    covered: set[str] = set()
     for t, x in scored:
-        if any(_overlaps(t, p) for p, _ in picked):
+        if covered.intersection(t.split()) or any(_overlaps(t, p) for p, _ in picked):
             continue
         picked.append((t, x))
+        # A B ve B C güçlü bağlarsa A seçildiğinde C de temsil edilmiş olur.
+        pending = t.split()
+        while pending:
+            word = pending.pop()
+            if word not in covered:
+                covered.add(word)
+                pending.extend(links[word])
         if len(picked) >= limit:
             break
     return picked
@@ -175,6 +198,8 @@ def gundem_series(bl: Baseline, d: date, term: str) -> list[float]:
 def share_by_day(idx: dict[date, dict[str, dict]], dates: list[date], src_set: set[str]) -> dict[date, tuple[int, dict[str, int]]]:
     out = {}
     for d in dates:
+        if not src_set.issubset(idx.get(d, {})):
+            continue
         n = 0
         tech: dict[str, int] = defaultdict(int)
         for sid, s in idx.get(d, {}).items():
@@ -225,36 +250,40 @@ def radar(idx: dict[date, dict[str, dict]], today: date) -> tuple[dict, dict, bo
     if span < 2 * RECENT or not ref or not recent_present or set(ref) & set(recent):
         return {}, {}, ref_is_90  # karşılaştırılacak ayrık pencere yok
 
-    def present(ds):
-        out = set()
-        for d in ds:
-            out.update(idx[d].keys())
-        return out
-    src_set = present(ref) & present(recent_present)  # iki pencerede de olan kaynaklar: karışım kayması yok
+    def regular(ds):
+        ids = set().union(*(idx[d] for d in ds))
+        return {sid for sid in ids if sum(sid in idx[d] for d in ds) > len(ds) / 2}
+
+    src_set = regular(ref) & regular(recent_present)
     if not src_set:
         return {}, {}, ref_is_90
     all_days = [today - timedelta(days=k) for k in range(TARIH_DAYS - 1, -1, -1)]
-    sh = share_by_day(idx, [d for d in all_days if d in idx], src_set)
+    sh = share_by_day(idx, sorted(set(all_days) | set(ref)), src_set)
+    recent_present = [d for d in recent_present if d in sh]
+    ref = [d for d in ref if d in sh]
+    if not recent_present or not ref:
+        return {}, {}, ref_is_90
 
     techs: set[str] = set()
     for d in recent_present + ref:
-        for s in idx[d].values():
+        for sid in src_set:
+            s = idx[d][sid]
             techs.update(s.get("techTerms", {}).keys())
 
     def series(tech: str, n: int) -> list[float]:
         vals = []
-        for k in range(n - 1, -1, -1):
-            d = today - timedelta(days=k)
+        for d in all_days:
             if d in sh and sh[d][0] > 0:
                 vals.append(round(1000 * sh[d][1].get(tech, 0) / sh[d][0], 3))  # 1000 yazı başına
             else:
                 vals.append(None)
-        return carry(vals)
+        return carry(vals)[-n:]
 
     def n_sources(tech: str) -> int:
         ids = set()
         for d in recent_present:
-            for sid, s in idx[d].items():
+            for sid in src_set:
+                s = idx[d][sid]
                 if s.get("techTerms", {}).get(tech, 0) > 0:
                     ids.add(sid)
         return len(ids)

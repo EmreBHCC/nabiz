@@ -5,7 +5,7 @@ from datetime import date, timedelta
 
 import pytest
 
-from pipeline.build import build, carry, fmt_delta, slug
+from pipeline.build import Baseline, build, carry, fmt_delta, gundem_candidates, radar, slug
 from pipeline.schema_check import validate
 
 TODAY = date(2026, 11, 28)
@@ -128,6 +128,53 @@ def test_helpers():
     assert carry([None, 1.0, None, 2.0]) == [0.0, 1.0, 1.0, 2.0]
     assert fmt_delta(212.4) == "+212%" and fmt_delta(-31) == "−31%"
     assert slug("AI ajanları") == "ai-ajanlari" and slug("C++") == "cpp"
+
+
+def test_single_source_and_shared_floor():
+    idx = {TODAY - timedelta(days=k): {
+        sid: {"id": sid, "region": "tr", "articles": 100, "terms": {}}
+        for sid in ("a", "b", "c")
+    } for k in range(8)}
+    bl = Baseline(idx, "tr", {})
+    assert gundem_candidates(bl, TODAY, 8) == []
+    idx[TODAY]["a"]["terms"] = {"ada": 9, "ada yolu": 8, "zayıf": 4, "ortak": 3}
+    idx[TODAY]["b"]["terms"] = {"ortak": 1}
+    assert gundem_candidates(bl, TODAY, 8) == [("ada", 9), ("ortak", 4)]
+
+
+def _single_source_candidates(region, terms):
+    idx = {TODAY - timedelta(days=k): {
+        "s": {"id": "s", "region": region, "articles": 100, "terms": {} if k else terms}
+    } for k in range(8)}
+    return gundem_candidates(Baseline(idx, region, {}), TODAY, 30)
+
+
+def test_stopwords_in_archived_counts():
+    english = "in made even become well".split()
+    turkish = "söyledi başka arasında sonrası yapan".split()
+    for region, words, topic in [("tr", turkish + english, "seçim"), ("us", english, "summit")]:
+        terms = dict.fromkeys(words + [topic + " made"], 20)
+        terms[topic] = 8
+        assert _single_source_candidates(region, terms) == [(topic, 8)]
+
+
+def test_bigram_chain_requires_high_coverage_on_both_sides():
+    terms = {"alpha": 20, "beta": 18, "gamma": 17, "alpha beta": 16, "beta gamma": 15,
+             "delta": 10, "gamma delta": 9}
+    # Son çift delta'nın %90'ını, gamma'nın yalnız %53'ünü açıklıyor.
+    assert _single_source_candidates("us", terms) == [("alpha", 20), ("delta", 10)]
+
+
+def test_partial_day_does_not_inflate_radar():
+    idx = {TODAY - timedelta(days=k): {
+        "large": {"articles": 900, "techTerms": {}},
+        "small": {"articles": 100, "techTerms": {"Test": 20}},
+    } for k in range(20)}
+    del idx[TODAY - timedelta(days=1)]["large"]
+    out, history, _ = radar(idx, TODAY)
+    assert out["flat"][0]["delta"] == "+0%"
+    assert out["flat"][0]["series"][-3:] == [20, 20, 20]
+    assert history["series"][0]["values"][-3:] == [20, 20, 20]
 
 
 def test_schema_check_catches_errors():

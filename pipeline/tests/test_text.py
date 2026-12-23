@@ -56,6 +56,11 @@ def test_document_frequency_not_raw_count():
     assert c["zam"] == 2
 
 
+def test_general_verbs_and_mixed_language_headlines():
+    assert count_terms(["Seçim sonrası başka in made söyledi kupa"], "tr") == {"seçim": 1, "kupa": 1}
+    assert count_terms(["Even made summit become well"], "en") == {"summit": 1}
+
+
 def test_html_and_numbers_removed():
     c = count_terms(["<p>Deprem <b>2026</b> yılında 5,4 büyüklüğünde</p>"], "tr")
     assert "deprem" in c

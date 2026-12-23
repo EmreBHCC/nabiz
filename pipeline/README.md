@@ -30,8 +30,10 @@ py -3 -m pytest pipeline                         # ağsız testler (pipeline/tes
   günün son koşusu o günü temsil eder.
 - Çalışmayan kaynak (HTTP hatası, 429, robots engeli, boş pencere) loglanır ve atlanır; hat çökmez.
   Hiçbir kaynak veri vermezse dosya yazılmaz ve çıkış kodu 2 olur.
-- Geri doldurma yalnız tarih aralığıyla sorgulanabilen kaynaklarla (`backfill: true`: Wikipedia, HN, Stack
-  Overflow, GDELT) ve yalnız dosyası olmayan geçmiş günler için yapılır. Bu günlerde RSS kaynakları yoktur.
+- Son 30 güne kadar eksik dosyalar ve eksik kaynaklar kontrol edilir. Wikipedia, HN ve Stack Overflow
+  için yalnız eksik kayıtlar eklenir. Mevcut kayıtlar ve toplama zamanı korunur. Wikipedia D günü için
+  canlı koşudaki gibi D−1'i sorgular. HN ve Stack Overflow için canlı toplama zamanından önceki 24 saat,
+  arşivden oluşturulan günlerde tam UTC günü kullanılır. RSS ve sık 429 dönen GDELT geçmişte sorgulanmaz.
 
 ## Kelime işleme (`text.py`)
 
@@ -56,10 +58,14 @@ py -3 -m pytest pipeline                         # ağsız testler (pipeline/tes
 ## Puanlama (`build.py`)
 
 **Gündem (x).** Bölgenin haber kaynakları (`kind: news`) için: x = gözlenen / beklenen. Kaynak s'de beklenen =
-bugünkü yazı sayısı × kelimenin s'deki son 30 günlük payı; pay en az "günde 1 yazı" tabanına çekilir (hiç
-görülmemiş kelimede x ≈ bugün geçtiği yazı sayısı). Yalnız **en az 7 günlük geçmişi olan** kaynaklar katılır,
-böylece yeni eklenen kaynak tabanı bozmaz. Aday şartı: en az 5 yazı, (varsa) en az 2 kaynak, Poisson z ≥ 3.
-Örtüşen adaylardan (aynı kelimeyi paylaşan) yüksek x'li olan kalır; bölge başına en çok 8, x azalan.
+bugünkü yazı sayısı × kelimenin s'deki önceki 30 günlük payı. **En az 7 günlük geçmişi olan** kaynakların
+beklentileri toplanır ve toplam en az 1 alınır. Böylece terimin hiç geçmediği kaynaklar x'i düşürmez.
+Poisson z = (gözlenen − beklenen) / √beklenen en az 3, gösterilen x ise 1'den büyük olmalı.
+İki veya daha çok kaynakta toplam 4 yazı yeterli. Tek kaynakta ek destek için en az 5 yazı gerekir.
+Durak sözcükleri içeren terimler eski günlük dosyalar okunurken de elenir. Türkçe için yaygın İngilizce
+işlev sözcükleri de süzülür. Bir bigram her iki kelimenin de günlük belge sayısının en az %75'ini
+açıklıyorsa kelimeler bağlanır. Zincir boyunca bağlı kelimelerden ve örtüşen adaylardan x'i en yüksek
+olan kalır. Eşitlikte alfabetik sıra kullanılır. Bölge başına en çok 8 terim azalan x ile gösterilir.
 `series` = son 14 günün x'i. Geçmişi olan kaynak yoksa o bölgenin gündemi **yazılmaz** (uydurma yok).
 
 **Soğuk başlangıç.** Geri doldurma ile Wikipedia (3 bölge), HN ve Stack Overflow ilk koşuda 30 gün geçmişle
@@ -68,7 +74,8 @@ hesaba girer. GDELT geri doldurmayı destekler ama sık 429 döndüğü için g�
 sürece `early: true`.
 
 **Teknoloji radarı.** Pay = teknolojiyi anan yazı / toplam yazı; hem son 7 günde hem karşılaştırma penceresinde
-verisi olan kaynak kümesi üzerinden (kaynak karışımı değişince oran kaymasın). Karşılaştırma penceresi 90 gün
+mevcut günlerin yarısından fazlasında görülen ortak kaynaklar üzerinden hesaplanır. Bu kümeden bir kaynak
+eksikse gün pencere hesabına girmez ve iki seri de önceki değeri taşır. Karşılaştırma penceresi 90 gün
 önceki 7 gün; geçmiş yetmezse **en eski 7 gün** (şimdilik böyle, `delta` buna göre). Durumlar:
 - `up`: pay ≥ %30 arttı, son 7 günde ≥ 5 yazı, ≥ 3 farklı gün, **≥ 3 bağımsız kaynak**.
 - `down`: pay ≥ %30 düştü, karşılaştırma penceresinde ≥ 10 yazı ve ≥ 3 gün.

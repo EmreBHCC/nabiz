@@ -159,17 +159,27 @@ def main(argv: list[str] | None = None) -> int:
         log(f"  yazıldı: {path}")
 
     n = max(0, min(a.backfill_days, 30))
-    bsrc = [s for s in sources if s.get("backfill")]
+    bsrc = [s for s in sources if s.get("backfill") and s["type"] != "gdelt"]
     filled = 0
     if n and bsrc:
         for k in range(n, 0, -1):
             d = today - timedelta(days=k)
-            if (out_dir / f"{d.isoformat()}.json").exists():
+            target = out_dir / f"{d.isoformat()}.json"
+            body = json.loads(target.read_text(encoding="utf-8")) if target.exists() else {}
+            existing = body.get("sources", [])
+            present = {r["id"] for r in existing}
+            missing = [s for s in bsrc if s["id"] not in present]
+            if not missing:
                 continue
-            s0 = datetime(d.year, d.month, d.day, tzinfo=UTC)
+            stamp = datetime.fromisoformat(body["collectedAt"].replace("Z", "+00:00")) if body else now
+            # Canlı koşunun penceresini koru. Arşivden üretilen günler tam UTC günüdür.
+            stop = stamp if stamp.date() == d else datetime(d.year, d.month, d.day, tzinfo=UTC) + timedelta(days=1)
             log(f"== geri doldurma {d}")
-            p, _, r = run_day(d, s0, s0 + timedelta(days=1), bsrc, http, matcher, out_dir)
-            filled += p is not None
+            got, _ = fetch_all(missing, http, stop - timedelta(days=1), stop, d)
+            added = build_records(missing, got, matcher)
+            if added:
+                write_day(out_dir, d, existing + added, stamp)
+                filled += 1
     log(f"== bitti: {http.requests_made} istek, geri doldurulan gün {filled}, hata {len(failed)}")
     for sid, why in failed.items():
         log(f"   çalışmayan: {sid}: {why}")
