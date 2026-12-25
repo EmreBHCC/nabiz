@@ -2,11 +2,11 @@
  "schema": 1,
  "sample": false,
  "early": true,
- "updatedAt": "2026-12-25T19:51:39Z",
+ "updatedAt": "2026-12-25T23:59:48Z",
  "totals": {
   "sources": 12,
-  "articles": 3687,
-  "words": 9911
+  "articles": 3654,
+  "words": 9782
  },
  "regions": {
   "world": "Dünya",
@@ -17,7 +17,7 @@
   "world": [
    {
     "word": "santa",
-    "x": 9.8,
+    "x": 9.0,
     "series": [
      1.0,
      1.0,
@@ -32,7 +32,7 @@
      2.0,
      2.0,
      3.0,
-     9.83
+     9.0
     ]
    },
    {
@@ -72,12 +72,12 @@
      0.97,
      2.91,
      13.1,
-     6.69
+     6.73
     ]
    },
    {
     "word": "christmas",
-    "x": 5.8,
+    "x": 5.2,
     "series": [
      2.34,
      3.5,
@@ -92,12 +92,12 @@
      2.11,
      1.97,
      3.51,
-     5.84
+     5.19
     ]
    },
    {
     "word": "china",
-    "x": 4.3,
+    "x": 5.1,
     "series": [
      0.4,
      0.95,
@@ -112,7 +112,27 @@
      1.32,
      0.42,
      1.4,
-     4.35
+     5.07
+    ]
+   },
+   {
+    "word": "russia",
+    "x": 4.8,
+    "series": [
+     1.13,
+     0.6,
+     0.64,
+     0.97,
+     1.49,
+     1.82,
+     1.63,
+     1.64,
+     0.59,
+     0.42,
+     1.52,
+     0.95,
+     1.05,
+     4.78
     ]
    },
    {
@@ -133,26 +153,6 @@
      5.0,
      4.84,
      4.16
-    ]
-   },
-   {
-    "word": "russia",
-    "x": 4.2,
-    "series": [
-     1.13,
-     0.6,
-     0.64,
-     0.97,
-     1.49,
-     1.82,
-     1.63,
-     1.64,
-     0.59,
-     0.42,
-     1.52,
-     0.95,
-     1.05,
-     4.15
     ]
    },
    {
@@ -258,6 +258,26 @@
     ]
    },
    {
+    "word": "noel",
+    "x": 4.0,
+    "series": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     1.0,
+     2.0,
+     2.0,
+     3.0,
+     2.0,
+     4.0
+    ]
+   },
+   {
     "word": "başkan",
     "x": 3.7,
     "series": [
@@ -320,26 +340,6 @@
   ],
   "us": [
    {
-    "word": "santa",
-    "x": 7.0,
-    "series": [
-     1.0,
-     2.0,
-     2.0,
-     3.0,
-     1.0,
-     1.0,
-     4.0,
-     2.0,
-     1.96,
-     1.8,
-     2.54,
-     2.31,
-     4.33,
-     7.01
-    ]
-   },
-   {
     "word": "eastwood",
     "x": 6.4,
     "series": [
@@ -357,6 +357,26 @@
      4.34,
      12.79,
      6.41
+    ]
+   },
+   {
+    "word": "santa",
+    "x": 6.4,
+    "series": [
+     1.0,
+     2.0,
+     2.0,
+     3.0,
+     1.0,
+     1.0,
+     4.0,
+     2.0,
+     1.96,
+     1.8,
+     2.54,
+     2.31,
+     4.33,
+     6.37
     ]
    },
    {
@@ -490,8 +510,8 @@
   ],
   "both": [],
   "us": [
-   "santa",
    "eastwood",
+   "santa",
    "island",
    "jumanji"
   ]
@@ -533,12 +553,12 @@
      41.436,
      38.821,
      37.037,
-     23.875
+     23.783
     ]
    },
    {
     "name": "AI ajanları",
-    "delta": "−7%",
+    "delta": "−8%",
     "sources": 1,
     "series": [
      7.351,
@@ -570,12 +590,12 @@
      11.563,
      10.319,
      6.849,
-     5.763
+     4.701
     ]
    },
    {
     "name": "Claude",
-    "delta": "+17%",
+    "delta": "+18%",
     "sources": 2,
     "series": [
      4.726,
@@ -607,12 +627,12 @@
      10.6,
      7.125,
      6.342,
-     3.019
+     3.042
     ]
    },
    {
     "name": "LLM",
-    "delta": "+9%",
+    "delta": "+6%",
     "sources": 2,
     "series": [
      4.726,
@@ -644,7 +664,7 @@
      6.745,
      5.405,
      3.551,
-     4.665
+     3.872
     ]
    },
    {
@@ -681,7 +701,7 @@
      5.3,
      2.948,
      2.537,
-     1.098
+     1.106
     ]
    }
   ],
@@ -724,6 +744,43 @@
     ]
    },
    {
+    "name": "PHP",
+    "delta": "−71%",
+    "sources": 2,
+    "series": [
+     1.05,
+     1.04,
+     0.806,
+     0.273,
+     0.268,
+     0.734,
+     0.464,
+     1.205,
+     0.0,
+     0.272,
+     0.0,
+     0.0,
+     0.238,
+     0.473,
+     0.235,
+     0.24,
+     0.527,
+     0.267,
+     0.535,
+     0.723,
+     0.718,
+     1.653,
+     0.973,
+     0.536,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.507,
+     0.0
+    ]
+   },
+   {
     "name": "Grok",
     "delta": "−66%",
     "sources": 1,
@@ -757,44 +814,7 @@
      0.0,
      0.0,
      0.254,
-     0.274
-    ]
-   },
-   {
-    "name": "PHP",
-    "delta": "−64%",
-    "sources": 2,
-    "series": [
-     1.05,
-     1.04,
-     0.806,
-     0.273,
-     0.268,
-     0.734,
-     0.464,
-     1.205,
-     0.0,
-     0.272,
-     0.0,
-     0.0,
-     0.238,
-     0.473,
-     0.235,
-     0.24,
-     0.527,
-     0.267,
-     0.535,
-     0.723,
-     0.718,
-     1.653,
-     0.973,
-     0.536,
-     0.0,
-     0.0,
-     0.0,
-     0.0,
-     0.507,
-     0.274
+     0.277
     ]
    },
    {
@@ -831,7 +851,7 @@
      0.482,
      0.246,
      0.507,
-     0.274
+     0.277
     ]
    },
    {
@@ -868,7 +888,7 @@
      0.241,
      0.491,
      0.0,
-     0.274
+     0.277
     ]
    }
   ],
@@ -970,7 +990,7 @@
      41.436,
      38.821,
      37.037,
-     23.875
+     23.783
     ]
    },
    {
@@ -1162,7 +1182,7 @@
      11.563,
      10.319,
      6.849,
-     5.763
+     4.701
     ]
    },
    {
@@ -1258,7 +1278,7 @@
      10.6,
      7.125,
      6.342,
-     3.019
+     3.042
     ]
    }
   ]
@@ -1304,13 +1324,13 @@
    ],
    "source": "Hacker News",
    "days": 7,
-   "total": 1529,
+   "total": 1524,
    "topics": [
     {
      "key": "ajanlar",
      "name": "Ajanlar ve araçlar",
-     "count": 367,
-     "share": 0.24002616088947024,
+     "count": 363,
+     "share": 0.23818897637795275,
      "words": [
       "mcp",
       "chatbot",
@@ -1335,13 +1355,13 @@
        "url": "https://news.ycombinator.com/item?id=50984133"
       }
      ],
-     "delta": "+10%"
+     "delta": "+9%"
     },
     {
      "key": "modeller",
      "name": "Modeller ve değerlendirme",
-     "count": 236,
-     "share": 0.15434924787442772,
+     "count": 237,
+     "share": 0.15551181102362205,
      "words": [
       "opus 5.6",
       "deepseek v4.1",
@@ -1366,17 +1386,17 @@
        "url": "https://news.ycombinator.com/item?id=51026332"
       }
      ],
-     "delta": "+4%"
+     "delta": "+5%"
     },
     {
      "key": "kodlama",
      "name": "Kodlama",
-     "count": 212,
-     "share": 0.13865271419228253,
+     "count": 213,
+     "share": 0.13976377952755906,
      "words": [
       "claude code",
-      "codex",
       "vibe coded",
+      "codex",
       "local coding",
       "github"
      ],
@@ -1397,13 +1417,13 @@
        "url": "https://news.ycombinator.com/item?id=50967147"
       }
      ],
-     "delta": "+16%"
+     "delta": "+17%"
     },
     {
      "key": "yerel",
      "name": "Yerel çalıştırma ve donanım",
      "count": 121,
-     "share": 0.07913669064748201,
+     "share": 0.07939632545931759,
      "words": [
       "chip",
       "data center",
@@ -1418,14 +1438,14 @@
        "url": "https://news.ycombinator.com/item?id=50964502"
       },
       {
+       "title": "How Google builds a data center supply chain AI platform with ADK and MCP",
+       "points": 34,
+       "url": "https://news.ycombinator.com/item?id=51051727"
+      },
+      {
        "title": "Hugging Face's Local LLM Leaderboard",
        "points": 17,
        "url": "https://news.ycombinator.com/item?id=51014003"
-      },
-      {
-       "title": "The night sky will change dramatically if SpaceX launches 1M AI data centers",
-       "points": 13,
-       "url": "https://news.ycombinator.com/item?id=51038338"
       }
      ],
      "delta": "-4%"
@@ -1433,14 +1453,14 @@
     {
      "key": "guvenlik",
      "name": "Güvenlik ve gizlilik",
-     "count": 111,
-     "share": 0.07259646827992151,
+     "count": 109,
+     "share": 0.07152230971128609,
      "words": [
-      "cyberattack",
       "guardrail",
+      "cyberattack",
       "sandbox escape",
       "api key",
-      "security oversight"
+      "gpt-6.2 cyber"
      ],
      "examples": [
       {
@@ -1459,13 +1479,13 @@
        "url": "https://news.ycombinator.com/item?id=50967788"
       }
      ],
-     "delta": "+23%"
+     "delta": "+21%"
     },
     {
      "key": "toplum",
      "name": "Toplum, eğitim ve sanat",
      "count": 82,
-     "share": 0.053629823413996074,
+     "share": 0.05380577427821522,
      "words": [
       "game",
       "music",
@@ -1475,11 +1495,6 @@
      ],
      "examples": [
       {
-       "title": "OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
-       "points": 511,
-       "url": "https://news.ycombinator.com/item?id=51042083"
-      },
-      {
        "title": "OpenAI has banned composing music in Codex",
        "points": 331,
        "url": "https://news.ycombinator.com/item?id=51036911"
@@ -1488,6 +1503,11 @@
        "title": "Did OpenAI just ban Codex from composing music through code?",
        "points": 192,
        "url": "https://news.ycombinator.com/item?id=51033607"
+      },
+      {
+       "title": "Anthropic wants a two tier society",
+       "points": 27,
+       "url": "https://news.ycombinator.com/item?id=51017524"
       }
      ],
      "delta": "-22%"
@@ -1495,8 +1515,8 @@
     {
      "key": "ekonomi",
      "name": "İş ve ekonomi",
-     "count": 60,
-     "share": 0.03924133420536298,
+     "count": 61,
+     "share": 0.04002624671916011,
      "words": [
       "cost",
       "mckinsey curb",
@@ -1516,13 +1536,13 @@
        "url": "https://news.ycombinator.com/item?id=50968446"
       }
      ],
-     "delta": "-28%"
+     "delta": "-27%"
     },
     {
      "key": "arayuz",
      "name": "Sohbet, ses ve istemler",
-     "count": 44,
-     "share": 0.02877697841726619,
+     "count": 43,
+     "share": 0.02821522309711286,
      "words": [
       "window",
       "freefall",
@@ -1542,16 +1562,17 @@
        "url": "https://news.ycombinator.com/item?id=50985821"
       }
      ],
-     "delta": "-4%"
+     "delta": "-6%"
     },
     {
      "key": "bilim",
      "name": "Bilim ve sağlık",
-     "count": 38,
-     "share": 0.02485284499672989,
+     "count": 39,
+     "share": 0.025590551181102362,
      "words": [
       "math",
       "patient",
+      "biology",
       "doctor"
      ],
      "examples": [
@@ -1561,18 +1582,18 @@
        "url": "https://news.ycombinator.com/item?id=51029902"
       }
      ],
-     "delta": "-11%"
+     "delta": "-8%"
     },
     {
      "key": "hukuk",
      "name": "Hukuk ve politika",
-     "count": 37,
-     "share": 0.02419882275997384,
+     "count": 38,
+     "share": 0.024934383202099737,
      "words": [
       "ban",
       "chip export",
-      "congress",
       "government",
+      "congress",
       "china"
      ],
      "examples": [
@@ -1582,10 +1603,10 @@
        "url": "https://news.ycombinator.com/item?id=51000839"
       }
      ],
-     "delta": "-2%"
+     "delta": "+1%"
     }
    ],
-   "unmatchedShare": 0.40091563113145845
+   "unmatchedShare": 0.3989501312335958
   }
  ]
 }
