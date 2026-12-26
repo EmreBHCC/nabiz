@@ -2,11 +2,11 @@
  "schema": 1,
  "sample": false,
  "early": true,
- "updatedAt": "2026-12-26T08:39:49Z",
+ "updatedAt": "2026-12-26T18:52:30Z",
  "totals": {
   "sources": 12,
-  "articles": 3696,
-  "words": 10141
+  "articles": 3697,
+  "words": 10184
  },
  "regions": {
   "world": "Dünya",
@@ -52,7 +52,7 @@
      2.0,
      3.0,
      9.0,
-     6.83
+     6.78
     ]
    },
    {
@@ -136,6 +136,26 @@
     ]
    },
    {
+    "word": "south",
+    "x": 5.0,
+    "series": [
+     0.0,
+     1.0,
+     2.0,
+     2.14,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     3.0,
+     2.0,
+     5.0
+    ]
+   },
+   {
     "word": "st",
     "x": 5.0,
     "series": [
@@ -153,26 +173,6 @@
      2.0,
      1.0,
      5.0
-    ]
-   },
-   {
-    "word": "christmas",
-    "x": 4.9,
-    "series": [
-     3.5,
-     3.24,
-     2.95,
-     2.08,
-     1.65,
-     1.92,
-     2.41,
-     2.81,
-     2.51,
-     2.11,
-     1.97,
-     3.51,
-     5.19,
-     4.87
     ]
    }
   ],
@@ -195,26 +195,6 @@
      0.0,
      1.0,
      14.0
-    ]
-   },
-   {
-    "word": "ilçe",
-    "x": 6.0,
-    "series": [
-     0.0,
-     0.0,
-     0.0,
-     1.94,
-     0.0,
-     0.0,
-     0.0,
-     0.0,
-     0.0,
-     0.0,
-     0.0,
-     0.0,
-     4.0,
-     6.0
     ]
    },
    {
@@ -336,12 +316,32 @@
      3.62,
      4.29
     ]
+   },
+   {
+    "word": "noel",
+    "x": 4.0,
+    "series": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     1.0,
+     2.0,
+     2.0,
+     3.0,
+     2.0,
+     4.0,
+     4.0
+    ]
    }
   ],
   "us": [
    {
     "word": "santa",
-    "x": 7.2,
+    "x": 7.8,
     "series": [
      2.0,
      2.0,
@@ -356,7 +356,7 @@
      2.31,
      4.33,
      6.37,
-     7.25
+     7.76
     ]
    },
    {
@@ -440,8 +440,28 @@
     ]
    },
    {
+    "word": "virginia",
+    "x": 6.0,
+    "series": [
+     1.0,
+     0.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     0.0,
+     1.0,
+     0.0,
+     0.0,
+     1.0,
+     6.0
+    ]
+   },
+   {
     "word": "texas",
-    "x": 5.7,
+    "x": 5.9,
     "series": [
      0.0,
      0.57,
@@ -456,7 +476,7 @@
      0.63,
      0.7,
      0.0,
-     5.72
+     5.86
     ]
    },
    {
@@ -478,35 +498,15 @@
      2.14,
      5.26
     ]
-   },
-   {
-    "word": "harry potter",
-    "x": 5.0,
-    "series": [
-     0.0,
-     0.0,
-     0.0,
-     1.0,
-     0.0,
-     0.0,
-     1.0,
-     0.0,
-     0.0,
-     0.0,
-     0.0,
-     0.0,
-     1.0,
-     5.0
-    ]
    }
   ]
  },
  "ayrisma": {
   "tr": [
    "sabancı",
-   "ilçe",
    "kupa",
-   "kuvvetler"
+   "kuvvetler",
+   "tek"
   ],
   "both": [
    "harry potter"
@@ -555,7 +555,7 @@
      38.821,
      37.037,
      23.783,
-     26.006
+     25.178
     ]
    },
    {
@@ -592,7 +592,7 @@
      10.319,
      6.849,
      4.701,
-     4.106
+     4.105
     ]
    },
    {
@@ -629,12 +629,12 @@
      7.125,
      6.342,
      3.042,
-     3.559
+     3.831
     ]
    },
    {
     "name": "LLM",
-    "delta": "+4%",
+    "delta": "+3%",
     "sources": 2,
     "series": [
      3.38,
@@ -666,12 +666,12 @@
      5.405,
      3.551,
      3.872,
-     4.654
+     4.379
     ]
    },
    {
     "name": "Linux",
-    "delta": "+5%",
+    "delta": "+11%",
     "sources": 2,
     "series": [
      1.82,
@@ -703,7 +703,7 @@
      2.948,
      2.537,
      1.106,
-     3.011
+     4.379
     ]
    }
   ],
@@ -783,8 +783,82 @@
     ]
    },
    {
+    "name": "Swift",
+    "delta": "−60%",
+    "sources": 2,
+    "series": [
+     0.26,
+     0.0,
+     0.273,
+     0.268,
+     0.734,
+     0.0,
+     0.0,
+     0.243,
+     0.815,
+     0.0,
+     0.0,
+     0.238,
+     0.237,
+     0.235,
+     0.24,
+     0.264,
+     0.267,
+     0.0,
+     0.723,
+     0.478,
+     0.708,
+     0.486,
+     0.0,
+     0.0,
+     0.0,
+     0.241,
+     0.491,
+     0.0,
+     0.277,
+     0.0
+    ]
+   },
+   {
+    "name": "Grok",
+    "delta": "−58%",
+    "sources": 1,
+    "series": [
+     0.52,
+     0.537,
+     0.0,
+     0.0,
+     0.734,
+     0.232,
+     0.241,
+     0.243,
+     0.272,
+     0.0,
+     0.0,
+     0.0,
+     0.473,
+     0.235,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.472,
+     0.973,
+     0.0,
+     0.537,
+     0.0,
+     0.0,
+     0.0,
+     0.254,
+     0.277,
+     0.274
+    ]
+   },
+   {
     "name": "Cloudflare",
-    "delta": "−65%",
+    "delta": "−56%",
     "sources": 1,
     "series": [
      0.0,
@@ -816,81 +890,7 @@
      0.246,
      0.507,
      0.277,
-     0.0
-    ]
-   },
-   {
-    "name": "Qwen",
-    "delta": "−61%",
-    "sources": 1,
-    "series": [
-     0.26,
-     0.269,
-     0.0,
-     0.268,
-     0.489,
-     0.0,
-     0.0,
-     0.971,
-     0.543,
-     0.544,
-     0.0,
-     0.0,
-     0.0,
-     0.0,
-     0.961,
-     0.0,
-     0.534,
-     0.267,
-     0.241,
-     0.0,
-     0.0,
-     0.243,
-     0.536,
-     0.268,
-     0.246,
-     0.0,
-     0.0,
-     0.507,
-     0.277,
-     0.0
-    ]
-   },
-   {
-    "name": "Python",
-    "delta": "−52%",
-    "sources": 2,
-    "series": [
-     3.9,
-     2.15,
-     2.731,
-     2.682,
-     1.712,
-     2.785,
-     2.65,
-     1.942,
-     2.989,
-     2.72,
-     3.43,
-     2.858,
-     4.024,
-     3.987,
-     3.123,
-     2.108,
-     2.404,
-     4.011,
-     2.651,
-     0.957,
-     2.361,
-     1.459,
-     2.142,
-     1.342,
-     1.969,
-     0.964,
-     1.966,
-     1.268,
-     1.936,
-     1.095
+     0.547
     ]
    }
   ],
@@ -992,7 +992,7 @@
      38.821,
      37.037,
      23.783,
-     26.006
+     25.178
     ]
    },
    {
@@ -1184,7 +1184,7 @@
      10.319,
      6.849,
      4.701,
-     4.106
+     4.105
     ]
    },
    {
@@ -1280,7 +1280,7 @@
      7.125,
      6.342,
      3.042,
-     3.559
+     3.831
     ]
    }
   ]
@@ -1326,13 +1326,13 @@
    ],
    "source": "Hacker News",
    "days": 7,
-   "total": 1474,
+   "total": 1477,
    "topics": [
     {
      "key": "ajanlar",
      "name": "Ajanlar ve araçlar",
-     "count": 350,
-     "share": 0.23744911804613297,
+     "count": 345,
+     "share": 0.23358158429248477,
      "words": [
       "mcp",
       "chatbot",
@@ -1352,23 +1352,23 @@
        "url": "https://news.ycombinator.com/item?id=50972693"
       },
       {
-       "title": "OpenAI halts AI experiment after agents begin pursuing own goals",
-       "points": 192,
-       "url": "https://news.ycombinator.com/item?id=50984133"
+       "title": "Turns out OpenAI's agents going rogue and creating a daughter was bologna",
+       "points": 215,
+       "url": "https://news.ycombinator.com/item?id=51062008"
       }
      ],
-     "delta": "+4%"
+     "delta": "+2%"
     },
     {
      "key": "modeller",
      "name": "Modeller ve değerlendirme",
-     "count": 234,
-     "share": 0.1587516960651289,
+     "count": 238,
+     "share": 0.16113744075829384,
      "words": [
       "opus 5.6",
       "neural network",
-      "deepseek v4.1",
       "gpt-6.3 astra",
+      "deepseek v4.1",
       "qwen4"
      ],
      "examples": [
@@ -1383,24 +1383,24 @@
        "url": "https://news.ycombinator.com/item?id=50984048"
       },
       {
-       "title": "Show HN: Tracking HN sentiment on AI labs and their models",
-       "points": 135,
-       "url": "https://news.ycombinator.com/item?id=51026332"
+       "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+       "points": 315,
+       "url": "https://news.ycombinator.com/item?id=51062875"
       }
      ],
-     "delta": "+13%"
+     "delta": "+15%"
     },
     {
      "key": "kodlama",
      "name": "Kodlama",
-     "count": 211,
-     "share": 0.14314789687924015,
+     "count": 209,
+     "share": 0.14150304671631686,
      "words": [
       "claude code",
       "vibe coded",
       "codex",
-      "coding session",
-      "check"
+      "local coding",
+      "skill"
      ],
      "examples": [
       {
@@ -1415,53 +1415,53 @@
       },
       {
        "title": "Bash is the only tool a coding agent needs",
-       "points": 97,
+       "points": 112,
        "url": "https://news.ycombinator.com/item?id=51055600"
       }
      ],
-     "delta": "+17%"
+     "delta": "+15%"
     },
     {
      "key": "yerel",
      "name": "Yerel çalıştırma ve donanım",
-     "count": 120,
-     "share": 0.0814111261872456,
+     "count": 119,
+     "share": 0.08056872037914692,
      "words": [
-      "data center",
       "chip",
+      "data center",
       "nvidia",
-      "self hosted",
-      "china"
+      "china",
+      "self hosted"
      ],
      "examples": [
       {
        "title": "How Google builds a data center supply chain AI platform with ADK and MCP",
-       "points": 68,
+       "points": 34,
        "url": "https://news.ycombinator.com/item?id=51051727"
+      },
+      {
+       "title": "The night sky will change dramatically if SpaceX launches 1M AI data centers",
+       "points": 20,
+       "url": "https://news.ycombinator.com/item?id=51057520"
       },
       {
        "title": "Hugging Face's Local LLM Leaderboard",
        "points": 17,
        "url": "https://news.ycombinator.com/item?id=51014003"
-      },
-      {
-       "title": "The night sky will change dramatically if SpaceX launches 1M AI data centers",
-       "points": 16,
-       "url": "https://news.ycombinator.com/item?id=51057520"
       }
      ],
-     "delta": "+7%"
+     "delta": "+6%"
     },
     {
      "key": "guvenlik",
      "name": "Güvenlik ve gizlilik",
-     "count": 103,
-     "share": 0.06987788331071913,
+     "count": 102,
+     "share": 0.06905890318212593,
      "words": [
       "guardrail",
-      "cyberattack",
       "sandbox escape",
       "api key",
+      "cyberattack",
       "gpt-6.2 cyber"
      ],
      "examples": [
@@ -1481,18 +1481,18 @@
        "url": "https://news.ycombinator.com/item?id=51026753"
       }
      ],
-     "delta": "+13%"
+     "delta": "+11%"
     },
     {
      "key": "toplum",
      "name": "Toplum, eğitim ve sanat",
-     "count": 78,
-     "share": 0.052917232021709636,
+     "count": 79,
+     "share": 0.05348679756262695,
      "words": [
       "game",
+      "poetry",
       "indie dev",
       "music",
-      "poetry",
       "openai agent"
      ],
      "examples": [
@@ -1512,34 +1512,34 @@
        "url": "https://news.ycombinator.com/item?id=51017524"
       }
      ],
-     "delta": "-18%"
+     "delta": "-17%"
     },
     {
      "key": "ekonomi",
      "name": "İş ve ekonomi",
-     "count": 64,
-     "share": 0.04341926729986431,
+     "count": 58,
+     "share": 0.03926878808395396,
      "words": [
       "cost",
       "mckinsey curb",
       "subscription",
-      "spending",
-      "startup"
+      "startup",
+      "soar"
      ],
      "examples": [],
-     "delta": "-11%"
+     "delta": "-19%"
     },
     {
      "key": "arayuz",
      "name": "Sohbet, ses ve istemler",
-     "count": 43,
-     "share": 0.029172320217096336,
+     "count": 42,
+     "share": 0.02843601895734597,
      "words": [
       "window",
-      "gemini",
       "freefall",
       "screen",
-      "desktop"
+      "desktop",
+      "gemini"
      ],
      "examples": [
       {
@@ -1548,23 +1548,54 @@
        "url": "https://news.ycombinator.com/item?id=51028508"
       },
       {
+       "title": "German voice actors who fear being dubbed out of existence by AI",
+       "points": 30,
+       "url": "https://news.ycombinator.com/item?id=51060978"
+      },
+      {
        "title": "Napster – Visible AI Agents with Voice, Video and Memory",
        "points": 10,
        "url": "https://news.ycombinator.com/item?id=50985821"
       }
      ],
-     "delta": "+1%"
+     "delta": "-1%"
+    },
+    {
+     "key": "bilim",
+     "name": "Bilim ve sağlık",
+     "count": 41,
+     "share": 0.027758970886932972,
+     "words": [
+      "math",
+      "medical advice",
+      "patient resistance",
+      "biology",
+      "generate"
+     ],
+     "examples": [
+      {
+       "title": "Abandonment of safe medical advice by LLMs under patient resistance",
+       "points": 135,
+       "url": "https://news.ycombinator.com/item?id=51058031"
+      },
+      {
+       "title": "AI flags more than 250,000 suspicious cancer research papers",
+       "points": 29,
+       "url": "https://news.ycombinator.com/item?id=51029902"
+      }
+     ],
+     "delta": "-6%"
     },
     {
      "key": "hukuk",
      "name": "Hukuk ve politika",
-     "count": 41,
-     "share": 0.027815468113975575,
+     "count": 40,
+     "share": 0.027081922816519974,
      "words": [
       "ban",
-      "government",
       "chip export",
       "exposed server",
+      "government",
       "congress"
      ],
      "examples": [
@@ -1574,31 +1605,10 @@
        "url": "https://news.ycombinator.com/item?id=51000839"
       }
      ],
-     "delta": "+15%"
-    },
-    {
-     "key": "bilim",
-     "name": "Bilim ve sağlık",
-     "count": 40,
-     "share": 0.027137042062415198,
-     "words": [
-      "math",
-      "medical advice",
-      "patient resistance",
-      "safe",
-      "biology"
-     ],
-     "examples": [
-      {
-       "title": "AI flags more than 250,000 suspicious cancer research papers",
-       "points": 29,
-       "url": "https://news.ycombinator.com/item?id=51029902"
-      }
-     ],
-     "delta": "-8%"
+     "delta": "+12%"
     }
    ],
-   "unmatchedShare": 0.39009497964721845
+   "unmatchedShare": 0.3967501692620176
   }
  ]
 }
