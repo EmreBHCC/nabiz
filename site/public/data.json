@@ -2,11 +2,11 @@
  "schema": 1,
  "sample": false,
  "early": true,
- "updatedAt": "2026-12-26T23:40:55Z",
+ "updatedAt": "2026-12-27T08:50:28Z",
  "totals": {
-  "sources": 11,
-  "articles": 3684,
-  "words": 10199
+  "sources": 10,
+  "articles": 3644,
+  "words": 9751
  },
  "regions": {
   "world": "Dünya",
@@ -16,150 +16,69 @@
  "gundem": {
   "world": [
    {
-    "word": "brazil",
-    "x": 7.0,
-    "series": [
-     0.0,
-     0.0,
-     0.0,
-     0.0,
-     0.0,
-     0.0,
-     1.0,
-     0.0,
-     1.0,
-     0.0,
-     1.0,
-     1.0,
-     0.0,
-     7.0
-    ]
-   },
-   {
-    "word": "santa",
-    "x": 6.7,
-    "series": [
-     1.0,
-     1.0,
-     2.0,
-     1.0,
-     1.0,
-     2.0,
-     1.0,
-     1.0,
-     2.0,
-     2.0,
-     2.0,
-     3.0,
-     9.0,
-     6.71
-    ]
-   },
-   {
-    "word": "texas",
-    "x": 6.0,
-    "series": [
-     0.0,
-     1.0,
-     0.0,
-     0.0,
-     0.0,
-     0.0,
-     0.0,
-     0.0,
-     0.0,
-     2.0,
-     0.0,
-     0.0,
-     0.0,
-     6.0
-    ]
-   },
-   {
-    "word": "carolina",
+    "word": "harry potter",
     "x": 5.0,
     "series": [
+     1.3,
      0.0,
      0.0,
-     0.0,
-     0.0,
-     0.0,
-     0.0,
-     0.0,
-     0.0,
-     0.0,
-     0.0,
-     0.0,
-     0.0,
-     0.0,
-     5.0
+     1.34,
+     2.18,
+     1.49,
+     1.54,
+     1.44,
+     1.39,
+     2.09,
+     1.36,
+     1.98,
+     3.04,
+     4.98
     ]
    },
    {
-    "word": "north",
-    "x": 5.0,
+    "word": "eastwood",
+    "x": 3.9,
     "series": [
-     0.0,
-     0.0,
-     0.84,
-     0.0,
-     0.0,
-     0.0,
-     0.0,
-     1.0,
-     2.0,
-     1.0,
-     0.0,
-     0.0,
-     1.0,
-     5.0
+     0.97,
+     0.97,
+     0.97,
+     0.97,
+     0.97,
+     0.97,
+     0.97,
+     0.97,
+     0.97,
+     2.91,
+     13.1,
+     6.73,
+     4.42,
+     3.92
     ]
    },
    {
-    "word": "san",
-    "x": 5.0,
+    "word": "william",
+    "x": 3.2,
     "series": [
-     0.95,
-     0.0,
-     0.9,
-     0.0,
-     0.0,
-     0.0,
-     1.0,
-     0.0,
-     1.0,
-     0.0,
-     0.0,
-     0.0,
-     2.0,
-     5.0
-    ]
-   },
-   {
-    "word": "st",
-    "x": 5.0,
-    "series": [
-     2.0,
-     1.0,
-     0.0,
-     0.0,
-     0.0,
-     0.0,
-     0.0,
-     0.0,
-     0.0,
-     1.0,
-     0.0,
-     2.0,
-     1.0,
-     5.0
+     1.58,
+     0.74,
+     0.74,
+     0.76,
+     0.78,
+     3.15,
+     0.75,
+     2.23,
+     1.81,
+     1.07,
+     1.38,
+     0.35,
+     1.82,
+     3.21
     ]
    },
    {
     "word": "christmas",
-    "x": 4.7,
+    "x": 2.2,
     "series": [
-     3.5,
      3.24,
      2.95,
      2.08,
@@ -172,56 +91,76 @@
      1.97,
      3.51,
      5.19,
-     4.73
+     4.73,
+     2.2
     ]
    }
   ],
   "tr": [
    {
-    "word": "sabancı",
-    "x": 14.0,
+    "word": "karakter",
+    "x": 9.0,
     "series": [
      0.0,
      0.0,
-     0.0,
-     0.0,
-     0.0,
-     2.0,
-     1.0,
+     8.0,
      0.0,
      0.0,
      0.0,
      0.0,
      0.0,
-     1.0,
-     14.0
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     9.0
     ]
    },
    {
-    "word": "kupa",
-    "x": 5.0,
+    "word": "sabancı",
+    "x": 9.0,
     "series": [
      0.0,
-     3.0,
      0.0,
      0.0,
-     2.0,
+     0.0,
      2.0,
      1.0,
      0.0,
      0.0,
      0.0,
+     0.0,
+     0.0,
+     1.0,
+     14.0,
+     9.0
+    ]
+   },
+   {
+    "word": "harry potter",
+    "x": 7.0,
+    "series": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     1.0,
+     2.0,
      5.0,
-     5.0,
-     4.86,
-     5.01
+     7.0
     ]
    },
    {
     "word": "kuvvetler",
     "x": 5.0,
     "series": [
-     5.0,
      0.0,
      0.0,
      6.0,
@@ -234,26 +173,7 @@
      0.0,
      0.0,
      0.0,
-     5.01
-    ]
-   },
-   {
-    "word": "harry potter",
-    "x": 5.0,
-    "series": [
-     1.82,
-     0.0,
-     0.0,
-     0.0,
-     0.0,
-     0.0,
-     0.0,
-     0.0,
-     0.0,
-     0.0,
-     0.0,
-     1.0,
-     2.0,
+     5.01,
      5.0
     ]
    },
@@ -261,7 +181,6 @@
     "word": "tek",
     "x": 5.0,
     "series": [
-     3.0,
      0.0,
      0.0,
      1.99,
@@ -274,34 +193,34 @@
      2.75,
      0.0,
      0.0,
+     5.0,
      5.0
     ]
    },
    {
-    "word": "uygur",
-    "x": 5.0,
+    "word": "izmir",
+    "x": 3.8,
     "series": [
-     0.0,
-     0.0,
-     0.0,
-     0.0,
-     0.0,
-     0.0,
-     0.0,
-     0.0,
-     0.0,
-     1.0,
-     1.0,
-     5.0,
-     6.0,
-     5.0
+     0.79,
+     1.6,
+     1.15,
+     0.78,
+     0.78,
+     1.01,
+     0.51,
+     0.41,
+     0.79,
+     2.58,
+     1.53,
+     0.75,
+     0.75,
+     3.78
     ]
    },
    {
     "word": "survivor",
-    "x": 4.3,
+    "x": 3.8,
     "series": [
-     2.0,
      2.0,
      2.0,
      1.52,
@@ -314,197 +233,118 @@
      3.51,
      2.61,
      3.62,
-     4.29
+     4.29,
+     3.75
     ]
    },
    {
-    "word": "noel",
-    "x": 4.0,
+    "word": "seçimleri",
+    "x": 3.4,
     "series": [
+     1.21,
+     1.74,
+     0.0,
+     1.55,
+     2.09,
+     1.81,
+     1.52,
+     1.21,
      0.0,
      0.0,
      0.0,
      0.0,
-     0.0,
-     0.0,
-     0.0,
-     1.0,
-     2.0,
-     2.0,
-     3.0,
-     2.0,
-     4.0,
-     4.0
+     0.32,
+     3.41
     ]
    }
   ],
   "us": [
    {
-    "word": "santa",
-    "x": 7.8,
+    "word": "harry potter",
+    "x": 5.0,
+    "series": [
+     0.0,
+     0.0,
+     1.0,
+     0.0,
+     0.0,
+     1.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     1.0,
+     5.0,
+     5.0
+    ]
+   },
+   {
+    "word": "jumanji",
+    "x": 3.9,
     "series": [
      2.0,
-     2.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
      3.0,
      1.0,
-     1.0,
-     4.0,
-     2.0,
-     1.96,
-     1.8,
-     2.54,
-     2.31,
-     4.33,
-     6.37,
-     7.76
+     5.0,
+     5.0,
+     5.0,
+     4.52,
+     3.94
     ]
    },
    {
-    "word": "brazil",
-    "x": 6.0,
-    "series": [
-     0.0,
-     0.0,
-     1.0,
-     1.0,
-     0.0,
-     0.0,
-     0.0,
-     0.0,
-     0.0,
-     0.0,
-     0.0,
-     0.0,
-     0.0,
-     6.0
-    ]
-   },
-   {
-    "word": "north",
-    "x": 6.0,
-    "series": [
-     0.0,
-     0.0,
-     0.0,
-     2.0,
-     2.73,
-     1.76,
-     0.0,
-     1.0,
-     0.94,
-     2.0,
-     0.0,
-     1.0,
-     1.0,
-     6.0
-    ]
-   },
-   {
-    "word": "park",
-    "x": 6.0,
-    "series": [
-     0.0,
-     1.0,
-     0.0,
-     1.0,
-     0.0,
-     0.0,
-     0.0,
-     1.0,
-     0.0,
-     2.0,
-     1.0,
-     0.0,
-     1.0,
-     6.0
-    ]
-   },
-   {
-    "word": "san",
-    "x": 6.0,
+    "word": "eastwood",
+    "x": 3.5,
     "series": [
      0.87,
-     1.73,
-     1.57,
-     0.0,
-     0.0,
-     0.0,
-     1.84,
-     0.0,
-     0.0,
-     0.0,
-     0.0,
-     0.0,
-     1.0,
-     6.0
+     0.88,
+     0.89,
+     0.89,
+     0.87,
+     0.87,
+     0.88,
+     0.88,
+     0.87,
+     4.34,
+     12.79,
+     6.41,
+     3.85,
+     3.5
     ]
    },
    {
-    "word": "st",
-    "x": 6.0,
+    "word": "christmas",
+    "x": 2.5,
     "series": [
-     1.0,
-     2.0,
-     0.0,
-     0.0,
-     0.0,
-     0.0,
-     0.0,
-     0.0,
-     1.0,
-     3.0,
-     1.0,
-     2.0,
-     2.0,
-     6.0
-    ]
-   },
-   {
-    "word": "texas",
-    "x": 5.9,
-    "series": [
-     0.0,
-     0.57,
-     1.0,
-     0.0,
-     0.47,
-     0.53,
-     0.0,
-     0.71,
-     1.27,
-     1.95,
-     0.63,
-     0.7,
-     0.0,
-     5.86
-    ]
-   },
-   {
-    "word": "carol",
-    "x": 5.3,
-    "series": [
-     2.0,
-     2.0,
-     2.0,
-     0.98,
-     0.94,
-     0.9,
-     1.74,
-     1.65,
-     1.62,
-     1.57,
+     2.44,
+     2.01,
+     2.4,
      1.51,
      1.47,
-     2.14,
-     5.26
+     1.49,
+     2.46,
+     2.02,
+     1.74,
+     2.12,
+     2.16,
+     3.75,
+     5.01,
+     2.54
     ]
    }
   ]
  },
  "ayrisma": {
   "tr": [
+   "karakter",
    "sabancı",
-   "kupa",
    "kuvvetler",
    "tek"
   ],
@@ -512,10 +352,9 @@
    "harry potter"
   ],
   "us": [
-   "santa",
-   "brazil",
-   "north",
-   "park"
+   "jumanji",
+   "eastwood",
+   "christmas"
   ]
  },
  "radar": {
@@ -523,10 +362,9 @@
   "flat": [
    {
     "name": "Yapay zekâ (AI)",
-    "delta": "+2%",
+    "delta": "+1%",
     "sources": 4,
     "series": [
-     29.901,
      26.068,
      22.119,
      23.599,
@@ -555,15 +393,15 @@
      38.821,
      37.037,
      23.783,
-     27.763
+     27.763,
+     26.915
     ]
    },
    {
     "name": "AI ajanları",
-    "delta": "−9%",
+    "delta": "−10%",
     "sources": 1,
     "series": [
-     8.06,
      7.794,
      6.554,
      7.241,
@@ -592,15 +430,15 @@
      10.319,
      6.849,
      4.701,
-     5.498
+     5.498,
+     6.382
     ]
    },
    {
     "name": "Claude",
-    "delta": "+14%",
+    "delta": "+10%",
     "sources": 2,
     "series": [
-     5.46,
      5.644,
      1.912,
      2.95,
@@ -629,15 +467,15 @@
      7.125,
      6.342,
      3.042,
-     3.299
+     3.299,
+     2.775
     ]
    },
    {
     "name": "LLM",
-    "delta": "+2%",
+    "delta": "−7%",
     "sources": 2,
     "series": [
-     3.38,
      6.45,
      5.188,
      5.363,
@@ -666,15 +504,15 @@
      5.405,
      3.551,
      3.872,
-     3.848
+     3.848,
+     2.775
     ]
    },
    {
     "name": "Linux",
-    "delta": "+10%",
+    "delta": "+12%",
     "sources": 2,
     "series": [
-     1.82,
      2.419,
      3.004,
      3.218,
@@ -703,17 +541,17 @@
      2.948,
      2.537,
      1.106,
-     4.123
+     4.123,
+     2.775
     ]
    }
   ],
   "down": [
    {
     "name": "PHP",
-    "delta": "−86%",
+    "delta": "−85%",
     "sources": 2,
     "series": [
-     1.04,
      0.806,
      0.273,
      0.268,
@@ -742,52 +580,15 @@
      0.0,
      0.507,
      0.0,
+     0.0,
      0.0
     ]
    },
    {
-    "name": "Kubernetes",
-    "delta": "−63%",
-    "sources": 1,
-    "series": [
-     0.52,
-     0.806,
-     0.0,
-     0.536,
-     0.734,
-     0.928,
-     0.723,
-     0.486,
-     0.272,
-     0.544,
-     0.528,
-     0.714,
-     1.183,
-     0.938,
-     0.24,
-     1.054,
-     0.801,
-     1.07,
-     0.482,
-     0.478,
-     0.236,
-     0.243,
-     0.0,
-     0.0,
-     0.0,
-     0.241,
-     0.491,
-     0.0,
-     0.0,
-     0.275
-    ]
-   },
-   {
     "name": "Grok",
-    "delta": "−58%",
+    "delta": "−75%",
     "sources": 1,
     "series": [
-     0.52,
      0.537,
      0.0,
      0.0,
@@ -816,7 +617,45 @@
      0.0,
      0.254,
      0.277,
-     0.275
+     0.275,
+     0.0
+    ]
+   },
+   {
+    "name": "Kubernetes",
+    "delta": "−54%",
+    "sources": 1,
+    "series": [
+     0.806,
+     0.0,
+     0.536,
+     0.734,
+     0.928,
+     0.723,
+     0.486,
+     0.272,
+     0.544,
+     0.528,
+     0.714,
+     1.183,
+     0.938,
+     0.24,
+     1.054,
+     0.801,
+     1.07,
+     0.482,
+     0.478,
+     0.236,
+     0.243,
+     0.0,
+     0.0,
+     0.0,
+     0.241,
+     0.491,
+     0.0,
+     0.0,
+     0.275,
+     0.277
     ]
    },
    {
@@ -824,7 +663,6 @@
     "delta": "−54%",
     "sources": 2,
     "series": [
-     0.0,
      0.0,
      0.0,
      0.0,
@@ -853,6 +691,7 @@
      0.246,
      0.0,
      0.553,
+     0.0,
      0.0
     ]
    },
@@ -861,7 +700,6 @@
     "delta": "−53%",
     "sources": 1,
     "series": [
-     0.26,
      0.269,
      0.0,
      0.268,
@@ -890,7 +728,8 @@
      0.0,
      0.507,
      0.277,
-     0.275
+     0.275,
+     0.277
     ]
    }
   ],
@@ -903,7 +742,6 @@
     "key": "yapay-zeka-ai",
     "name": "Yapay zekâ (AI)",
     "values": [
-     0.0,
      0.0,
      0.0,
      0.0,
@@ -992,14 +830,14 @@
      38.821,
      37.037,
      23.783,
-     27.763
+     27.763,
+     26.915
     ]
    },
    {
     "key": "php",
     "name": "PHP",
     "values": [
-     0.0,
      0.0,
      0.0,
      0.0,
@@ -1088,6 +926,7 @@
      0.0,
      0.507,
      0.0,
+     0.0,
      0.0
     ]
    },
@@ -1095,7 +934,6 @@
     "key": "ai-ajanlari",
     "name": "AI ajanları",
     "values": [
-     0.0,
      0.0,
      0.0,
      0.0,
@@ -1184,14 +1022,14 @@
      10.319,
      6.849,
      4.701,
-     5.498
+     5.498,
+     6.382
     ]
    },
    {
     "key": "claude",
     "name": "Claude",
     "values": [
-     0.0,
      0.0,
      0.0,
      0.0,
@@ -1280,7 +1118,8 @@
      7.125,
      6.342,
      3.042,
-     3.299
+     3.299,
+     2.775
     ]
    }
   ]
@@ -1313,7 +1152,7 @@
   },
   {
    "name": "Stack Overflow · BBC · NPR Teknoloji",
-   "scope": "Geliştirici soruları ve teknoloji haberi: Stack Overflow (Stack Exchange API), BBC News · Technology",
+   "scope": "Geliştirici soruları ve teknoloji haberi: Stack Overflow (Stack Exchange API)",
    "cadence": "her çalışmada"
   }
  ],
@@ -1326,19 +1165,19 @@
    ],
    "source": "Hacker News",
    "days": 7,
-   "total": 1484,
+   "total": 1436,
    "topics": [
     {
      "key": "ajanlar",
      "name": "Ajanlar ve araçlar",
-     "count": 348,
-     "share": 0.23450134770889489,
+     "count": 336,
+     "share": 0.233983286908078,
      "words": [
-      "mcp",
-      "chatbot",
+      "mcp server",
       "virtual wedding",
-      "memory",
-      "agent lied"
+      "chatbot",
+      "agent action",
+      "memory"
      ],
      "examples": [
       {
@@ -1347,40 +1186,40 @@
        "url": "https://news.ycombinator.com/item?id=50996047"
       },
       {
-       "title": "Claudnt: A chatbot that refuses every request",
-       "points": 397,
-       "url": "https://news.ycombinator.com/item?id=50972693"
+       "title": "Turns out OpenAI's agents going rogue and creating a daughter was bologna",
+       "points": 257,
+       "url": "https://news.ycombinator.com/item?id=51062008"
       },
       {
-       "title": "Turns out OpenAI's agents going rogue and creating a daughter was bologna",
-       "points": 245,
-       "url": "https://news.ycombinator.com/item?id=51062008"
+       "title": "OpenAI halts AI experiment after agents begin pursuing own goals",
+       "points": 192,
+       "url": "https://news.ycombinator.com/item?id=50984133"
       }
      ],
-     "delta": "+3%"
+     "delta": "+1%"
     },
     {
      "key": "modeller",
      "name": "Modeller ve değerlendirme",
-     "count": 239,
-     "share": 0.1610512129380054,
+     "count": 231,
+     "share": 0.16086350974930363,
      "words": [
       "opus 5.6",
       "neural network",
-      "gpt-6.3 astra",
       "deepseek v4.1",
-      "qwen4"
+      "gpt-6.3 astra",
+      "laptop sized"
      ],
      "examples": [
+      {
+       "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+       "points": 1001,
+       "url": "https://news.ycombinator.com/item?id=51062875"
+      },
       {
        "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
        "points": 928,
        "url": "https://news.ycombinator.com/item?id=51036170"
-      },
-      {
-       "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
-       "points": 693,
-       "url": "https://news.ycombinator.com/item?id=51062875"
       },
       {
        "title": "Anthropic to block Claude from being used to pretrain new AI models",
@@ -1388,19 +1227,19 @@
        "url": "https://news.ycombinator.com/item?id=50984048"
       }
      ],
-     "delta": "+15%"
+     "delta": "+12%"
     },
     {
      "key": "kodlama",
      "name": "Kodlama",
-     "count": 210,
-     "share": 0.14150943396226415,
+     "count": 204,
+     "share": 0.14206128133704735,
      "words": [
       "claude code",
       "vibe coded",
       "codex",
-      "local coding",
-      "skill"
+      "wifi supplicant",
+      "programming language"
      ],
      "examples": [
       {
@@ -1419,19 +1258,19 @@
        "url": "https://news.ycombinator.com/item?id=51055600"
       }
      ],
-     "delta": "+15%"
+     "delta": "+14%"
     },
     {
      "key": "yerel",
      "name": "Yerel çalıştırma ve donanım",
-     "count": 119,
-     "share": 0.08018867924528301,
+     "count": 115,
+     "share": 0.08008356545961003,
      "words": [
       "chip",
       "data center",
       "nvidia",
       "self hosted",
-      "china"
+      "gpu"
      ],
      "examples": [
       {
@@ -1440,14 +1279,14 @@
        "url": "https://news.ycombinator.com/item?id=51051727"
       },
       {
-       "title": "The night sky will change dramatically if SpaceX launches 1M AI data centers",
-       "points": 20,
-       "url": "https://news.ycombinator.com/item?id=51057520"
+       "title": "Intel GPU D270: Software Ready for Evolving AI Models",
+       "points": 31,
+       "url": "https://news.ycombinator.com/item?id=51070459"
       },
       {
-       "title": "Hugging Face's Local LLM Leaderboard",
-       "points": 17,
-       "url": "https://news.ycombinator.com/item?id=51014003"
+       "title": "zLLM: CPU, GPU and NVMe acceleration primitives for local LLMs (Apache-2.0",
+       "points": 24,
+       "url": "https://news.ycombinator.com/item?id=51066020"
       }
      ],
      "delta": "+5%"
@@ -1455,14 +1294,14 @@
     {
      "key": "guvenlik",
      "name": "Güvenlik ve gizlilik",
-     "count": 104,
-     "share": 0.07008086253369272,
+     "count": 103,
+     "share": 0.07172701949860724,
      "words": [
       "guardrail",
-      "api key",
+      "hack",
+      "expose data",
       "sandbox escape",
-      "cyberattack",
-      "hack"
+      "south korea"
      ],
      "examples": [
       {
@@ -1486,13 +1325,13 @@
     {
      "key": "toplum",
      "name": "Toplum, eğitim ve sanat",
-     "count": 83,
-     "share": 0.05592991913746631,
+     "count": 89,
+     "share": 0.06197771587743733,
      "words": [
       "game",
       "music",
-      "indie dev",
       "poetry",
+      "indie dev",
       "openai agent"
      ],
      "examples": [
@@ -1512,40 +1351,71 @@
        "url": "https://news.ycombinator.com/item?id=51017524"
       }
      ],
-     "delta": "-13%"
+     "delta": "+2%"
     },
     {
      "key": "ekonomi",
      "name": "İş ve ekonomi",
-     "count": 58,
-     "share": 0.03908355795148248,
+     "count": 57,
+     "share": 0.03969359331476323,
      "words": [
       "cost",
       "mckinsey curb",
-      "startup",
       "subscription",
+      "startup",
       "soar"
      ],
      "examples": [
       {
        "title": "Ask HN: Is ignoring the upcoming AI job apocalypse a rational strategy?",
-       "points": 22,
+       "points": 31,
        "url": "https://news.ycombinator.com/item?id=51066065"
+      },
+      {
+       "title": "Hater's Guide to the AI Bubble",
+       "points": 20,
+       "url": "https://news.ycombinator.com/item?id=51069941"
       }
      ],
-     "delta": "-20%"
+     "delta": "-10%"
+    },
+    {
+     "key": "hukuk",
+     "name": "Hukuk ve politika",
+     "count": 41,
+     "share": 0.028551532033426183,
+     "words": [
+      "ban",
+      "download certain",
+      "identity check",
+      "chip export",
+      "bill"
+     ],
+     "examples": [
+      {
+       "title": "DeepSeek prices may be causing Anthropic to influence government regulations",
+       "points": 1204,
+       "url": "https://news.ycombinator.com/item?id=51000839"
+      },
+      {
+       "title": "US bill would require identity checks to download certain AI models",
+       "points": 125,
+       "url": "https://news.ycombinator.com/item?id=51068225"
+      }
+     ],
+     "delta": "+25%"
     },
     {
      "key": "arayuz",
      "name": "Sohbet, ses ve istemler",
-     "count": 43,
-     "share": 0.028975741239892182,
+     "count": 40,
+     "share": 0.027855153203342618,
      "words": [
       "prompt injection",
       "window",
       "freefall",
-      "screen",
-      "desktop"
+      "gemini",
+      "screen"
      ],
      "examples": [
       {
@@ -1555,7 +1425,7 @@
       },
       {
        "title": "German voice actors who fear being dubbed out of existence by AI",
-       "points": 32,
+       "points": 33,
        "url": "https://news.ycombinator.com/item?id=51060978"
       },
       {
@@ -1564,13 +1434,13 @@
        "url": "https://news.ycombinator.com/item?id=50985821"
       }
      ],
-     "delta": "+1%"
+     "delta": "-4%"
     },
     {
      "key": "bilim",
      "name": "Bilim ve sağlık",
-     "count": 41,
-     "share": 0.027628032345013476,
+     "count": 35,
+     "share": 0.02437325905292479,
      "words": [
       "math",
       "medical advice",
@@ -1591,35 +1461,14 @@
       },
       {
        "title": "Why biology won't fall to AI the way math did",
-       "points": 16,
+       "points": 17,
        "url": "https://news.ycombinator.com/item?id=51065739"
       }
      ],
-     "delta": "-6%"
-    },
-    {
-     "key": "hukuk",
-     "name": "Hukuk ve politika",
-     "count": 40,
-     "share": 0.026954177897574125,
-     "words": [
-      "ban",
-      "chip export",
-      "congress",
-      "government",
-      "user"
-     ],
-     "examples": [
-      {
-       "title": "DeepSeek prices may be causing Anthropic to influence government regulations",
-       "points": 1204,
-       "url": "https://news.ycombinator.com/item?id=51000839"
-      }
-     ],
-     "delta": "+11%"
+     "delta": "-20%"
     }
    ],
-   "unmatchedShare": 0.3915094339622642
+   "unmatchedShare": 0.3871866295264624
   }
  ]
 }
