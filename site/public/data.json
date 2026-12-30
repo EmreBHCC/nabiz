@@ -2,11 +2,11 @@
  "schema": 1,
  "sample": false,
  "early": true,
- "updatedAt": "2026-12-30T09:20:38Z",
+ "updatedAt": "2026-12-30T20:48:25Z",
  "totals": {
-  "sources": 13,
-  "articles": 4072,
-  "words": 11612
+  "sources": 16,
+  "articles": 4579,
+  "words": 15456
  },
  "regions": {
   "world": "Dünya",
@@ -17,7 +17,7 @@
   "world": [
    {
     "word": "cuba",
-    "x": 10.4,
+    "x": 9.1,
     "series": [
      0.0,
      0.0,
@@ -32,7 +32,7 @@
      2.0,
      6.0,
      21.0,
-     10.36
+     9.14
     ]
    },
    {
@@ -72,7 +72,7 @@
      5.0,
      4.79,
      4.66,
-     5.25
+     5.24
     ]
    },
    {
@@ -83,6 +83,46 @@
      0.0,
      0.0,
      3.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     5.0
+    ]
+   },
+   {
+    "word": "díaz",
+    "x": 5.0,
+    "series": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     1.0,
+     1.0,
+     3.0,
+     5.0
+    ]
+   },
+   {
+    "word": "hope",
+    "x": 5.0,
+    "series": [
+     1.0,
+     0.0,
+     0.0,
+     0.0,
      0.0,
      0.0,
      0.0,
@@ -116,232 +156,192 @@
     ]
    },
    {
-    "word": "force",
-    "x": 4.0,
-    "series": [
-     1.0,
-     1.0,
-     0.0,
-     1.0,
-     1.0,
-     1.0,
-     1.0,
-     1.0,
-     1.0,
-     3.0,
-     2.0,
-     0.0,
-     4.0,
-     4.0
-    ]
-   },
-   {
-    "word": "havana",
+    "word": "dave",
     "x": 4.0,
     "series": [
      0.0,
      0.0,
-     0.0,
-     0.0,
-     0.0,
-     0.0,
-     0.0,
-     0.0,
-     0.0,
+     1.0,
+     1.0,
+     1.0,
      1.0,
      0.0,
      2.0,
-     4.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     2.0,
      4.0
-    ]
-   },
-   {
-    "word": "eastwood",
-    "x": 2.9,
-    "series": [
-     0.97,
-     0.97,
-     0.97,
-     0.97,
-     0.97,
-     0.97,
-     2.91,
-     13.1,
-     6.73,
-     4.42,
-     3.93,
-     3.49,
-     3.19,
-     2.92
     ]
    }
   ],
   "tr": [
    {
-    "word": "küba",
-    "x": 10.0,
+    "word": "gürel",
+    "x": 12.0,
     "series": [
      0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     1.0,
+     1.0,
+     0.0,
+     0.0,
+     1.0,
+     1.0,
+     12.0
+    ]
+   },
+   {
+    "word": "ediz",
+    "x": 11.0,
+    "series": [
+     0.0,
+     0.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     0.0,
+     1.0,
+     0.0,
+     1.0,
+     0.0,
+     0.0,
+     1.0,
+     11.0
+    ]
+   },
+   {
+    "word": "takım",
+    "x": 11.0,
+    "series": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     11.0
+    ]
+   },
+   {
+    "word": "bddk",
+    "x": 9.0,
+    "series": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     9.0
+    ]
+   },
+   {
+    "word": "metro",
+    "x": 9.0,
+    "series": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     9.0
+    ]
+   },
+   {
+    "word": "yılbaşı",
+    "x": 7.9,
+    "series": [
+     0.0,
+     0.0,
+     0.0,
+     1.0,
+     0.0,
+     1.0,
+     2.0,
      0.0,
      1.0,
      2.0,
      2.0,
      1.0,
-     3.0,
-     1.0,
-     1.0,
+     2.87,
+     7.88
+    ]
+   },
+   {
+    "word": "mesaj",
+    "x": 7.0,
+    "series": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     7.0
+    ]
+   },
+   {
+    "word": "nedeni",
+    "x": 7.0,
+    "series": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
      2.0,
-     3.0,
-     4.0,
-     22.47,
-     10.0
-    ]
-   },
-   {
-    "word": "basketbol",
-    "x": 6.2,
-    "series": [
-     1.0,
-     1.0,
-     0.89,
-     0.63,
-     0.0,
-     0.0,
-     1.0,
-     1.0,
-     0.0,
-     1.0,
-     0.0,
-     5.0,
-     6.23,
-     6.21
-    ]
-   },
-   {
-    "word": "devletleri",
-    "x": 5.0,
-    "series": [
      0.0,
      0.0,
      0.0,
      0.0,
      0.0,
      0.0,
-     0.0,
-     0.0,
-     0.0,
-     0.0,
-     0.0,
-     0.0,
-     7.0,
-     5.0
-    ]
-   },
-   {
-    "word": "kurt",
-    "x": 5.0,
-    "series": [
-     0.0,
-     0.0,
-     0.0,
-     0.0,
-     0.0,
-     0.0,
-     5.0,
-     5.0,
-     0.0,
-     0.0,
-     0.0,
-     0.0,
-     0.0,
-     5.0
-    ]
-   },
-   {
-    "word": "ülkeler",
-    "x": 5.0,
-    "series": [
-     0.0,
-     0.0,
-     0.0,
-     0.0,
-     0.0,
-     0.0,
-     0.0,
-     0.0,
-     0.0,
-     0.0,
-     0.0,
-     0.0,
-     0.0,
-     5.0
-    ]
-   },
-   {
-    "word": "hatun",
-    "x": 4.1,
-    "series": [
-     4.09,
-     0.61,
-     0.0,
-     0.0,
-     2.13,
-     0.0,
-     2.86,
-     1.95,
-     1.28,
-     2.61,
-     1.88,
-     1.23,
-     0.59,
-     4.06
-    ]
-   },
-   {
-    "word": "operasyon",
-    "x": 4.0,
-    "series": [
-     0.0,
-     0.0,
-     0.0,
-     0.0,
-     3.16,
-     0.0,
-     4.0,
-     0.0,
-     0.0,
-     0.0,
-     0.0,
-     0.0,
-     0.0,
-     4.0
-    ]
-   },
-   {
-    "word": "başkan",
-    "x": 3.9,
-    "series": [
-     0.0,
-     0.0,
-     0.0,
-     4.01,
-     2.08,
-     0.0,
-     0.0,
-     0.0,
-     3.74,
-     0.0,
-     0.0,
-     4.03,
-     4.96,
-     3.92
+     7.0
     ]
    }
   ],
   "us": [
    {
     "word": "cuba",
-    "x": 8.8,
+    "x": 9.5,
     "series": [
      0.0,
      0.0,
@@ -356,12 +356,12 @@
      3.0,
      13.0,
      25.53,
-     8.8
+     9.45
     ]
    },
    {
     "word": "castro",
-    "x": 7.0,
+    "x": 8.0,
     "series": [
      0.0,
      0.0,
@@ -376,7 +376,27 @@
      2.0,
      2.0,
      3.0,
-     7.0
+     8.0
+    ]
+   },
+   {
+    "word": "díaz",
+    "x": 6.0,
+    "series": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     2.0,
+     1.0,
+     3.0,
+     6.0
     ]
    },
    {
@@ -400,8 +420,8 @@
     ]
    },
    {
-    "word": "díaz",
-    "x": 5.0,
+    "word": "havana",
+    "x": 6.0,
     "series": [
      0.0,
      0.0,
@@ -412,11 +432,31 @@
      0.0,
      0.0,
      0.0,
-     0.0,
-     2.0,
      1.0,
+     0.0,
      3.0,
-     5.0
+     4.0,
+     6.0
+    ]
+   },
+   {
+    "word": "strike",
+    "x": 4.6,
+    "series": [
+     1.0,
+     1.0,
+     0.0,
+     0.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     0.0,
+     1.0,
+     0.0,
+     8.0,
+     14.0,
+     4.59
     ]
    },
    {
@@ -440,42 +480,22 @@
     ]
    },
    {
-    "word": "children",
+    "word": "launched",
     "x": 4.0,
     "series": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
      1.0,
-     1.0,
-     1.0,
-     1.0,
-     4.0,
-     3.0,
-     1.0,
-     1.0,
+     0.0,
+     0.0,
+     0.0,
      2.0,
-     1.0,
-     1.0,
-     3.0,
-     3.0,
-     4.0
-    ]
-   },
-   {
-    "word": "havana",
-    "x": 4.0,
-    "series": [
      0.0,
-     0.0,
-     0.0,
-     0.0,
-     0.0,
-     0.0,
-     0.0,
-     0.0,
-     0.0,
-     1.0,
-     0.0,
-     3.0,
-     4.0,
      4.0
     ]
    }
@@ -483,17 +503,17 @@
  },
  "ayrisma": {
   "tr": [
-   "küba",
-   "basketbol",
-   "devletleri",
-   "kurt"
+   "gürel",
+   "ediz",
+   "takım",
+   "bddk"
   ],
   "both": [],
   "us": [
    "cuba",
    "castro",
-   "harry potter",
-   "díaz"
+   "díaz",
+   "harry potter"
   ]
  },
  "radar": {
@@ -501,7 +521,7 @@
   "flat": [
    {
     "name": "Yapay zekâ (AI)",
-    "delta": "−2%",
+    "delta": "−3%",
     "sources": 5,
     "series": [
      44.754,
@@ -533,12 +553,12 @@
      28.509,
      35.795,
      40.939,
-     41.833
+     37.886
     ]
    },
    {
     "name": "AI ajanları",
-    "delta": "−14%",
+    "delta": "−18%",
     "sources": 1,
     "series": [
      9.782,
@@ -570,7 +590,7 @@
      5.159,
      8.067,
      11.233,
-     11.952
+     9.97
     ]
    },
    {
@@ -607,12 +627,12 @@
      3.53,
      6.806,
      6.99,
-     8.217
+     8.475
     ]
    },
    {
     "name": "LLM",
-    "delta": "−19%",
+    "delta": "−18%",
     "sources": 2,
     "series": [
      7.337,
@@ -644,12 +664,12 @@
      2.987,
      5.042,
      2.746,
-     3.735
+     3.988
     ]
    },
    {
     "name": "Linux",
-    "delta": "+19%",
+    "delta": "+21%",
     "sources": 2,
     "series": [
      4.891,
@@ -681,14 +701,14 @@
      2.715,
      4.285,
      4.743,
-     4.731
+     5.234
     ]
    }
   ],
   "down": [
    {
     "name": "GPT",
-    "delta": "−77%",
+    "delta": "−66%",
     "sources": 1,
     "series": [
      0.734,
@@ -720,49 +740,12 @@
      0.272,
      0.252,
      0.0,
-     0.0
-    ]
-   },
-   {
-    "name": "AWS",
-    "delta": "−71%",
-    "sources": 1,
-    "series": [
-     0.489,
-     3.249,
-     3.132,
-     0.728,
-     0.543,
-     0.272,
-     0.264,
-     0.714,
-     0.71,
-     0.704,
-     0.48,
-     0.527,
-     0.0,
-     0.267,
-     0.241,
-     1.196,
-     0.472,
-     0.0,
-     0.803,
-     0.0,
-     0.738,
-     0.964,
-     0.246,
-     0.0,
-     0.0,
-     0.0,
-     0.272,
-     0.0,
-     0.499,
-     0.249
+     0.499
     ]
    },
    {
     "name": "PHP",
-    "delta": "−71%",
+    "delta": "−63%",
     "sources": 2,
     "series": [
      0.734,
@@ -794,12 +777,12 @@
      0.0,
      0.252,
      0.0,
-     0.249
+     0.499
     ]
    },
    {
     "name": "Qwen",
-    "delta": "−68%",
+    "delta": "−61%",
     "sources": 1,
     "series": [
      0.489,
@@ -831,44 +814,81 @@
      0.0,
      0.0,
      0.0,
-     0.0
+     0.249
     ]
    },
    {
-    "name": "Node.js",
-    "delta": "−59%",
+    "name": "AWS",
+    "delta": "−56%",
+    "sources": 1,
+    "series": [
+     0.489,
+     3.249,
+     3.132,
+     0.728,
+     0.543,
+     0.272,
+     0.264,
+     0.714,
+     0.71,
+     0.704,
+     0.48,
+     0.527,
+     0.0,
+     0.267,
+     0.241,
+     1.196,
+     0.472,
+     0.0,
+     0.803,
+     0.0,
+     0.738,
+     0.964,
+     0.246,
+     0.0,
+     0.0,
+     0.0,
+     0.272,
+     0.0,
+     0.499,
+     0.748
+    ]
+   },
+   {
+    "name": ".NET",
+    "delta": "−44%",
     "sources": 2,
     "series": [
      0.245,
      0.232,
      0.482,
-     0.486,
-     0.0,
-     0.544,
-     0.528,
-     0.476,
-     0.71,
-     0.704,
-     0.24,
-     0.264,
-     0.534,
-     0.0,
-     0.0,
-     0.957,
-     0.944,
-     0.486,
-     0.268,
-     0.268,
-     0.492,
-     0.482,
-     0.246,
-     0.507,
      0.0,
      0.0,
      0.272,
-     0.252,
+     0.264,
+     1.191,
+     1.893,
+     2.111,
+     0.48,
+     0.527,
+     1.069,
+     0.535,
+     0.241,
+     0.478,
+     0.472,
+     0.973,
+     0.536,
      0.0,
-     0.0
+     0.492,
+     0.0,
+     0.246,
+     0.0,
+     0.553,
+     0.0,
+     0.272,
+     0.0,
+     0.25,
+     0.499
     ]
    }
   ],
@@ -970,7 +990,7 @@
      28.509,
      35.795,
      40.939,
-     41.833
+     37.886
     ]
    },
    {
@@ -1066,7 +1086,7 @@
      0.272,
      0.252,
      0.0,
-     0.0
+     0.499
     ]
    },
    {
@@ -1162,7 +1182,7 @@
      5.159,
      8.067,
      11.233,
-     11.952
+     9.97
     ]
    },
    {
@@ -1258,7 +1278,7 @@
      3.53,
      6.806,
      6.99,
-     8.217
+     8.475
     ]
    }
   ]
@@ -1271,12 +1291,17 @@
   },
   {
    "name": "Haber RSS · ABD",
-   "scope": "İzinli yayıncı akışları: NPR News, BBC News · US & Canada, ProPublica",
+   "scope": "İzinli yayıncı akışları: NPR News, BBC News · US & Canada, ProPublica, The Conversation US",
    "cadence": "her çalışmada"
   },
   {
    "name": "Haber RSS · Dünya",
    "scope": "İzinli yayıncı akışları: BBC News · World, Global Voices",
+   "cadence": "her çalışmada"
+  },
+  {
+   "name": "GDELT",
+   "scope": "Dünya haber akışı, ülke filtresiyle: GDELT · Türkiye kaynaklı, GDELT · ABD kaynaklı",
    "cadence": "her çalışmada"
   },
   {
@@ -1304,19 +1329,19 @@
    ],
    "source": "Hacker News",
    "days": 7,
-   "total": 1328,
+   "total": 1320,
    "topics": [
     {
      "key": "ajanlar",
      "name": "Ajanlar ve araçlar",
-     "count": 293,
-     "share": 0.22063253012048192,
+     "count": 285,
+     "share": 0.2159090909090909,
      "words": [
       "mcp",
-      "team",
       "cli",
-      "e2e test",
-      "p2p zero"
+      "rust",
+      "alternative",
+      "agent need"
      ],
      "examples": [
       {
@@ -1331,23 +1356,23 @@
       },
       {
        "title": "Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong",
-       "points": 44,
+       "points": 38,
        "url": "https://news.ycombinator.com/item?id=51106096"
       }
      ],
-     "delta": "-8%"
+     "delta": "-10%"
     },
     {
      "key": "kodlama",
      "name": "Kodlama",
-     "count": 187,
-     "share": 0.1408132530120482,
+     "count": 188,
+     "share": 0.14242424242424243,
      "words": [
       "claude code",
       "vibe coded",
       "codex",
-      "sol 6.2",
-      "programming language"
+      "hacker stole",
+      "sol 6.2"
      ],
      "examples": [
       {
@@ -1357,7 +1382,7 @@
       },
       {
        "title": "How Claude Code's compaction changed and what it means for your context",
-       "points": 21,
+       "points": 23,
        "url": "https://news.ycombinator.com/item?id=51110228"
       },
       {
@@ -1366,18 +1391,18 @@
        "url": "https://news.ycombinator.com/item?id=51109874"
       }
      ],
-     "delta": "+7%"
+     "delta": "+8%"
     },
     {
      "key": "modeller",
      "name": "Modeller ve değerlendirme",
-     "count": 163,
-     "share": 0.12274096385542169,
+     "count": 169,
+     "share": 0.12803030303030302,
      "words": [
       "opus 5.6",
       "neural network",
       "deepseek v4.1",
-      "flash",
+      "stole code",
       "fable 5.2"
      ],
      "examples": [
@@ -1393,21 +1418,21 @@
       },
       {
        "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
-       "points": 520,
+       "points": 357,
        "url": "https://news.ycombinator.com/item?id=51105330"
       }
      ],
-     "delta": "-22%"
+     "delta": "-19%"
     },
     {
      "key": "yerel",
      "name": "Yerel çalıştırma ve donanım",
-     "count": 115,
-     "share": 0.08659638554216867,
+     "count": 107,
+     "share": 0.08106060606060606,
      "words": [
       "data center",
-      "nvidia",
       "chip",
+      "nvidia",
       "gpu",
       "inference"
      ],
@@ -1428,49 +1453,49 @@
        "url": "https://news.ycombinator.com/item?id=51051727"
       }
      ],
-     "delta": "+19%"
+     "delta": "+12%"
     },
     {
      "key": "guvenlik",
      "name": "Güvenlik ve gizlilik",
-     "count": 90,
-     "share": 0.0677710843373494,
+     "count": 95,
+     "share": 0.07196969696969698,
      "words": [
-      "api key",
+      "prompt injection",
       "cyber attack",
-      "playstation privacy",
+      "cyberattack",
       "hack",
-      "guardrail"
+      "hacking"
      ],
      "examples": [
       {
        "title": "Sony updates PlayStation privacy policy with AI rules users can't opt out of",
-       "points": 708,
+       "points": 667,
        "url": "https://news.ycombinator.com/item?id=51102198"
       },
       {
-       "title": "Show HN: Trapman – Endless honeypot maze for AI attack agents like ARTEX",
-       "points": 116,
-       "url": "https://news.ycombinator.com/item?id=51102137"
+       "title": "Anthropic ignores training opt-out if your account is flagged for safety review",
+       "points": 80,
+       "url": "https://news.ycombinator.com/item?id=51105698"
       },
       {
-       "title": "Anthropic ignores training opt-out if your account is flagged for safety review",
-       "points": 99,
-       "url": "https://news.ycombinator.com/item?id=51105698"
+       "title": "Spain arrests man suspected of AI-powered cyberattack on traffic authority",
+       "points": 60,
+       "url": "https://news.ycombinator.com/item?id=51120164"
       }
      ],
-     "delta": "-4%"
+     "delta": "+2%"
     },
     {
      "key": "toplum",
      "name": "Toplum, eğitim ve sanat",
      "count": 75,
-     "share": 0.05647590361445783,
+     "share": 0.056818181818181816,
      "words": [
       "game",
+      "music",
       "ohio state",
       "risky bet",
-      "music",
       "slop"
      ],
      "examples": [
@@ -1486,23 +1511,23 @@
       },
       {
        "title": "AI artist crash: Spotify biggest AI acts lost 68% of their listeners in 6 months",
-       "points": 93,
+       "points": 107,
        "url": "https://news.ycombinator.com/item?id=51113632"
       }
      ],
-     "delta": "+7%"
+     "delta": "+8%"
     },
     {
      "key": "ekonomi",
      "name": "İş ve ekonomi",
      "count": 67,
-     "share": 0.050451807228915665,
+     "share": 0.05075757575757576,
      "words": [
       "cost",
       "spending",
       "ipo",
       "subscription",
-      "firm"
+      "startup"
      ],
      "examples": [
       {
@@ -1512,7 +1537,7 @@
       },
       {
        "title": "UK jobs being 'devoured' by AI",
-       "points": 75,
+       "points": 70,
        "url": "https://news.ycombinator.com/item?id=51101734"
       },
       {
@@ -1521,19 +1546,19 @@
        "url": "https://news.ycombinator.com/item?id=51069941"
       }
      ],
-     "delta": "+38%"
+     "delta": "+39%"
     },
     {
      "key": "bilim",
      "name": "Bilim ve sağlık",
-     "count": 50,
-     "share": 0.03765060240963856,
+     "count": 46,
+     "share": 0.03484848484848485,
      "words": [
       "math",
       "medical advice",
-      "grand unified",
       "patient resistance",
-      "safe"
+      "safe",
+      "abandonment"
      ],
      "examples": [
       {
@@ -1552,19 +1577,19 @@
        "url": "https://news.ycombinator.com/item?id=51029902"
       }
      ],
-     "delta": "+46%"
+     "delta": "+35%"
     },
     {
      "key": "hukuk",
      "name": "Hukuk ve politika",
-     "count": 41,
-     "share": 0.030873493975903613,
+     "count": 39,
+     "share": 0.029545454545454545,
      "words": [
-      "anthropic filed",
-      "patent application",
+      "indian court",
+      "pending case",
       "regulatory capture",
       "ban",
-      "congress"
+      "patent"
      ],
      "examples": [
       {
@@ -1573,19 +1598,15 @@
        "url": "https://news.ycombinator.com/item?id=51096430"
       }
      ],
-     "delta": "+56%"
+     "delta": "+49%"
     },
     {
      "key": "arayuz",
      "name": "Sohbet, ses ve istemler",
      "count": 37,
-     "share": 0.02786144578313253,
+     "share": 0.02803030303030303,
      "words": [
-      "prompt injection",
-      "self hosted",
-      "zero network",
-      "drop",
-      "encrypted"
+      "prompt injection"
      ],
      "examples": [
       {
@@ -1602,7 +1623,7 @@
      "delta": "-1%"
     }
    ],
-   "unmatchedShare": 0.3998493975903614
+   "unmatchedShare": 0.403030303030303
   }
  ]
 }
