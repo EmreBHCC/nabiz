@@ -91,6 +91,25 @@ def _check_topics(areas, errs):
 
 def validate(d: dict, real: bool = True) -> list[str]:
     errs: list[str] = []
+    if "github" in d:
+        gh = d["github"]
+        if not isinstance(gh, dict) or not re.fullmatch(r"\d{4}-\d{2}-\d{2}", str(gh.get("date"))):
+            errs.append("github.date geçersiz")
+        else:
+            for group in ("general", "ai"):
+                sample = gh.get(group)
+                if (not isinstance(sample, dict) or type(sample.get("count")) is not int
+                        or type(sample.get("scanned")) is not int
+                        or not 0 < sample["count"] <= sample["scanned"] <= 200):
+                    errs.append(f"github.{group} örneklem boyutu geçersiz")
+                    continue
+                for key in ("primary", "languages", "tech", "ai"):
+                    rows = sample.get(key)
+                    if (not isinstance(rows, list) or len(rows) > 8 or any(
+                            not isinstance(row, dict) or not isinstance(row.get("name"), str)
+                            or type(row.get("count")) is not int or not 0 < row["count"] <= sample["count"]
+                            for row in rows)):
+                        errs.append(f"github.{group}.{key} geçersiz")
     if "konular" in d:
         _check_topics(d["konular"], errs)
     errs += [f"{p}: null yazılmaz" for p in _nulls(d)]

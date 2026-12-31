@@ -414,6 +414,11 @@ def build(daily_dir: Path = DAILY, cfg: dict | None = None, today: date | None =
     kk = kaynaklar(cfg, set(tday))
     if kk:
         data["kaynaklar"] = kk
+    snapshot = Path(daily_dir).parent / "github.json"
+    if snapshot.exists():
+        github = json.loads(snapshot.read_text(encoding="utf8"))
+        if github["date"] <= today.isoformat():
+            data["github"] = github
     stack = summarize_stack(Path(daily_dir).parent / "stack", today)
     if stack:
         data["stack"] = stack

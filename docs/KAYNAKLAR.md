@@ -65,3 +65,9 @@ robots yerine API koşuluna uyulur.
 1. Koşulu oku (RSS sayfası, kullanım şartı, API koşulu), `robots.txt`'i denetle.
 2. Bu dosyaya satır ekle: adres, koşuldan alıntı + bağlantı, limit, bizim kullanımın izinli olup olmadığı.
 3. `pipeline/sources.json`'a ekle; izin doğrulanmadıysa `enabled: false`.
+
+## GitHub proje örneklemi (31 Aralık 2026)
+
+[GitHub GraphQL API](https://docs.github.com/en/graphql) üzerinden açık depoların dil ölçümleri ve bağımlılık bildirimleri incelenir. [API koşulları](https://docs.github.com/en/site-policy/github-terms/github-terms-of-service#h-api-terms) ve [bilgi kullanımı](https://docs.github.com/en/site-policy/acceptable-use-policies/github-acceptable-use-policies#7-information-usage-restrictions) kapsamındaki bu açık istatistikte ham dosya, kullanıcı bilgisi ve depo kimliği kaydedilmez. Ardışık sorgular arasında en az bir saniye var.
+
+Genel arama ve topic:ai aramasında son 30 takvim günü içinde push yapılmış, en az 100 yıldızlı, çatallanmış veya arşivlenmiş olmayan açık depoların yıldız sırasına göre ilk 200 sonucu incelenir. İki grup örtüşebilir. Desteklenen kök paket dosyalarından bağımlılık okunabilen ve dil bilgisi olan depolar paydadır. GitHub genelini temsil etmez.

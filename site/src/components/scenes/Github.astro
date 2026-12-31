@@ -1,0 +1,46 @@
+<section class="scene" id="github" data-idx="4" data-title="GitHub projeleri" hidden>
+  <div class="wrap">
+    <p class="eyebrow rise" id="gh-date"></p>
+    <h2 class="rise">Projelerde neler kullanılıyor?</h2>
+    <div class="gh-switch rise" role="group" aria-label="GitHub örneklemi">
+      <button data-gh="general">Genel</button>
+      <button data-gh="ai">AI etiketli</button>
+    </div>
+    <p class="rise" id="gh-summary" aria-live="polite"></p>
+    <div class="stack-grid rise">
+      <div>
+        <h3>Kod dilleri</h3>
+        <div role="group" aria-label="Kod payı">
+          <button data-gh="primary">Ana dil</button>
+          <button data-gh="languages">Kodun en az %5’i</button>
+        </div>
+        <div id="gh-langs" aria-live="polite"></div>
+      </div>
+      <div>
+        <h3>Doğrudan bağımlılıklar</h3>
+        <div role="group" aria-label="Kütüphane türü">
+          <button data-gh="tech">Genel araçlar</button>
+          <button data-gh="ai">Yapay zekâ</button>
+        </div>
+        <div id="gh-tech" aria-live="polite"></div>
+      </div>
+    </div>
+    <details class="rise">
+      <summary>Projeler nasıl seçildi?</summary>
+      <p>Son 30 günde kod gönderilmiş, en az 100 yıldızlı açık depolar arasından yıldız sayısına göre ilk 200’ü tarıyoruz. Arşivleri ve çatalları dışarıda tutuyoruz. AI etiketli sekmesinde aynı aramayı GitHub’da “ai” etiketi taşıyan depolarla sınırlıyoruz. İki grup örtüşebilir.</p>
+      <p>GitHub’ın dil ölçümü olan ve kök dizininde bağımlılık okuyabildiğimiz depoları sayıyoruz. package.json, requirements.txt, pyproject.toml, Cargo.toml, go.mod, composer.json ve pom.xml dosyalarına bakıyoruz. Alt klasörlerdeki paketler ve diğer ekosistemler eksik kalabilir.</p>
+      <p>Her listede ilk sekiz sonuç var. Dil listesi GitHub tarafından ölçülen dosya boyutlarına dayanır. Bir depo her satırda en fazla bir kez sayılır. Çubuklar seçili gruptaki projelerin yüzdesini gösterir. Bir paket bildirimi, üretimde çalıştığını kanıtlamaz. <a href="https://github.com/EmreBHCC/nabiz/blob/main/pipeline/github_sample.py">Takip edilen paketler ve sayım kodu ↗</a></p>
+    </details>
+  </div>
+</section>
+<style is:global>
+#github .gh-switch{display:inline-flex;gap:4px;margin-top:22px;padding:4px;border-radius:30px;background:var(--surface2)}
+#github .gh-switch button{border:0;background:none;border-radius:28px;min-height:40px;padding:6px 20px;font-weight:600}
+#github .gh-switch [aria-pressed=true]{background:var(--fg);color:var(--bg)}
+#gh-summary{margin:12px 0;color:var(--muted)}
+#github .gh-row{display:grid;grid-template-columns:minmax(0,1.35fr) 1fr 3ch 5ch;gap:9px;align-items:center;min-height:39px;border-bottom:1px solid var(--line);font-size:.93rem;overflow-wrap:anywhere}
+#github .gh-row span{font-size:.86rem;text-align:right;font-variant-numeric:tabular-nums}
+#github details{color:var(--muted);max-width:80ch;font-size:.94rem}
+#github summary,#github a{color:var(--accent);font-weight:600;cursor:pointer}
+@media(max-width:460px){#github .gh-row{grid-template-columns:minmax(0,1.65fr) 1fr 3ch 5ch;gap:5px;font-size:.87rem}}
+</style>

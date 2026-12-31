@@ -41,6 +41,12 @@ jobs:
       - name: Veriyi topla
         if: github.event_name != 'push'
         run: python -m pipeline.collect
+      - name: GitHub proje örneklemini yenile
+        if: github.event_name != 'push'
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python -m pipeline.github_sample
       - name: data.json üret ve denetle
         if: github.event_name != 'push'
         run: |

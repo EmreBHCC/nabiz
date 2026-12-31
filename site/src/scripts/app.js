@@ -7,6 +7,7 @@ import * as giris from "./scenes/giris.js";
 import * as gundem from "./scenes/gundem.js";
 import * as ayrisma from "./scenes/ayrisma.js";
 import * as teknolojiler from "./scenes/teknolojiler.js";
+import * as github from "./scenes/github.js";
 import * as radar from "./scenes/radar.js";
 import * as gecmis from "./scenes/gecmis.js";
 import * as kaynaklar from "./scenes/kaynaklar.js";
@@ -18,6 +19,7 @@ const SCENES = [
   ["s2", ayrisma],
   ["s3", radar],
   ["teknolojiler", teknolojiler],
+  ["github", github],
   ["s4", gecmis],
   ["s5", kaynaklar],
 ];
@@ -58,8 +60,8 @@ async function pull(first) {
     fileStamp = j.updatedAt;
     DATA = j;
     renderAll();
-    if (first && location.hash === "#teknolojiler" && j.stack) {
-      $("#teknolojiler").scrollIntoView({ behavior: "instant" });
+    if (first && ["#teknolojiler", "#github"].includes(location.hash) && !$(location.hash).hidden) {
+      $(location.hash).scrollIntoView({ behavior: "instant" });
     }
     if (!first) toast("Veri güncellendi");
   } catch (e) {
@@ -128,6 +130,7 @@ document.addEventListener("click", (e) => {
 
 gundem.bind();
 radar.bind();
+github.bind();
 teknolojiler.bind();
 konular.bind();
 gecmis.bind();

@@ -1074,6 +1074,289 @@
    "cadence": "her çalışmada"
   }
  ],
+ "github": {
+  "date": "2026-12-31",
+  "general": {
+   "scanned": 200,
+   "count": 89,
+   "primary": [
+    {
+     "name": "Python",
+     "count": 29
+    },
+    {
+     "name": "TypeScript",
+     "count": 25
+    },
+    {
+     "name": "Go",
+     "count": 12
+    },
+    {
+     "name": "JavaScript",
+     "count": 7
+    },
+    {
+     "name": "Rust",
+     "count": 7
+    },
+    {
+     "name": "Jupyter Notebook",
+     "count": 4
+    },
+    {
+     "name": "Blade",
+     "count": 1
+    },
+    {
+     "name": "C++",
+     "count": 1
+    }
+   ],
+   "languages": [
+    {
+     "name": "TypeScript",
+     "count": 44
+    },
+    {
+     "name": "Python",
+     "count": 37
+    },
+    {
+     "name": "JavaScript",
+     "count": 28
+    },
+    {
+     "name": "Go",
+     "count": 13
+    },
+    {
+     "name": "Rust",
+     "count": 12
+    },
+    {
+     "name": "HTML",
+     "count": 6
+    },
+    {
+     "name": "Shell",
+     "count": 5
+    },
+    {
+     "name": "Jupyter Notebook",
+     "count": 4
+    }
+   ],
+   "tech": [
+    {
+     "name": "NumPy",
+     "count": 17
+    },
+    {
+     "name": "Pillow",
+     "count": 17
+    },
+    {
+     "name": "Pydantic",
+     "count": 15
+    },
+    {
+     "name": "Requests",
+     "count": 14
+    },
+    {
+     "name": "Zod",
+     "count": 14
+    },
+    {
+     "name": "ws",
+     "count": 12
+    },
+    {
+     "name": "Uvicorn",
+     "count": 10
+    },
+    {
+     "name": "FastAPI",
+     "count": 9
+    }
+   ],
+   "ai": [
+    {
+     "name": "OpenAI SDK",
+     "count": 15
+    },
+    {
+     "name": "MCP SDK",
+     "count": 10
+    },
+    {
+     "name": "Anthropic SDK",
+     "count": 7
+    },
+    {
+     "name": "PyTorch",
+     "count": 6
+    },
+    {
+     "name": "tiktoken",
+     "count": 6
+    },
+    {
+     "name": "Google Gen AI",
+     "count": 5
+    },
+    {
+     "name": "Transformers",
+     "count": 5
+    },
+    {
+     "name": "scikit-learn",
+     "count": 5
+    }
+   ]
+  },
+  "ai": {
+   "scanned": 200,
+   "count": 121,
+   "primary": [
+    {
+     "name": "Python",
+     "count": 53
+    },
+    {
+     "name": "TypeScript",
+     "count": 34
+    },
+    {
+     "name": "Go",
+     "count": 13
+    },
+    {
+     "name": "JavaScript",
+     "count": 8
+    },
+    {
+     "name": "Rust",
+     "count": 8
+    },
+    {
+     "name": "Jupyter Notebook",
+     "count": 3
+    },
+    {
+     "name": "MDX",
+     "count": 1
+    },
+    {
+     "name": "Svelte",
+     "count": 1
+    }
+   ],
+   "languages": [
+    {
+     "name": "TypeScript",
+     "count": 66
+    },
+    {
+     "name": "Python",
+     "count": 62
+    },
+    {
+     "name": "JavaScript",
+     "count": 30
+    },
+    {
+     "name": "Go",
+     "count": 17
+    },
+    {
+     "name": "Rust",
+     "count": 13
+    },
+    {
+     "name": "HTML",
+     "count": 9
+    },
+    {
+     "name": "Vue",
+     "count": 6
+    },
+    {
+     "name": "CSS",
+     "count": 4
+    }
+   ],
+   "tech": [
+    {
+     "name": "Pydantic",
+     "count": 33
+    },
+    {
+     "name": "NumPy",
+     "count": 26
+    },
+    {
+     "name": "Requests",
+     "count": 26
+    },
+    {
+     "name": "Pillow",
+     "count": 22
+    },
+    {
+     "name": "Uvicorn",
+     "count": 20
+    },
+    {
+     "name": "FastAPI",
+     "count": 18
+    },
+    {
+     "name": "HTTPX",
+     "count": 18
+    },
+    {
+     "name": "Zod",
+     "count": 17
+    }
+   ],
+   "ai": [
+    {
+     "name": "OpenAI SDK",
+     "count": 30
+    },
+    {
+     "name": "MCP SDK",
+     "count": 17
+    },
+    {
+     "name": "tiktoken",
+     "count": 15
+    },
+    {
+     "name": "Anthropic SDK",
+     "count": 13
+    },
+    {
+     "name": "LiteLLM",
+     "count": 12
+    },
+    {
+     "name": "Hugging Face Hub",
+     "count": 9
+    },
+    {
+     "name": "PyTorch",
+     "count": 9
+    },
+    {
+     "name": "Google Gen AI",
+     "count": 8
+    }
+   ]
+  }
+ },
  "stack": {
   "days": 7,
   "groups": {
