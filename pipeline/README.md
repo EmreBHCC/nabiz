@@ -116,3 +116,9 @@ Eksik gün önceki değeri taşır; ilk veriden önceki günler 0 (geçmiş yok 
 3. RSS ise kod gerekmez. Yeni tür için `fetchers.py`'ye `fetch_<tür>(src, http, start, end, day)` yaz (yazı
    listesi `[{"text", "tags"}]` döner, hata için `FetchError`), `FETCHERS`'a kaydet, `tests/fixtures/`'a küçük
    örnek yanıt ve teste ekle.
+
+## Yapay zekâ ve diller
+
+Her HN koşusunda stack.py son 24 saatin başlıklarını tarar. data/stack altında yalnız eşleşen gönderilerin kimliği, puanı ve etiketleri saklanır. Son yedi tarihin taramaları birleştirilir. Saat kaymaları yüzünden aralarda boşluklar olabilir. Aynı kimlik tekrar görülürse son kayıt geçerlidir. Bir başlık birden fazla gruba girebilir. Örneğin Claude Code hem araç hem Claude ailesi olarak görünür. AI filtresi konuların alan sözlüğüne ek olarak belirgin teknoloji adlarını da tanır.
+
+data.json içindeki stack.days tarama sayısıdır. stack.groups altında tools, models, methods, languages ve aiLanguages için en fazla sekiz satır gelir. name etiket, count benzersiz başlık sayısı, example en yüksek puanlı örneğin HN kimliğidir. Her grafikte en uzun çubuk o listenin en yüksek değeridir. Sözlük eşleşmesi başlıklarda açıkça belirtilmeyen teknolojileri yakalayamaz.

@@ -132,6 +132,7 @@ export function bind() {
   });
   // Radar bu arada yeniden çizilmiş olabilir: odağı düğmenin güncel haline, o yoksa açık sekmeye ver.
   dlg.addEventListener("close", () => {
+    if (document.activeElement === $("#stack-topics")) { openKey = null; return; }
     const back = [...document.querySelectorAll("[data-konu]")].find((el) => el.getAttribute("data-konu") === openKey && el.offsetParent);
     openKey = null;
     const to = back || $('#rtabs [aria-selected="true"]');

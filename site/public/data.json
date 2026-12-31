@@ -1074,6 +1074,221 @@
    "cadence": "her çalışmada"
   }
  ],
+ "stack": {
+  "days": 7,
+  "groups": {
+   "languages": [
+    {
+     "name": "Rust",
+     "count": 109,
+     "example": "51052680"
+    },
+    {
+     "name": "Python",
+     "count": 33,
+     "example": "51046897"
+    },
+    {
+     "name": "C++",
+     "count": 25,
+     "example": "51066178"
+    },
+    {
+     "name": "Ruby",
+     "count": 18,
+     "example": "51045612"
+    },
+    {
+     "name": "JavaScript",
+     "count": 13,
+     "example": "51114697"
+    },
+    {
+     "name": "Go",
+     "count": 12,
+     "example": "51106581"
+    },
+    {
+     "name": "Java",
+     "count": 12,
+     "example": "51052680"
+    },
+    {
+     "name": "TypeScript",
+     "count": 12,
+     "example": "51041036"
+    }
+   ],
+   "models": [
+    {
+     "name": "Claude",
+     "count": 91,
+     "example": "51080837"
+    },
+    {
+     "name": "GPT",
+     "count": 28,
+     "example": "51112813"
+    },
+    {
+     "name": "Gemini",
+     "count": 16,
+     "example": "51110943"
+    },
+    {
+     "name": "Qwen",
+     "count": 13,
+     "example": "51066798"
+    },
+    {
+     "name": "DeepSeek",
+     "count": 12,
+     "example": "51093131"
+    },
+    {
+     "name": "Mistral",
+     "count": 7,
+     "example": "51105330"
+    },
+    {
+     "name": "Grok",
+     "count": 3,
+     "example": "51121955"
+    },
+    {
+     "name": "Gemma",
+     "count": 2,
+     "example": "51105330"
+    }
+   ],
+   "methods": [
+    {
+     "name": "Yerel modeller",
+     "count": 25,
+     "example": "51066020"
+    },
+    {
+     "name": "Çıkarım",
+     "count": 12,
+     "example": "51079145"
+    },
+    {
+     "name": "Pekiştirmeli öğrenme",
+     "count": 5,
+     "example": "51121496"
+    },
+    {
+     "name": "İnce ayar",
+     "count": 4,
+     "example": "51074171"
+    },
+    {
+     "name": "Vektör gösterimleri",
+     "count": 3,
+     "example": "51089054"
+    },
+    {
+     "name": "Damıtma",
+     "count": 2,
+     "example": "51091548"
+    },
+    {
+     "name": "Niceleme",
+     "count": 2,
+     "example": "51102408"
+    },
+    {
+     "name": "RAG",
+     "count": 1,
+     "example": "51048791"
+    }
+   ],
+   "tools": [
+    {
+     "name": "Claude Code",
+     "count": 35,
+     "example": "51110228"
+    },
+    {
+     "name": "Codex",
+     "count": 18,
+     "example": "51042083"
+    },
+    {
+     "name": "MCP",
+     "count": 12,
+     "example": "51051727"
+    },
+    {
+     "name": "PyTorch",
+     "count": 6,
+     "example": "51119028"
+    },
+    {
+     "name": "Ollama",
+     "count": 3,
+     "example": "51119144"
+    },
+    {
+     "name": "OpenCode",
+     "count": 3,
+     "example": "51122505"
+    },
+    {
+     "name": "vLLM",
+     "count": 2,
+     "example": "51121971"
+    },
+    {
+     "name": "Cursor",
+     "count": 1,
+     "example": "51110556"
+    }
+   ],
+   "aiLanguages": [
+    {
+     "name": "Rust",
+     "count": 15,
+     "example": "51074176"
+    },
+    {
+     "name": "Python",
+     "count": 4,
+     "example": "51065374"
+    },
+    {
+     "name": "TypeScript",
+     "count": 3,
+     "example": "51039292"
+    },
+    {
+     "name": "C++",
+     "count": 2,
+     "example": "51096819"
+    },
+    {
+     "name": "Elixir",
+     "count": 2,
+     "example": "51108296"
+    },
+    {
+     "name": "JavaScript",
+     "count": 2,
+     "example": "51114697"
+    },
+    {
+     "name": "Zig",
+     "count": 2,
+     "example": "51067065"
+    },
+    {
+     "name": "Go",
+     "count": 1,
+     "example": "51083797"
+    }
+   ]
+  }
+ },
  "konular": [
   {
    "key": "yapay-zeka",

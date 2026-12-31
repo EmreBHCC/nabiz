@@ -18,6 +18,7 @@ from pathlib import Path
 from .fetchers import FETCHERS
 from .net import FetchError, Http
 from .tech import TechMatcher
+from .stack import write_stack
 from .topics import write_topics
 from .text import build_lemmatizer, count_terms
 
@@ -129,6 +130,7 @@ def run_day(day: date, start: datetime, end: datetime, sources: list[dict], http
     stamp = datetime.now(UTC)
     path = write_day(out_dir, day, recs, stamp)
     if "hn" in got:
+        write_stack(out_dir.parent / "stack", day, got["hn"])
         write_topics(out_dir.parent / "topics", day, stamp, got["hn"])
     return path, failed, recs
 
