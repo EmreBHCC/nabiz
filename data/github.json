@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-31",
+  "date": "2027-01-01",
   "general": {
     "scanned": 200,
     "count": 89,
@@ -17,12 +17,12 @@
         "count": 12
       },
       {
-        "name": "JavaScript",
+        "name": "Rust",
         "count": 7
       },
       {
-        "name": "Rust",
-        "count": 7
+        "name": "JavaScript",
+        "count": 6
       },
       {
         "name": "Jupyter Notebook",
@@ -44,7 +44,7 @@
       },
       {
         "name": "Python",
-        "count": 37
+        "count": 38
       },
       {
         "name": "JavaScript",
@@ -60,11 +60,11 @@
       },
       {
         "name": "HTML",
-        "count": 6
+        "count": 7
       },
       {
         "name": "Shell",
-        "count": 5
+        "count": 6
       },
       {
         "name": "Jupyter Notebook",
@@ -101,8 +101,8 @@
         "count": 10
       },
       {
-        "name": "FastAPI",
-        "count": 9
+        "name": "aiohttp",
+        "count": 10
       }
     ],
     "ai": [
@@ -142,7 +142,7 @@
   },
   "ai": {
     "scanned": 200,
-    "count": 121,
+    "count": 122,
     "primary": [
       {
         "name": "Python",
@@ -150,7 +150,7 @@
       },
       {
         "name": "TypeScript",
-        "count": 34
+        "count": 35
       },
       {
         "name": "Go",
@@ -180,7 +180,7 @@
     "languages": [
       {
         "name": "TypeScript",
-        "count": 66
+        "count": 68
       },
       {
         "name": "Python",
@@ -218,7 +218,7 @@
       },
       {
         "name": "NumPy",
-        "count": 26
+        "count": 27
       },
       {
         "name": "Requests",
@@ -268,7 +268,7 @@
       },
       {
         "name": "Hugging Face Hub",
-        "count": 9
+        "count": 10
       },
       {
         "name": "PyTorch",
