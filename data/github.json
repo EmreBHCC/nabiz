@@ -1,12 +1,12 @@
 {
-  "date": "2027-01-01",
+  "date": "2027-01-02",
   "general": {
     "scanned": 200,
     "count": 89,
     "primary": [
       {
         "name": "Python",
-        "count": 29
+        "count": 28
       },
       {
         "name": "TypeScript",
@@ -17,12 +17,12 @@
         "count": 12
       },
       {
-        "name": "Rust",
+        "name": "JavaScript",
         "count": 7
       },
       {
-        "name": "JavaScript",
-        "count": 6
+        "name": "Rust",
+        "count": 7
       },
       {
         "name": "Jupyter Notebook",
@@ -40,15 +40,15 @@
     "languages": [
       {
         "name": "TypeScript",
-        "count": 44
+        "count": 43
       },
       {
         "name": "Python",
-        "count": 38
+        "count": 37
       },
       {
         "name": "JavaScript",
-        "count": 28
+        "count": 29
       },
       {
         "name": "Go",
@@ -64,7 +64,7 @@
       },
       {
         "name": "Shell",
-        "count": 6
+        "count": 5
       },
       {
         "name": "Jupyter Notebook",
@@ -74,23 +74,23 @@
     "tech": [
       {
         "name": "NumPy",
-        "count": 17
+        "count": 16
       },
       {
         "name": "Pillow",
-        "count": 17
+        "count": 16
       },
       {
         "name": "Pydantic",
         "count": 15
       },
       {
-        "name": "Requests",
+        "name": "Zod",
         "count": 14
       },
       {
-        "name": "Zod",
-        "count": 14
+        "name": "Requests",
+        "count": 13
       },
       {
         "name": "ws",
@@ -101,8 +101,8 @@
         "count": 10
       },
       {
-        "name": "aiohttp",
-        "count": 10
+        "name": "FastAPI",
+        "count": 9
       }
     ],
     "ai": [

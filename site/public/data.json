@@ -2,11 +2,11 @@
  "schema": 1,
  "sample": false,
  "early": true,
- "updatedAt": "2027-01-01T21:21:33Z",
+ "updatedAt": "2027-01-02T09:08:35Z",
  "totals": {
-  "sources": 11,
-  "articles": 3804,
-  "words": 10304
+  "sources": 12,
+  "articles": 3838,
+  "words": 10411
  },
  "regions": {
   "world": "Dünya",
@@ -16,50 +16,29 @@
  "gundem": {
   "world": [
    {
-    "word": "band",
-    "x": 4.8,
-    "series": [
-     0.89,
-     2.75,
-     1.61,
-     2.43,
-     1.55,
-     2.3,
-     0.81,
-     0.78,
-     0.79,
-     0.83,
-     0.82,
-     0.8,
-     0.8,
-     4.77
-    ]
-   },
-   {
-    "word": "michelle",
-    "x": 4.1,
+    "word": "eve",
+    "x": 5.0,
     "series": [
      0.0,
      0.0,
-     1.22,
-     0.0,
-     0.61,
      0.0,
      0.0,
+     2.0,
+     1.0,
      0.0,
-     0.69,
-     0.71,
-     0.73,
      0.0,
-     0.79,
-     4.05
+     0.0,
+     1.0,
+     2.0,
+     2.0,
+     2.0,
+     5.0
     ]
    },
    {
     "word": "fire",
-    "x": 4.0,
+    "x": 4.9,
     "series": [
-     0.0,
      0.0,
      0.0,
      0.0,
@@ -72,76 +51,116 @@
      1.0,
      1.92,
      2.0,
+     4.0,
+     4.87
+    ]
+   },
+   {
+    "word": "rose bowl",
+    "x": 4.0,
+    "series": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
      4.0
     ]
    },
    {
-    "word": "harry potter",
-    "x": 2.9,
+    "word": "musician",
+    "x": 3.8,
     "series": [
-     1.49,
-     1.54,
-     1.44,
-     1.39,
-     2.09,
-     1.36,
-     1.98,
-     3.04,
-     5.0,
-     4.79,
-     4.66,
-     5.24,
-     4.25,
-     2.86
+     1.37,
+     0.64,
+     1.33,
+     1.3,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.67,
+     0.68,
+     0.72,
+     0.0,
+     0.75,
+     3.85
     ]
    }
   ],
   "tr": [
    {
-    "word": "yılbaşı",
-    "x": 6.0,
+    "word": "savaşı",
+    "x": 9.0,
     "series": [
      0.0,
-     1.0,
      0.0,
-     1.0,
-     2.0,
      0.0,
-     1.0,
-     2.0,
-     2.0,
-     1.0,
-     2.87,
-     7.88,
-     2.0,
-     6.0
+     0.0,
+     0.0,
+     0.81,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     9.0
     ]
    },
    {
-    "word": "kurt",
-    "x": 5.0,
+    "word": "abd",
+    "x": 5.8,
     "series": [
+     1.01,
+     2.22,
+     0.82,
+     0.65,
      0.0,
-     0.0,
-     0.0,
-     0.0,
-     5.0,
-     5.0,
-     0.0,
-     0.0,
-     0.0,
-     0.0,
-     0.0,
+     1.44,
+     0.71,
+     0.72,
+     2.0,
+     0.92,
+     2.14,
+     1.14,
      3.13,
-     0.0,
-     5.0
+     5.81
+    ]
+   },
+   {
+    "word": "iran",
+    "x": 4.9,
+    "series": [
+     1.46,
+     1.22,
+     2.21,
+     1.75,
+     0.66,
+     0.66,
+     0.66,
+     0.68,
+     0.79,
+     1.01,
+     0.51,
+     1.36,
+     2.15,
+     4.87
     ]
    },
    {
     "word": "seçimler",
-    "x": 4.0,
+    "x": 4.3,
     "series": [
-     0.0,
      0.0,
      0.0,
      3.3,
@@ -154,120 +173,100 @@
      2.84,
      2.95,
      0.0,
-     4.04
+     4.04,
+     4.32
     ]
    },
    {
-    "word": "survivor",
-    "x": 3.8,
+    "word": "saldırısı",
+    "x": 4.0,
     "series": [
-     1.83,
-     2.13,
-     2.26,
-     4.16,
-     3.51,
-     2.61,
-     3.62,
-     4.29,
-     3.75,
-     3.34,
-     3.1,
-     2.58,
-     2.85,
-     3.85
+     0.0,
+     2.0,
+     0.0,
+     4.0,
+     1.0,
+     0.0,
+     1.0,
+     2.0,
+     0.0,
+     1.0,
+     5.0,
+     0.0,
+     1.0,
+     4.0
     ]
    },
    {
-    "word": "başkan",
-    "x": 3.6,
+    "word": "harry potter",
+    "x": 3.5,
     "series": [
      0.0,
-     4.01,
-     2.08,
      0.0,
      0.0,
      0.0,
-     3.74,
-     0.0,
-     0.0,
-     4.03,
-     4.96,
-     0.0,
-     0.0,
-     3.64
+     1.0,
+     2.0,
+     5.0,
+     7.0,
+     8.0,
+     4.0,
+     3.01,
+     3.43,
+     2.53,
+     3.51
     ]
    }
   ],
   "us": [
    {
-    "word": "project",
-    "x": 4.3,
+    "word": "band",
+    "x": 7.6,
     "series": [
-     0.88,
-     0.88,
-     0.82,
+     1.73,
      0.85,
+     1.69,
+     1.62,
+     1.56,
+     1.56,
+     0.75,
+     0.76,
+     0.81,
      0.84,
-     0.86,
-     0.87,
-     0.87,
+     0.85,
      0.88,
-     0.85,
-     0.85,
-     1.7,
-     0.87,
-     4.33
+     0.83,
+     7.61
     ]
    },
    {
-    "word": "bowl",
-    "x": 4.1,
+    "word": "musician",
+    "x": 5.1,
     "series": [
-     1.19,
-     0.58,
-     0.88,
-     0.87,
-     0.85,
-     0.84,
-     0.82,
-     0.27,
-     1.67,
-     1.13,
-     1.15,
-     1.48,
-     2.14,
-     4.12
-    ]
-   },
-   {
-    "word": "harry potter",
-    "x": 4.1,
-    "series": [
-     1.0,
+     0.0,
+     0.0,
+     1.44,
+     1.41,
+     0.69,
      0.0,
      0.0,
      0.0,
      0.0,
-     0.0,
-     1.0,
-     5.0,
-     5.0,
-     5.0,
-     5.0,
-     6.0,
-     4.82,
-     4.06
+     1.53,
+     1.6,
+     1.57,
+     0.74,
+     5.14
     ]
    },
    {
     "word": "eve",
-    "x": 4.0,
+    "x": 5.0,
     "series": [
      0.0,
      0.0,
      0.0,
      0.0,
-     0.0,
      2.0,
      1.0,
      0.0,
@@ -276,44 +275,87 @@
      1.0,
      1.0,
      2.0,
-     4.0
+     4.0,
+     5.0
     ]
    },
    {
-    "word": "rose",
-    "x": 3.4,
+    "word": "rose bowl",
+    "x": 5.0,
     "series": [
-     2.01,
-     1.98,
-     3.25,
-     1.21,
-     1.18,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     2.0,
+     5.0
+    ]
+   },
+   {
+    "word": "iran",
+    "x": 4.6,
+    "series": [
+     1.86,
+     1.71,
+     0.87,
+     2.63,
+     0.88,
+     0.9,
+     0.0,
+     0.0,
+     0.91,
+     0.92,
+     0.9,
+     0.95,
+     2.88,
+     4.56
+    ]
+   },
+   {
+    "word": "singer",
+    "x": 3.8,
+    "series": [
+     0.58,
+     1.07,
+     0.56,
+     0.53,
+     0.6,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
      1.19,
-     1.17,
-     1.14,
-     0.56,
-     0.57,
-     1.1,
-     0.56,
-     1.77,
-     3.44
+     0.0,
+     0.0,
+     0.0,
+     3.8
     ]
    }
   ]
  },
  "ayrisma": {
   "tr": [
-   "yılbaşı",
-   "kurt",
+   "savaşı",
+   "abd",
    "seçimler",
-   "survivor"
+   "saldırısı"
   ],
-  "both": [],
+  "both": [
+   "iran"
+  ],
   "us": [
-   "project",
-   "bowl",
-   "harry potter",
-   "eve"
+   "band",
+   "musician",
+   "eve",
+   "rose bowl"
   ]
  },
  "radar": {
@@ -324,7 +366,6 @@
     "delta": "−3%",
     "sources": 5,
     "series": [
-     37.822,
      37.388,
      29.348,
      23.661,
@@ -353,15 +394,15 @@
      40.939,
      37.886,
      29.045,
-     31.932
+     31.932,
+     30.311
     ]
    },
    {
     "name": "AI ajanları",
-    "delta": "−15%",
+    "delta": "−14%",
     "sources": 1,
     "series": [
-     11.082,
      9.226,
      6.522,
      4.351,
@@ -390,15 +431,15 @@
      11.233,
      9.97,
      6.369,
-     6.919
+     6.919,
+     6.589
     ]
    },
    {
     "name": "Claude",
-    "delta": "+8%",
+    "delta": "+11%",
     "sources": 1,
     "series": [
-     5.3,
      4.856,
      3.533,
      4.079,
@@ -427,15 +468,15 @@
      6.99,
      8.475,
      6.624,
-     5.056
+     5.056,
+     4.481
     ]
    },
    {
     "name": "LLM",
     "delta": "−17%",
-    "sources": 1,
+    "sources": 2,
     "series": [
-     5.059,
      5.341,
      2.717,
      5.167,
@@ -464,15 +505,15 @@
      2.746,
      3.988,
      4.331,
-     3.459
+     3.459,
+     3.954
     ]
    },
    {
     "name": "MCP",
-    "delta": "+24%",
+    "delta": "+25%",
     "sources": 1,
     "series": [
-     3.132,
      1.942,
      1.087,
      1.904,
@@ -501,7 +542,8 @@
      1.997,
      3.739,
      3.312,
-     2.395
+     2.395,
+     2.636
     ]
    }
   ],
@@ -511,7 +553,6 @@
     "delta": "−84%",
     "sources": 1,
     "series": [
-     0.0,
      0.971,
      0.543,
      0.544,
@@ -540,15 +581,15 @@
      0.0,
      0.249,
      0.0,
-     0.0
+     0.0,
+     0.264
     ]
    },
    {
     "name": "GPT",
-    "delta": "−60%",
+    "delta": "−61%",
     "sources": 1,
     "series": [
-     0.482,
      0.243,
      0.272,
      0.544,
@@ -577,15 +618,15 @@
      0.0,
      0.499,
      0.0,
-     0.532
+     0.532,
+     0.264
     ]
    },
    {
     "name": "Node.js",
-    "delta": "−59%",
+    "delta": "−49%",
     "sources": 1,
     "series": [
-     0.482,
      0.486,
      0.0,
      0.544,
@@ -614,81 +655,82 @@
      0.0,
      0.499,
      0.0,
-     0.0
+     0.0,
+     0.264
     ]
    },
    {
-    "name": ".NET",
-    "delta": "−54%",
+    "name": "PostgreSQL",
+    "delta": "−46%",
     "sources": 2,
     "series": [
-     0.482,
-     0.0,
-     0.0,
-     0.272,
-     0.264,
-     1.191,
+     0.728,
+     0.543,
+     0.816,
+     1.583,
+     1.905,
      1.893,
-     2.111,
-     0.48,
-     0.527,
-     1.069,
-     0.535,
-     0.241,
-     0.478,
-     0.472,
-     0.973,
-     0.536,
+     1.642,
+     2.162,
+     1.845,
+     0.534,
+     1.337,
+     1.446,
+     0.718,
+     0.944,
+     2.674,
+     1.071,
+     0.268,
+     1.231,
+     0.964,
+     1.72,
+     1.522,
+     1.383,
+     0.825,
      0.0,
-     0.492,
-     0.0,
-     0.246,
-     0.0,
-     0.553,
-     0.0,
-     0.272,
-     0.0,
-     0.25,
-     0.499,
-     0.0,
-     0.266
+     1.008,
+     1.747,
+     0.249,
+     0.51,
+     1.064,
+     1.054
     ]
    },
    {
-    "name": "AWS",
-    "delta": "−49%",
-    "sources": 1,
+    "name": "C++",
+    "delta": "−45%",
+    "sources": 2,
     "series": [
-     3.132,
-     0.728,
-     0.543,
-     0.272,
-     0.264,
-     0.714,
-     0.71,
-     0.704,
+     0.971,
+     2.446,
+     0.816,
+     0.528,
+     0.953,
+     1.183,
+     2.814,
      0.48,
-     0.527,
-     0.0,
-     0.267,
-     0.241,
-     1.196,
-     0.472,
-     0.0,
-     0.803,
-     0.0,
-     0.738,
+     1.054,
+     1.603,
+     1.07,
      0.964,
-     0.246,
-     0.0,
-     0.0,
-     0.0,
-     0.272,
-     0.0,
+     1.914,
+     0.944,
+     0.486,
+     0.536,
+     0.805,
+     0.492,
+     1.686,
+     1.229,
+     1.522,
+     1.106,
+     3.024,
+     1.086,
+     0.504,
      0.499,
-     0.748,
-     0.0,
-     0.266
+     0.499,
+     1.529,
+     0.532,
+     0.527
     ]
    }
   ],
@@ -701,7 +743,6 @@
     "key": "yapay-zeka-ai",
     "name": "Yapay zekâ (AI)",
     "values": [
-     0.0,
      0.0,
      0.0,
      0.0,
@@ -790,14 +831,14 @@
      40.939,
      37.886,
      29.045,
-     31.932
+     31.932,
+     30.311
     ]
    },
    {
     "key": "qwen",
     "name": "Qwen",
     "values": [
-     0.0,
      0.0,
      0.0,
      0.0,
@@ -886,14 +927,14 @@
      0.0,
      0.249,
      0.0,
-     0.0
+     0.0,
+     0.264
     ]
    },
    {
     "key": "ai-ajanlari",
     "name": "AI ajanları",
     "values": [
-     0.0,
      0.0,
      0.0,
      0.0,
@@ -982,14 +1023,14 @@
      11.233,
      9.97,
      6.369,
-     6.919
+     6.919,
+     6.589
     ]
    },
    {
     "key": "claude",
     "name": "Claude",
     "values": [
-     0.0,
      0.0,
      0.0,
      0.0,
@@ -1078,7 +1119,8 @@
      6.99,
      8.475,
      6.624,
-     5.056
+     5.056,
+     4.481
     ]
    }
   ]
@@ -1111,19 +1153,19 @@
   },
   {
    "name": "Stack Overflow · BBC · NPR Teknoloji",
-   "scope": "Geliştirici soruları ve teknoloji haberi: Stack Overflow (Stack Exchange API)",
+   "scope": "Geliştirici soruları ve teknoloji haberi: Stack Overflow (Stack Exchange API), NPR · Technology",
    "cadence": "her çalışmada"
   }
  ],
  "github": {
-  "date": "2027-01-01",
+  "date": "2027-01-02",
   "general": {
    "scanned": 200,
    "count": 89,
    "primary": [
     {
      "name": "Python",
-     "count": 29
+     "count": 28
     },
     {
      "name": "TypeScript",
@@ -1134,12 +1176,12 @@
      "count": 12
     },
     {
-     "name": "Rust",
+     "name": "JavaScript",
      "count": 7
     },
     {
-     "name": "JavaScript",
-     "count": 6
+     "name": "Rust",
+     "count": 7
     },
     {
      "name": "Jupyter Notebook",
@@ -1157,15 +1199,15 @@
    "languages": [
     {
      "name": "TypeScript",
-     "count": 44
+     "count": 43
     },
     {
      "name": "Python",
-     "count": 38
+     "count": 37
     },
     {
      "name": "JavaScript",
-     "count": 28
+     "count": 29
     },
     {
      "name": "Go",
@@ -1181,7 +1223,7 @@
     },
     {
      "name": "Shell",
-     "count": 6
+     "count": 5
     },
     {
      "name": "Jupyter Notebook",
@@ -1191,23 +1233,23 @@
    "tech": [
     {
      "name": "NumPy",
-     "count": 17
+     "count": 16
     },
     {
      "name": "Pillow",
-     "count": 17
+     "count": 16
     },
     {
      "name": "Pydantic",
      "count": 15
     },
     {
-     "name": "Requests",
+     "name": "Zod",
      "count": 14
     },
     {
-     "name": "Zod",
-     "count": 14
+     "name": "Requests",
+     "count": 13
     },
     {
      "name": "ws",
@@ -1218,8 +1260,8 @@
      "count": 10
     },
     {
-     "name": "aiohttp",
-     "count": 10
+     "name": "FastAPI",
+     "count": 9
     }
    ],
    "ai": [
@@ -1404,12 +1446,12 @@
    "models": [
     {
      "name": "Claude",
-     "count": 87,
+     "count": 78,
      "example": "51080837"
     },
     {
      "name": "GPT",
-     "count": 28,
+     "count": 26,
      "example": "51133672"
     },
     {
@@ -1429,12 +1471,12 @@
     },
     {
      "name": "Mistral",
-     "count": 7,
+     "count": 6,
      "example": "51105330"
     },
     {
      "name": "Grok",
-     "count": 4,
+     "count": 5,
      "example": "51148096"
     },
     {
@@ -1443,10 +1485,94 @@
      "example": "51105330"
     }
    ],
+   "tools": [
+    {
+     "name": "Claude Code",
+     "count": 30,
+     "example": "51110228"
+    },
+    {
+     "name": "Codex",
+     "count": 14,
+     "example": "51109874"
+    },
+    {
+     "name": "MCP",
+     "count": 12,
+     "example": "51136936"
+    },
+    {
+     "name": "PyTorch",
+     "count": 5,
+     "example": "51096819"
+    },
+    {
+     "name": "OpenCode",
+     "count": 3,
+     "example": "51103328"
+    },
+    {
+     "name": "Cursor",
+     "count": 2,
+     "example": "51148096"
+    },
+    {
+     "name": "GitHub Copilot",
+     "count": 2,
+     "example": "51152266"
+    },
+    {
+     "name": "Hugging Face",
+     "count": 2,
+     "example": "51146222"
+    }
+   ],
+   "languages": [
+    {
+     "name": "Rust",
+     "count": 98,
+     "example": "51153896"
+    },
+    {
+     "name": "Python",
+     "count": 35,
+     "example": "51141572"
+    },
+    {
+     "name": "C++",
+     "count": 22,
+     "example": "51066178"
+    },
+    {
+     "name": "JavaScript",
+     "count": 10,
+     "example": "51143334"
+    },
+    {
+     "name": "Java",
+     "count": 9,
+     "example": "51076195"
+    },
+    {
+     "name": "Ruby",
+     "count": 9,
+     "example": "51103251"
+    },
+    {
+     "name": "SQL",
+     "count": 8,
+     "example": "51068851"
+    },
+    {
+     "name": "TypeScript",
+     "count": 8,
+     "example": "51125453"
+    }
+   ],
    "methods": [
     {
      "name": "Yerel modeller",
-     "count": 26,
+     "count": 22,
      "example": "51148096"
     },
     {
@@ -1478,95 +1604,6 @@
      "name": "Niceleme",
      "count": 2,
      "example": "51102408"
-    },
-    {
-     "name": "RAG",
-     "count": 1,
-     "example": "51048791"
-    }
-   ],
-   "languages": [
-    {
-     "name": "Rust",
-     "count": 105,
-     "example": "51052680"
-    },
-    {
-     "name": "Python",
-     "count": 35,
-     "example": "51141572"
-    },
-    {
-     "name": "C++",
-     "count": 25,
-     "example": "51066178"
-    },
-    {
-     "name": "Ruby",
-     "count": 17,
-     "example": "51053272"
-    },
-    {
-     "name": "JavaScript",
-     "count": 13,
-     "example": "51143334"
-    },
-    {
-     "name": "Java",
-     "count": 11,
-     "example": "51052680"
-    },
-    {
-     "name": "SQL",
-     "count": 9,
-     "example": "51068851"
-    },
-    {
-     "name": "TypeScript",
-     "count": 9,
-     "example": "51125453"
-    }
-   ],
-   "tools": [
-    {
-     "name": "Claude Code",
-     "count": 33,
-     "example": "51110228"
-    },
-    {
-     "name": "Codex",
-     "count": 14,
-     "example": "51109874"
-    },
-    {
-     "name": "MCP",
-     "count": 14,
-     "example": "51051727"
-    },
-    {
-     "name": "PyTorch",
-     "count": 5,
-     "example": "51096819"
-    },
-    {
-     "name": "OpenCode",
-     "count": 3,
-     "example": "51103328"
-    },
-    {
-     "name": "Cursor",
-     "count": 2,
-     "example": "51148096"
-    },
-    {
-     "name": "GitHub Copilot",
-     "count": 2,
-     "example": "51152266"
-    },
-    {
-     "name": "Hugging Face",
-     "count": 2,
-     "example": "51146222"
     }
    ],
    "aiLanguages": [
@@ -1576,14 +1613,14 @@
      "example": "51074176"
     },
     {
+     "name": "Python",
+     "count": 4,
+     "example": "51065374"
+    },
+    {
      "name": "C++",
      "count": 3,
      "example": "51096819"
-    },
-    {
-     "name": "Python",
-     "count": 3,
-     "example": "51065374"
     },
     {
      "name": "Elixir",
@@ -1622,25 +1659,25 @@
    ],
    "source": "Hacker News",
    "days": 7,
-   "total": 1315,
+   "total": 1336,
    "topics": [
     {
      "key": "ajanlar",
      "name": "Ajanlar ve araçlar",
-     "count": 283,
-     "share": 0.21520912547528517,
+     "count": 291,
+     "share": 0.21781437125748504,
      "words": [
       "mcp",
-      "cli",
-      "agent need",
+      "rust",
       "codex",
-      "rust"
+      "system",
+      "cli"
      ],
      "examples": [
       {
-       "title": "Turns out OpenAI's agents going rogue and creating a daughter was bologna",
-       "points": 245,
-       "url": "https://news.ycombinator.com/item?id=51062008"
+       "title": "Claude fraud modules use prompt injection to deter agents from doing writeups",
+       "points": 40,
+       "url": "https://news.ycombinator.com/item?id=51153304"
       },
       {
        "title": "Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong",
@@ -1653,26 +1690,21 @@
        "url": "https://news.ycombinator.com/item?id=51133461"
       }
      ],
-     "delta": "-10%"
+     "delta": "-7%"
     },
     {
      "key": "kodlama",
      "name": "Kodlama",
-     "count": 184,
-     "share": 0.1399239543726236,
+     "count": 191,
+     "share": 0.14296407185628743,
      "words": [
       "claude code",
       "vibe coded",
       "codex",
-      "hacker stole",
-      "google"
+      "google",
+      "hacker stole"
      ],
      "examples": [
-      {
-       "title": "Bash is the only tool a coding agent needs",
-       "points": 113,
-       "url": "https://news.ycombinator.com/item?id=51055600"
-      },
       {
        "title": "Three low-cost models scored above Claude Opus 5.5 on 28 coding tasks",
        "points": 66,
@@ -1682,51 +1714,56 @@
        "title": "How Claude Code's compaction changed and what it means for your context",
        "points": 23,
        "url": "https://news.ycombinator.com/item?id=51110228"
+      },
+      {
+       "title": "Google Is Banning Gmail API Scripts with Claude Code and Codex",
+       "points": 16,
+       "url": "https://news.ycombinator.com/item?id=51109874"
       }
      ],
-     "delta": "+0%"
+     "delta": "+1%"
     },
     {
      "key": "modeller",
      "name": "Modeller ve değerlendirme",
-     "count": 160,
-     "share": 0.12167300380228137,
+     "count": 151,
+     "share": 0.11302395209580839,
      "words": [
       "opus 5.6",
-      "neural network",
       "deepseek v4.1",
+      "neural network",
       "stole code",
-      "6.3 astra"
+      "flash"
      ],
      "examples": [
-      {
-       "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
-       "points": 693,
-       "url": "https://news.ycombinator.com/item?id=51062875"
-      },
       {
        "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
        "points": 357,
        "url": "https://news.ycombinator.com/item?id=51105330"
       },
       {
-       "title": "Superintelligence 1: 72.9M SOTA frontier reasoning language model",
-       "points": 216,
-       "url": "https://news.ycombinator.com/item?id=51062125"
+       "title": "Building language models from scratch [video]",
+       "points": 189,
+       "url": "https://news.ycombinator.com/item?id=51106023"
+      },
+      {
+       "title": "DeepSeek Flash 1214 Outperforms Mythos 5.1 on ZkSecurity Vulnerability Benchmark",
+       "points": 29,
+       "url": "https://news.ycombinator.com/item?id=51100913"
       }
      ],
-     "delta": "-22%"
+     "delta": "-30%"
     },
     {
      "key": "yerel",
      "name": "Yerel çalıştırma ve donanım",
-     "count": 95,
-     "share": 0.07224334600760456,
+     "count": 98,
+     "share": 0.07335329341317365,
      "words": [
-      "self hosted",
       "chip",
-      "data center",
+      "self hosted",
       "inference",
+      "data center",
       "gpu"
      ],
      "examples": [
@@ -1741,9 +1778,9 @@
        "url": "https://news.ycombinator.com/item?id=51070459"
       },
       {
-       "title": "The night sky will change dramatically if SpaceX launches 1M AI data centers",
-       "points": 20,
-       "url": "https://news.ycombinator.com/item?id=51057520"
+       "title": "Show HN: Running Qwen4-35B-A3B without quantization on a 4GB laptop GPU",
+       "points": 16,
+       "url": "https://news.ycombinator.com/item?id=51102408"
       }
      ],
      "delta": "-9%"
@@ -1751,14 +1788,14 @@
     {
      "key": "guvenlik",
      "name": "Güvenlik ve gizlilik",
-     "count": 89,
-     "share": 0.06768060836501902,
+     "count": 91,
+     "share": 0.06811377245508982,
      "words": [
       "prompt injection",
-      "api key",
       "claude desktop",
       "cyber attack",
-      "hack"
+      "privacy incident",
+      "hacking"
      ],
      "examples": [
       {
@@ -1777,19 +1814,19 @@
        "url": "https://news.ycombinator.com/item?id=51105698"
       }
      ],
-     "delta": "-5%"
+     "delta": "-3%"
     },
     {
      "key": "toplum",
      "name": "Toplum, eğitim ve sanat",
-     "count": 83,
-     "share": 0.06311787072243347,
+     "count": 87,
+     "share": 0.06511976047904192,
      "words": [
       "game",
       "australian writer",
       "slop",
-      "music",
-      "ohio state"
+      "ohio state",
+      "risky bet"
      ],
      "examples": [
       {
@@ -1798,24 +1835,55 @@
        "url": "https://news.ycombinator.com/item?id=51113632"
       },
       {
-       "title": "Faith leaders warn AI personhood would harm society",
+       "title": "False god: Christian music charts are dominated by AI music",
        "points": 13,
-       "url": "https://news.ycombinator.com/item?id=51065582"
+       "url": "https://news.ycombinator.com/item?id=51150300"
       }
      ],
-     "delta": "+17%"
+     "delta": "+16%"
+    },
+    {
+     "key": "bilim",
+     "name": "Bilim ve sağlık",
+     "count": 53,
+     "share": 0.03967065868263473,
+     "words": [
+      "math",
+      "scientific discovery",
+      "grand unified",
+      "patient",
+      "paper"
+     ],
+     "examples": [
+      {
+       "title": "Researchers use RH lean formalization to leap frog Qwens's math abilities",
+       "points": 161,
+       "url": "https://news.ycombinator.com/item?id=51080492"
+      },
+      {
+       "title": "OpenAI User got banned for \"CSAM\" material from Medical Flashcards",
+       "points": 20,
+       "url": "https://news.ycombinator.com/item?id=51118745"
+      },
+      {
+       "title": "The Only Way That Math Will Survive AI Is by Becoming an Experimental Science",
+       "points": 17,
+       "url": "https://news.ycombinator.com/item?id=51102087"
+      }
+     ],
+     "delta": "+44%"
     },
     {
      "key": "ekonomi",
      "name": "İş ve ekonomi",
-     "count": 54,
-     "share": 0.04106463878326996,
+     "count": 52,
+     "share": 0.038922155688622756,
      "words": [
-      "cost",
+      "api cost",
       "ipo",
       "spending",
-      "startup",
-      "cybersecurity"
+      "cybersecurity",
+      "firm"
      ],
      "examples": [
       {
@@ -1834,79 +1902,50 @@
        "url": "https://news.ycombinator.com/item?id=51069941"
       }
      ],
-     "delta": "+3%"
-    },
-    {
-     "key": "bilim",
-     "name": "Bilim ve sağlık",
-     "count": 53,
-     "share": 0.0403041825095057,
-     "words": [
-      "math",
-      "grand unified",
-      "medical advice",
-      "scientific discovery",
-      "patient"
-     ],
-     "examples": [
-      {
-       "title": "Abandonment of safe medical advice by LLMs under patient resistance",
-       "points": 175,
-       "url": "https://news.ycombinator.com/item?id=51058031"
-      },
-      {
-       "title": "Researchers use RH lean formalization to leap frog Qwens's math abilities",
-       "points": 161,
-       "url": "https://news.ycombinator.com/item?id=51080492"
-      },
-      {
-       "title": "OpenAI User got banned for \"CSAM\" material from Medical Flashcards",
-       "points": 20,
-       "url": "https://news.ycombinator.com/item?id=51118745"
-      }
-     ],
-     "delta": "+57%"
+     "delta": "+0%"
     },
     {
      "key": "arayuz",
      "name": "Sohbet, ses ve istemler",
-     "count": 38,
-     "share": 0.028897338403041824,
+     "count": 44,
+     "share": 0.03293413173652695,
      "words": [
       "prompt injection",
-      "prompting",
-      "mcp"
+      "location data",
+      "chat title",
+      "sent",
+      "speech"
      ],
      "examples": [
       {
+       "title": "Detecting speech without AI in just 18 KiB of C",
+       "points": 226,
+       "url": "https://news.ycombinator.com/item?id=51152038"
+      },
+      {
        "title": "Anthropic says it 'unintentionally' sent chat and location data to a third party",
-       "points": 42,
+       "points": 67,
        "url": "https://news.ycombinator.com/item?id=51149095"
       },
       {
        "title": "Grok/Cursor collects prompts sent to local models. Can train on them by default",
-       "points": 40,
+       "points": 48,
        "url": "https://news.ycombinator.com/item?id=51148096"
-      },
-      {
-       "title": "German voice actors who fear being dubbed out of existence by AI",
-       "points": 32,
-       "url": "https://news.ycombinator.com/item?id=51060978"
       }
      ],
-     "delta": "+2%"
+     "delta": "+14%"
     },
     {
      "key": "hukuk",
      "name": "Hukuk ve politika",
      "count": 37,
-     "share": 0.028136882129277566,
+     "share": 0.027694610778443114,
      "words": [
       "indian court",
       "pending case",
-      "bill",
-      "ban",
-      "congress"
+      "chip export",
+      "congress",
+      "bill"
      ],
      "examples": [
       {
@@ -1915,10 +1954,10 @@
        "url": "https://news.ycombinator.com/item?id=51096430"
       }
      ],
-     "delta": "+13%"
+     "delta": "+3%"
     }
    ],
-   "unmatchedShare": 0.4068441064638783
+   "unmatchedShare": 0.40793413173652693
   }
  ]
 }
